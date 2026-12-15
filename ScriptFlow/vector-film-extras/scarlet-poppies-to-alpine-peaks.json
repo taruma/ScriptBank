@@ -1,0 +1,241 @@
+{
+  "snapshotHash": "8b43c59b",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a kinetic spring outdoor travel scene across mountain wildflower valleys in Kazakhstan, featuring @image1 as Mark running laterally beneath open alpine skies."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain an extreme-long-shot lateral tracking perspective and a screen-left-to-screen-right trajectory across both mountain meadows, keeping Mark small in the distant mid-ground in profile-right momentum from the red poppy valley into the violet wildflower plain. Keep foreground wildflowers close to the moving lens in horizontal motion blur while distant snow-patched green hills and jagged snow-capped peaks hold steady in horizon parallax. Mark runs empty-handed with his thick wavy black-and-grey hair uncovered, wearing crimson and dark trousers in the poppy valley and all-white attire beneath the alpine peaks; cut cleanly between locations with no dissolve or wipe."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Crisp outdoor digital cinematography, wide spherical optics, strong horizontal foreground motion blur at high lateral tracking speed"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Vivid scarlet red, emerald green, periwinkle-violet lavender, golden-tan grass, snow white, sky blue"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Bright midday spring sunlight, clear open-sky illumination, light valley mist along the distant mountain base"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Vast scarlet poppy field backed by smooth snow-patched green hills under a pale blue sky with scattered clouds -> LOC01; Vast periwinkle-violet wildflower meadow laced with green grass, bordered by a low grassy ridge with sparse small trees, pale valley mist, and jagged snow-capped peaks under a clear blue sky -> LOC02"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark with uncovered thick wavy black-and-grey hair and mustache (no hat) in a crimson button-up shirt with rolled sleeves, dark trousers, and dark shoes -> WARD01; Mark with uncovered thick wavy black-and-grey hair and mustache (no hat) in a white long-sleeve collared shirt, white trousers, and white athletic shoes -> WARD02"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Brisk mountain valley wind rushing across open wildflower fields, light rhythmic footsteps through grass and flower stems"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Extreme long shot at eye level across LOC01 beneath bright midday spring sunlight. Frame-center in the distant mid-ground near the hill base, Mark stands in profile-right facing screen-right amid scarlet poppies in WARD01 with both empty hands poised at his sides and his dark-and-grey wavy hair uncovered. Dense scarlet poppies fill the lower foreground while smooth snow-patched green hills stretch behind him under scattered clouds."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Lateral tracking ELS, eye-level across LOC01 with horizontal foreground poppy blur across the lower frame"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, in WARD01 at frame-center distant mid-ground in profile-right with both empty hands poised at his sides, leans forward and sprints toward screen-right with both empty arms pumping cleanly at his ribs"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "brisk valley wind and light rhythmic footsteps"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "tier2",
+              "subStateTag": "TRANS",
+              "content": "Crisp hard match-cut on Mark's distant profile-right running silhouette"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Lateral tracking ELS, eye-level across LOC02 with horizontal foreground periwinkle flower blur across the lower frame"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, now in WARD02 at frame-center distant mid-ground in profile-right with both empty hands pumping at his ribs, continues his matching stride across the periwinkle meadow beneath the distant snow-capped peaks"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, in WARD02 without breaking his profile-right stride, opens both empty arms wide outward and slightly back while lifting his chest and tilting his head briefly upward into the breeze"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "foley",
+              "sound": "open meadow wind sweeping across grass stalks and fluttering shirt fabric"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, in WARD02 at frame-center distant mid-ground in profile-right, folds both empty hands back into a forward running pump at his ribs, driving steadily toward screen-right across the periwinkle meadow beneath the snow-capped peaks"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "foley",
+              "sound": "steady rhythmic footsteps through wildflower stems and open mountain wind"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [
+      {
+        "token": "LOC01",
+        "description": "Vast scarlet poppy field backed by smooth snow-patched green hills under a pale blue sky with scattered clouds",
+        "category": "Location",
+        "entryId": "MB2.3"
+      },
+      {
+        "token": "LOC02",
+        "description": "Vast periwinkle-violet wildflower meadow laced with green grass, bordered by a low grassy ridge with sparse small trees, pale valley mist, and jagged snow-capped peaks under a clear blue sky",
+        "category": "Location",
+        "entryId": "MB2.3"
+      },
+      {
+        "token": "WARD01",
+        "description": "Mark with uncovered thick wavy black-and-grey hair and mustache (no hat) in a crimson button-up shirt with rolled sleeves, dark trousers, and dark shoes",
+        "category": "Wardrobe",
+        "entryId": "MB2.4"
+      },
+      {
+        "token": "WARD02",
+        "description": "Mark with uncovered thick wavy black-and-grey hair and mustache (no hat) in a white long-sleeve collared shirt, white trousers, and white athletic shoes",
+        "category": "Wardrobe",
+        "entryId": "MB2.4"
+      }
+    ],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Lateral tracking ELS, eye-level across LOC01 with horizontal foreground poppy blur across the lower frame"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "Lateral tracking ELS, eye-level across LOC02 with horizontal foreground periwinkle flower blur across the lower frame"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "Lateral tracking ELS, eye-level across LOC01 with horizontal foreground poppy blur across the lower frame",
+        "effectiveFraming": "Lateral tracking ELS, eye-level across LOC01 with horizontal foreground poppy blur across the lower frame",
+        "referencedTokens": [
+          "LOC01",
+          "WARD01"
+        ]
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Lateral tracking ELS, eye-level across LOC02 with horizontal foreground periwinkle flower blur across the lower frame",
+        "effectiveFraming": "Lateral tracking ELS, eye-level across LOC02 with horizontal foreground periwinkle flower blur across the lower frame",
+        "referencedTokens": [
+          "LOC02",
+          "WARD02"
+        ]
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Lateral tracking ELS, eye-level across LOC02 with horizontal foreground periwinkle flower blur across the lower frame",
+        "referencedTokens": [
+          "WARD02"
+        ]
+      }
+    ],
+    "diagnostics": []
+  }
+}

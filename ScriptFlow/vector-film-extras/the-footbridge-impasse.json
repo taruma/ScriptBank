@@ -1,0 +1,538 @@
+{
+  "snapshotHash": "7e9640a5",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a dry, deadpan comedy-drama scene styled in crisp symmetrical 35mm tableaus and warm archival tones, featuring @image1 as Robbie, a veteran civil engineering expert, and @image2 as Sarah, a sharp-tongued poet scholar, locked in a formal standoff over the fate of an 188-year-old municipal stone footbridge."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain strict 180-degree axis discipline across the drafting table, keeping Robbie positioned frame-left facing screen-right and Sarah positioned frame-right facing screen-left until they exit through the centered rear archway. Keep Robbie's brass vernier caliper in his right hand until he pockets it, and his architectural blueprint on the table until he rolls it under his left arm. Keep Sarah's burgundy clothbound poetry folio in her left arm and her uncapped brass fountain pen in her right hand until she pockets the pen and snaps the folio shut. Preserve crisp deep-focus planimetric geometry throughout. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm film, fine vintage grain, flat-field spherical prime lenses, deep focus, crisp planimetric symmetry"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "warm ochre plaster, terracotta red, mustard gold, dark mahogany, slate-brown tweed, deep burgundy"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "warm tungsten overhead strip tubes, twin brass banker desk lamps, even low-contrast archival fill"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "symmetrical municipal Department of Bridges drafting office with ochre walls, green chalk truss-diagram chalkboard on the left wall, brass pigeonhole shelves on the right wall, polished parquet floor, long mahogany drafting table across the midground, and a dead-center arched oak doorway opening into a sunlit corridor"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Robbie in a slate-brown tweed three-piece suit, crisp cream oxford shirt, burgundy knit tie, and polished leather oxfords; Sarah in a mustard-ochre tailored wool blazer, ivory silk turtleneck, charcoal pleated skirt, and burgundy leather brogues"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "quiet archival room tone, faint fluorescent tungsten hum, distant muffled radiator hiss"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Symmetrical WS at eye level, centered in one-point perspective on the rear oak archway of the drafting office. Frame-left midground, Robbie stands behind the mahogany drafting table facing screen-right, gripping a brass vernier caliper in his right hand with his left palm pinned flat to an unrolled blueprint. Frame-right midground, Sarah stands opposite him facing screen-left, cradling an open burgundy clothbound poetry folio in her left arm and holding an uncapped brass fountain pen upright in her right hand."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSHING IN smoothly"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Robbie frame-left MG facing screen-right; Sarah frame-right MG facing screen-left"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie pins the blueprint flat with his left palm"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie taps a cross-section line twice with the brass caliper in his right hand"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "(dry, urgent)",
+              "line": "The keystone slipped three millimeters."
+            },
+            {
+              "id": "S1.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie angles the caliper jaws upward"
+            },
+            {
+              "id": "S1.7",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "(flat)",
+              "line": "Needs steel tie rods."
+            },
+            {
+              "id": "S1.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah cradles her open burgundy folio in her left arm"
+            },
+            {
+              "id": "S1.9",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah dots the margin with her right-hand brass fountain pen"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Planar MS two-shot across the drafting table, eye-level"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Robbie frame-left MG facing screen-right; Sarah frame-right MG facing screen-left"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah cradles the open burgundy folio in her left arm"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah points her uncapped brass fountain pen lightly toward Robbie with her right hand"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Sarah",
+              "modifiers": "(cool, amused)",
+              "line": "Leave the bridge alone, Robbie."
+            },
+            {
+              "id": "S2.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah tilts her head slightly"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "dialogue",
+              "speaker": "Sarah",
+              "modifiers": "(pointed)",
+              "line": "That curve is deliberate."
+            },
+            {
+              "id": "S2.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie keeps his left palm flat on the blueprint"
+            },
+            {
+              "id": "S2.9",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie tightens his brass caliper locking screw with his right thumb"
+            },
+            {
+              "id": "S2.10",
+              "dimension": "foley",
+              "sound": "sharp metallic brass click"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie leans forward from the waist, left palm anchored on the blueprint and brass caliper raised in his right hand"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "(incredulous)",
+              "line": "Deliberate?"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie taps the blueprint once with the caliper"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "(deadpan)",
+              "line": "It is cracked limestone, Sarah."
+            },
+            {
+              "id": "S3.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah snaps her burgundy folio shut against her ribs with her left hand"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "foley",
+              "sound": "crisp heavy clothbound book thud"
+            },
+            {
+              "id": "S3.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah tucks the brass fountain pen neatly into her blazer breast pocket with her right hand"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "Symmetrical MCU on Sarah, eye-level"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Sarah frame-center FG facing screen-left"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah grips her closed burgundy folio spine in both hands at waist height, brass fountain pen tucked in her blazer breast pocket"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "dialogue",
+              "speaker": "Sarah",
+              "modifiers": "(cool, firm)",
+              "line": "Touch one stone,"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah lifts her chin slightly and narrows her eyes"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "dialogue",
+              "speaker": "Sarah",
+              "modifiers": "(flat, resolute)",
+              "line": "I will chain myself there."
+            },
+            {
+              "id": "S4.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah sets her jaw and holds an unblinking gaze"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie slides the brass caliper into his waistcoat pocket with his right hand"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie rolls the blueprint into a tight cylinder with both hands and tucks it under his left arm"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "(resigned, dry)",
+              "line": "Fine. Bring a coat."
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie pats his waistcoat pocket once with his right hand"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "(flat)",
+              "line": "It rains at noon."
+            },
+            {
+              "id": "S5.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah tucks the closed burgundy folio under her left arm"
+            },
+            {
+              "id": "S5.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah smooths her mustard blazer lapel with her right hand"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Robbie frame-left MG moving toward center oak archway BG; Sarah frame-right MG facing screen-left"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie, rolled blueprint tucked under his left arm, pivots sharply and marches out through the rear oak archway"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "foley",
+              "sound": "crisp leather heel clicks across polished parquet"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah, closed burgundy folio under her left arm and right hand at her side, watches the empty doorway"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Sarah frame-right MG turning toward center oak archway BG"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah pivots smartly on her heel toward the rear doorway"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "dialogue",
+              "speaker": "Sarah",
+              "modifiers": "(projecting, brisk)",
+              "line": "Already packed a thermos!"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Sarah marches briskly through the oak archway into the bright corridor, leaving the drafting room empty"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "foley",
+              "sound": "faint double footsteps fading down the marble hall"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Robbie",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Sarah",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "PUSHING IN smoothly"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "Planar MS two-shot across the drafting table, eye-level"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S4",
+        "initialFraming": "Symmetrical MCU on Sarah, eye-level"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "PUSHING IN smoothly",
+        "effectiveFraming": "PUSHING IN smoothly",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Planar MS two-shot across the drafting table, eye-level",
+        "effectiveFraming": "Planar MS two-shot across the drafting table, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Planar MS two-shot across the drafting table, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Symmetrical MCU on Sarah, eye-level",
+        "effectiveFraming": "Symmetrical MCU on Sarah, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSHING IN smoothly",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSHING IN smoothly",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSHING IN smoothly",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

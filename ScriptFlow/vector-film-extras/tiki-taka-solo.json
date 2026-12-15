@@ -1,0 +1,525 @@
+{
+  "snapshotHash": "447dd30e",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a high-energy K-pop solo performance music video set on a sleek dark mirror-gloss stage, featuring @image1 as Rina performing beat-synced choreography to @audio1 as SONG_MUSIC, captured with the exact camera framing, blocking, and kinetic movement of @video1 as STAGECAM."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Ensure the camera blocking, framing, and kinetic movement strictly match what the shots look like in STAGECAM, locking every physical hit and vocal cue to the beat landmarks of SONG_MUSIC. Preserve a continuous single-camera Steadicam flow from the opening floor creep through the climax orbit until the final hard cut on the closing beat. Anchor stage orientation so downstage faces the front lens, keeping viewport frame-left, frame-center, and frame-right geometry consistent across every lateral sway, dive, and wrap-around orbit. Keep Rina's bare hands unobstructed and visibly tracked on every beat alongside her signature blonde-streaked dark bob. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "digital cinema performance music video, crisp anamorphic lens clarity, shallow depth of field, subtle optical flare"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "obsidian stage black, stark spotlight white, electric crimson accent glow, cool cyan rim light"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "overhead robotic spotlight beams cutting through light stage haze, crisp backlit rim light outlining shoulders and hair, rhythmic beat-synced floor pulses"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "expansive dark mirror-gloss performance stage with subtle white geometric floor grid lines, recessed perimeter floor LEDs, hazy void backdrop"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Rina in a cropped black leather moto vest with silver hardware over a charcoal ribbed crop top, high-waisted black tailored cargo trousers with silver chain accents, chunky black platform stiletto boots, and a slim black wireless cheek microphone on her left jaw; shoulder-length wavy dark bob with bleached blonde front streaks"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Low-angle wide shot near the glossy stage floor from a front-left offset, focused on Rina's platform boots in the upstage background. Frame-left, Rina stands motionless with her back to the camera, weight balanced evenly on both boots and bare hands poised at her sides. Her gaze faces upstage into the dark hazy backdrop behind the empty center mark at frame-right."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Low-angle WS dollying forward toward Rina's boots and swinging toward center"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-left BG with back to camera, pivoting to frame-center MG facing camera"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina holds rigid with her back to the camera, weight planted on both boots and bare hands at her sides, then snaps her right heel down and whips 180 degrees clockwise to face straight downstage as her blonde front hair streaks sweep across her brow"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina locks her dark eyes onto the rising lens, chin level and chest lifted"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "plain",
+              "content": "[00:03.717] [CAM 01] TILTING UPWARD from her boots to eye-level MS as she advances"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-center MG striding downstage toward frame-center FG facing camera"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina strides confidently forward along the center line, hips swaying smoothly and bare hands swinging in rhythm at her sides"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "plain",
+              "content": "Rina sing (confident, crisp) {Click-clack, 유리 위를 step (uh)}"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina plants her left platform boot on the center mark and tilts her chin upward with a slight smirk"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "plain",
+              "content": "[00:05.566] [CAM 01] ARCING LATERALLY WITH A DUTCH TILT rolling left then right in MS"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-center FG gliding to frame-left facing screen-left, then snapping across to frame-right facing screen-right"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina drops her shoulders into a low groove and glides smoothly to frame-left with bent knees, her bare right hand brushing past her hip"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "plain",
+              "content": "Rina sing (playful, swaggering) {눈부신 조명 아래 flex (yeah)}"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina pops her shoulders side-to-side, whips her torso across center to frame-right, and snaps her gaze back to the lens as her blonde streaks swing"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "plain",
+              "content": "Rina sing (rhythmic, teasing) {좌우로 흔들어 봐 like that}"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina locks her weight over her right boot at frame-right, chest lifted and bare hands poised at hip level"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "plain",
+              "content": "[00:09.283] [CAM 01] RECOILING AND WHIP-PANNING BACK TO LEVEL CENTER MS"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-right FG snapping back to frame-center MG facing camera"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina hops sharply back to dead-center, brings both bare palms together in front of her chest, and strikes two sharp claps"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "plain",
+              "content": "Rina sing (fierce, punchy) {심장이 터질 듯이 Clap-Clap!}"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina leans forward from the waist toward the lens, drops her left hand, and points her bare right index finger toward her eye"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "plain",
+              "content": "Rina sing (teasing, sharp) {Zoom in!}"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina freezes leaning forward at center, staring straight down the barrel"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "plain",
+              "content": "[00:11.110] [CAM 01] CRASH-ZOOMING AND DOLLYING IN TO TIGHT CU on her eyes with a slight left cant"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-center FG stepping closer into tight CU facing camera"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina glides one slow step closer into tight close-up, shoulders rolling smoothly while her unblinking eyes lock onto the lens beneath her blonde front streaks"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "plain",
+              "content": "Rina sing (intimate, rapid) {비트는 Tiki-Taka}"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina tilts her head slightly right, parting her lips on a sharp breath and raising her bare left fingers beside her jawline"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "plain",
+              "content": "Rina sing (intense, breathless) {다 미쳐 지금 당장}"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina holds intense eye contact in tight frame, jaw taut and cheek microphone glinting"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "plain",
+              "content": "[00:14.775] [CAM 01] PULLING BACK AND WIDENING TO MS while arcing slightly right"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-center FG stepping back to frame-center MG in three-quarter profile toward screen-right, then squaring forward"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina steps backward smoothly into a cool three-quarter profile, raising her bare right index finger vertically in front of her lips"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "plain",
+              "content": "Rina sing (cool, commanding) {Look, don't touch (Shh!)}"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina sweeps her right hand away from her lips, chin lifted high while glancing sideways at the lens"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "plain",
+              "content": "Rina sing (smooth, defiant) {우린 너무 Too much.}"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina pivots square to the camera, bends both knees deeply into a low coiled crouch, and braces both bare palms near her thighs ready to spring"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "plain",
+              "content": "[00:18.482] [CAM 01] DIVING LOW TO WAIST-LEVEL WS AND WRAPPING BEHIND FRAME-LEFT"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-center MG lunging explosively to frame-left FG, then charging downstage to frame-right FG"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina explodes upward from her crouch into an aggressive wide lunge toward frame-left, both bare arms snapping down in sharp locking angles"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "plain",
+              "content": "Rina sing (explosive, fierce) {Drop that, lock that, 거침없이 BASS!}"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina pivots hard off her left boot and charges downstage toward frame-right, arms pumping in crisp syncopated hits as the camera sweeps past her left shoulder"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "plain",
+              "content": "Rina sing (energetic, driving) {Na-na-na-na-na, 따라와 봐 CHASE!}"
+            },
+            {
+              "id": "S7.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina plants both platform boots wide downstage, torso coiled forward in momentum"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "plain",
+              "content": "[00:22.199] [CAM 01] ORBITING CLOCKWISE around Rina from behind into a rising front MS"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-center FG facing camera, commanding downstage center"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina plants both boots shoulder-width apart at downstage center and thrusts both bare arms straight overhead with fingers splayed as the camera sweeps around her silhouette"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "plain",
+              "content": "Rina sing (triumphant, soaring) {Hands up, chin up, 이 무대 위 ACE!}"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina snaps her chin up high as the camera reaches dead-front, dropping her right arm forcefully to her side while holding her left arm poised high"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "plain",
+              "content": "[00:25.486] [CAM 02] Symmetrical MS dead-stop at eye level"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rina frame-center FG facing camera in exact center symmetry"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina freezes dead-center in crisp symmetry, both bare hands relaxed cleanly at her sides, shoulders square and dark eyes piercing straight into the lens"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "plain",
+              "content": "Rina sing (icy, deadpan) {Out of your face.}"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rina holds completely motionless, chest steady, blonde front hair streaks framing her unblinking stare"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Rina",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@audio1",
+        "name": "SONG_MUSIC",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@video1",
+        "name": "STAGECAM",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": true,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle WS dollying forward toward Rina's boots and swinging toward center",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

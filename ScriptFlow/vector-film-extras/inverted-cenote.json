@@ -1,0 +1,374 @@
+{
+  "snapshotHash": "638cd5ed",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a widescreen underwater surreal adventure scene set in a crystal-clear forest spring blanketed by floating green duckweed algae, featuring @image1 as Mark as he plunges beneath the surface and flips upside down so the sunlit algae canopy becomes a glowing alien floor beneath a starry abyss."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain consistent 16:9 multi-angle underwater coverage across three established camera positions (overhead plunge CAM 01, leading underwater tracking CAM 02, and wide side-profile CAM 03) as Mark travels steadily forward toward a clear opening in the algae mat. Once submerged and inverted 180 degrees, keep the sunlit green algae surface positioned along the lower horizon as an alien floor and the pitch-dark spring depths stretching overhead like a starry sky, orienting Mark toward screen-right in side-profile framing and toward the lens in leading framing. Keep Mark's clear dive mask sealed over his face, his black snorkel gripped firmly between his teeth, black swim fins on his feet, and both bare hands free throughout."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Widescreen 16:9 underwater cinema footage, natural spherical wide-angle optics, crisp 4K digital clarity, subtle water refraction"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Vibrant chartreuse and emerald duckweed algae, warm golden caustic light, deep indigo-black cavern abyss, cool daylight cyan"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Dappled overhead forest sunlight filtering through the floating algae mat to cast shimmering golden-green caustics across the water surface, fading upward into pitch-dark underwater depth"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Tranquil forest cenote spring blanketed in dense green duckweed algae, framed above the surface by overhanging cypress trees and bright sky, opening underwater to a sudden luminous gap in the algae mat over a dark cavern drop-off"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a sleek matte-black full-body neoprene wetsuit, clear silicone dive mask revealing his brown eyes and dark salt-and-pepper hair and mustache, black snorkel with a muted yellow tip, and black rubber swim fins"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Pure diegetic underwater acoustics—surface water slosh, muffled plunge splash, rhythmic hollow snorkel inhales and bubble-churning exhales, faint suspended particulate crackle"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "High-angle widescreen wide shot looking straight down onto a calm forest spring blanketed in thick green duckweed algae. Frame-center midground, Mark floats motionless on his back at the water surface facing upward toward the lens, wearing a clear dive mask with the snorkel gripped between his teeth. Both of his bare hands rest flat out at his sides in a small clearing of dark water, with his black fins submerged just beneath the green floating mat."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "High-angle WS, directly above the duckweed-covered spring"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, clear dive mask sealed over his face and snorkel gripped between his teeth, floats motionless on his back frame-center midground with both bare hands resting out at his sides in the parted green algae"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark tucks his chin, sweeps both bare hands downward to scull the water, and rolls his shoulders forward to dive headfirst beneath the green surface"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "hollow snorkel inhale followed by a sudden submerged splash"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSHING DOWN through the waterline while rotating 180 degrees inverted"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "upside-down forest treetops and pale sky streak briefly along the frame edge before giving way to the sunlit green algae floor below and dark underwater depths above"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, inverted belly-up beneath the algae underside with his clear dive mask sealed, snorkel gripped between his teeth, and both bare hands outstretched for balance, kicks his fins gently to hover just above the glowing green mat"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "foley",
+              "sound": "churning burst of silver bubbles erupting across the underside of the algae"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Inverted MS, leading Mark at algae-floor level"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark glides headfirst toward the lens frame-center midground, swimming upside-down just above the glowing chartreuse algae surface with his clear dive mask sealed, snorkel clamped in his teeth, and both bare hands trailing smoothly along his sides"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "suspended white particles drift slowly across the pitch-black water column overhead like distant stars while golden caustics ripple beneath Mark's chest"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "muffled underwater exhale venting a stream of crackling bubbles toward the algae floor"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "TRACKING BACKWARD steadily ahead of Mark"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, inverted belly-up with his clear dive mask sealed and snorkel gripped between his teeth, glides forward with a slow, steady shoulder roll while keeping his left bare hand tucked at his side and brushing his right fingertips lightly across the buoyant green algae mat beneath his shoulder"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "light",
+              "subStateTag": "LIGHT",
+              "content": "shifting golden sunlight refracts through the disturbed duckweed mat, sending pale air pockets rippling outward and casting bright caustic veins across Mark's face inside the clear mask"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "foley",
+              "sound": "soft muffled thrum of sliding water and rising bubble pops"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "Inverted WS, low-angle side profile along the algae horizon"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark swims steadily from frame-left midground toward frame-right, inverted belly-up with his clear dive mask sealed, snorkel gripped between his teeth, left bare hand held at his side, and right fingertips skimming just clear of the mossy green water-surface floor"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "a dense plume of silver bubbles spills upward from Mark's fins into the dark starry water abyss above while sunlit yellow-green caustics shimmer across the lower frame"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "foley",
+              "sound": "muffled surge of displaced water and crisp burst of rising fin bubbles"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, inverted belly-up with his clear dive mask sealed, snorkel gripped between his teeth, and both bare hands tucked along his sides, glides forward frame-center midground past the edge of a sudden break in the green algae floor"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "behind Mark, a jagged, luminous clear opening in the algae mat reveals bright blue sky and silhouetted overhanging tree branches far below, while small silver fish dart across the sunlit gap"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "foley",
+              "sound": "gentle underwater current hiss and slow trailing bubble crackle"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "PULLING BACK smoothly"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, inverted belly-up with his clear dive mask sealed, snorkel gripped between his teeth, and both bare hands poised slightly outward for stillness, stops kicking and hangs suspended frame-center midground right before the dark underwater cavern drop-off"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "light",
+              "subStateTag": "LIGHT",
+              "content": "bright daylight pouring up through the clear algae opening backlights Mark's wetsuit silhouette and frames the glowing portal behind him against pitch-black foreground water"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "two small golden-striped fish drift lazily past the bright portal edge as stray bubbles settle against the algae floor"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "foley",
+              "sound": "slow, lingering snorkel exhale fading into deep underwater quiet"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "High-angle WS, directly above the duckweed-covered spring"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S3",
+        "initialFraming": "Inverted MS, leading Mark at algae-floor level"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S5",
+        "initialFraming": "Inverted WS, low-angle side profile along the algae horizon"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "High-angle WS, directly above the duckweed-covered spring",
+        "effectiveFraming": "High-angle WS, directly above the duckweed-covered spring",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PUSHING DOWN through the waterline while rotating 180 degrees inverted",
+        "effectiveFraming": "High-angle WS, directly above the duckweed-covered spring | PUSHING DOWN through the waterline while rotating 180 degrees inverted",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Inverted MS, leading Mark at algae-floor level",
+        "effectiveFraming": "Inverted MS, leading Mark at algae-floor level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "TRACKING BACKWARD steadily ahead of Mark",
+        "effectiveFraming": "Inverted MS, leading Mark at algae-floor level | TRACKING BACKWARD steadily ahead of Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Inverted WS, low-angle side profile along the algae horizon",
+        "effectiveFraming": "Inverted WS, low-angle side profile along the algae horizon",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "Inverted MS, leading Mark at algae-floor level | TRACKING BACKWARD steadily ahead of Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PULLING BACK smoothly",
+        "effectiveFraming": "Inverted MS, leading Mark at algae-floor level | PULLING BACK smoothly",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

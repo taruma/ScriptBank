@@ -1,0 +1,290 @@
+{
+  "snapshotHash": "c1a82441",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "An in-media-res, voyeuristic candid office planning scene set in a Japanese-style cafe workspace. Mark is sketching his next visual concept—merging script structure with editing rhythm—while hiding his reluctance to edit behind wry self-awareness. Ends on a sudden conceptual cliffhanger."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Single continuous handheld camera (CAM 01) observing from behind a foreground cedar slat partition. Mark (frame-left, washed rust-ochre corduroy overshirt over a faded vintage tee, leather-strap field watch, silver signet ring, woven bracelet) and Robert (frame-right, relaxed sage-grey waffle-knit cardigan over a cream henley, round wire-rim amber-tinted glasses, thin silver chain necklace) occupy a corner booth. Props remain grounded: fountain pen, open notebook with two parallel horizontal lines, ceramic pour-over mug, closed laptop. Robert speaks only once."
+      },
+      {
+        "id": "MB2",
+        "header": "CHARACTERS",
+        "kind": "CHARACTERS",
+        "format": "prose",
+        "body": "@image1 as Mark — washed rust-ochre corduroy overshirt with rolled cuffs over a faded vintage tee, worn leather-strap field watch, thin silver signet ring, and woven bracelet.\n@image2 as Robert — relaxed sage-grey waffle-knit cardigan over a cream henley, round wire-rim amber-tinted glasses, and a thin silver chain necklace."
+      },
+      {
+        "id": "MB3",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB3.0",
+            "key": "Camera Style",
+            "value": "Voyeuristic handheld, subtle organic breathing sway, shallow depth of field peeking past foreground cedar slats"
+          },
+          {
+            "id": "MB3.1",
+            "key": "Lighting",
+            "value": "Warm amber pendant lamps over natural daylight diffused through shoji paper partitions"
+          },
+          {
+            "id": "MB3.2",
+            "key": "Palette",
+            "value": "Warm cedar wood, cream shoji, washed rust-ochre corduroy, sage-grey knit, amber glass, matte ceramic"
+          },
+          {
+            "id": "MB3.3",
+            "key": "Audio",
+            "value": "Intimate close-mic dialogue, subtle cafe-office room tone, crisp pen-on-paper and ceramic foley"
+          }
+        ]
+      },
+      {
+        "id": "MB4",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "A narrow Japanese-style kissaten cafe workspace with warm cedar slats, shoji paper partitions, and amber pendant lamps. At a corner timber booth, Mark is seated frame-left in a rolled-cuff washed rust-ochre corduroy overshirt over a faded vintage tee, a worn leather-strap field watch and woven bracelet at his wrist and a silver signet ring on his hand, a fountain pen still beside an open notebook showing two parallel horizontal lines. Across the table frame-right, Robert is seated in a relaxed sage-grey waffle-knit cardigan over a cream henley with round wire-rim amber-tinted glasses and a thin silver chain at his collar, a ceramic pour-over mug and a closed laptop on the wood surface between them. The camera is positioned behind a foreground cedar slat partition at eye level, the wood grain softly out of focus."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark taps the tip of his fountain pen against the lower of two parallel lines in his notebook, brow furrowed"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "quietly, candid",
+              "line": "If the script already decides the pace, I don't know why I'm drawing a second line for the cut."
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "ceramic mug clinks softly as Mark nudges it aside"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "DRIFTS slightly screen-right past the cedar slat to favor Robert"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert leans back against the padded booth, fingers steepled near his chin"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "dry, amused",
+              "line": "Because you hate opening the timeline, Mark."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert tilts his head toward the closed laptop on the table"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PANS back screen-left and PUSHES IN slowly toward Mark's shoulders"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark grins sheepishly, rubbing the back of his neck"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "low, half-laughing",
+              "line": "Okay, fair. So how do I show both without admitting I'm lazy?"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "soft rustle of corduroy as Mark leans forward over the notebook"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TILTS DOWN steeply, handheld micro-jitter over the open notebook page"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark draws a sharp vertical bracket linking the top script line directly to the bottom edit line"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "fountain pen nib scratches crisply across textured paper"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SNAPS UP to a tight handheld close-up on Mark's eyes, foreground cedar edge framing screen-left"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark freezes mid-breath, eyes widening as he stares down at the bracketed page"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "hushed, sudden",
+              "line": "Wait. What if the timeline isn't—"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark slaps his palm flat over the notebook and whips his gaze toward Robert screen-right"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "foley",
+              "sound": "sharp thud of palm on paper, abrupt silence"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB2",
+        "sourceMacroBlock": "CHARACTERS"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB2",
+        "sourceMacroBlock": "CHARACTERS"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right",
+        "effectiveFraming": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "DRIFTS slightly screen-right past the cedar slat to favor Robert",
+        "effectiveFraming": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right | DRIFTS slightly screen-right past the cedar slat to favor Robert",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PANS back screen-left and PUSHES IN slowly toward Mark's shoulders",
+        "effectiveFraming": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right | PANS back screen-left and PUSHES IN slowly toward Mark's shoulders",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "TILTS DOWN steeply, handheld micro-jitter over the open notebook page",
+        "effectiveFraming": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right | TILTS DOWN steeply, handheld micro-jitter over the open notebook page",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SNAPS UP to a tight handheld close-up on Mark's eyes, foreground cedar edge framing screen-left",
+        "effectiveFraming": "HANDHELD MEDIUM TWO-SHOT from behind the cedar slat partition, slight organic sway, Mark frame-left and Robert frame-right | SNAPS UP to a tight handheld close-up on Mark's eyes, foreground cedar edge framing screen-left",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

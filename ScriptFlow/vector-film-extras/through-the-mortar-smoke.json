@@ -1,0 +1,444 @@
+{
+  "snapshotHash": "d00c69a0",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a visceral, heartbreaking continuous-shot war drama scene set in a devastated, smoke-choked city street, featuring @image1 as Mark, a battle-worn soldier, helping @image2 as Samira, a civilian, escape active artillery fire."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a single continuous camera take moving seamlessly from an extreme wide shot into an orbiting wide shot without any cuts, tracking a steady left-to-right escape trajectory through the rubble. Mark keeps a firm right-hand grip on Samira's left wrist throughout the escape while his left hand braces against cover or shields her. Accumulate ash, soot, and sweat naturally on their faces and clothing as debris falls around them. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm anamorphic handheld cinematography, natural motion blur, fine film grain, gritty handheld micro-vibration"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "scorched slate grey, pulverized concrete dust, muted olive drab, bruised amber firelight, ash white"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "overcast smoke-diffused daylight from above, intermittent warm orange ember glow and harsh blast flashes from screen-left"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "shattered urban avenue lined with collapsed brick facades, crumbled concrete slabs, overturned charred vehicles, and a sandbagged alleyway ahead"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a dust-caked olive-drab tactical combat jacket, worn plate carrier vest, dark trousers, scuffed combat boots, soot-streaked face; Samira in a torn slate-grey wool coat over a dark knit sweater, dusty trousers, scuffed leather boots, ash on her cheeks and hair"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "low continuous distant artillery rumble, wind whistling through hollow concrete, crackling distant fires"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Extreme wide shot at eye level across a vast, smoke-choked urban battlefield flanked by towering shattered apartment blocks. Far in the center-left background, Mark and Samira appear as two small, dust-covered figures crouched low behind a lone crumbled concrete slab, facing screen-right. Heavy grey smoke hangs across the empty rubble-strewn avenue stretching between the camera and their distant cover."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "EWS, eye level across the vast, smoke-choked urban battlefield"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Far in the center-left BG behind a lone crumbled concrete slab, Mark and Samira crouch low as two small dust-covered figures facing screen-right"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "heavy grey mortar smoke hangs across the empty rubble-strewn avenue"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "distant artillery thump echoing off hollow brick"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSHING IN rapidly toward WS"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, gripping Samira's left wrist firmly with his right hand, hauls Samira upright beside him and sprints toward screen-right through ankle-deep concrete rubble while Samira clutches her torn coat lapel with her right hand"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "loose plaster and grey ash cascade from a gutted storefront"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "foley",
+              "sound": "crunching boots on shattered glass and brick"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(urgent, breathless)",
+              "line": "Stay on my shoulder—do not look back!"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira, her left wrist locked in Mark's right hand, stumbles forward with her right hand pressed to her chest"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ORBITING RIGHT in WS around Mark and Samira"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira, her left wrist still held by Mark's right hand, slows mid-stride and twists her head back toward screen-left at a burning apartment stairwell, her right hand reaching briefly toward the smoke"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "orange embers swirl upward from a collapsed balcony"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "crackling timber fire and sharp metallic groan"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "dialogue",
+              "speaker": "Samira",
+              "modifiers": "(choked, heartbroken)",
+              "line": "My sister's scarf is still in there!"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, keeping his right-hand grip on Samira's left wrist, plants his boots and pivots to shield her torso with his left arm"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "a sudden mortar blast erupts close behind them toward screen-left, hurling a violent wall of dust, brick fragments, and shockwave across the pavement"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "light",
+              "subStateTag": "LIGHT",
+              "content": "harsh amber blast flash illuminates Mark's soot-streaked jaw and Samira's wide eyes"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "foley",
+              "sound": "deafening concussive boom and whistling shrapnel"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, gripping Samira's left wrist with his right hand and wrapping his left arm around her shoulders, tackles her hard into cover behind an overturned charred sedan as debris pelts the car roof"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, right hand still locked on Samira's left wrist and left hand gripping the rusted door frame, presses his forehead briefly against Samira's temple as ash settles on their shoulders"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "pulverized concrete dust rains softly over the scorched car hood"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "foley",
+              "sound": "hot metal ticking and rapid ragged breathing"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira, clutching Mark's tactical jacket sleeve with her right hand, trembles against the sedan's wheel well"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, keeping his right hand on Samira's left wrist, cups the back of Samira's head gently with his left hand and meets her eyes at close range"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(fierce, aching)",
+              "line": "I will not lose you too—move!"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira, her right hand gripping Mark's jacket sleeve, nods once through tears and braces her boots in the ash"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "foley",
+              "sound": "sharp crack of distant rifle fire"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ORBITING LEFT slightly while TRACKING RIGHT in WS"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, gripping Samira's left wrist in his right hand and keeping his left arm raised to shield her face, lunges out from behind the sedan and pulls Samira into a desperate sprint toward screen-right"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "a gust of wind parts the low smoke to reveal a narrow sandbagged alleyway ahead"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "foley",
+              "sound": "heavy boots splashing through dark rainwater puddles"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TRACKING RIGHT, settling into WS"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, right hand still locked on Samira's left wrist, drives Samira ahead of him past the sandbagged corner toward screen-right while glancing back over his shoulder"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "a heavy curtain of grey smoke swallows the ruined street behind them"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "foley",
+              "sound": "boots scraping across wet asphalt into the alley"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Samira",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "EWS, eye level across the vast, smoke-choked urban battlefield"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "EWS, eye level across the vast, smoke-choked urban battlefield",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PUSHING IN rapidly toward WS",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield | PUSHING IN rapidly toward WS",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ORBITING RIGHT in WS around Mark and Samira",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield | ORBITING RIGHT in WS around Mark and Samira",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield | ORBITING RIGHT in WS around Mark and Samira",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield | ORBITING RIGHT in WS around Mark and Samira",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield | ORBITING RIGHT in WS around Mark and Samira",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ORBITING LEFT slightly while TRACKING RIGHT in WS",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield | ORBITING LEFT slightly while TRACKING RIGHT in WS",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "TRACKING RIGHT, settling into WS",
+        "effectiveFraming": "EWS, eye level across the vast, smoke-choked urban battlefield | TRACKING RIGHT, settling into WS",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

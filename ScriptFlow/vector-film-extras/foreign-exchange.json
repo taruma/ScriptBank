@@ -1,0 +1,578 @@
+{
+  "snapshotHash": "eb1b0bd3",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a sleek 35mm neo-noir thriller scene set on a rain-slicked urban rooftop overlooking distant city lights at dusk, featuring @image1 as Mark and @image2 as Lea in a hushed, paranoid confrontation that derails when their voices inexplicably shift and they break the fourth wall."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a strict 180-degree axis along the rooftop parapet with Mark positioned frame-left facing screen-right and Lea positioned frame-right facing screen-left until both turn directly to camera at the end. Preserve the sleek car key fob in Mark's right hand and the slim dark leather clutch tucked under Lea's left arm across every cut. Keep twilight mist drifting steadily across the wet concrete and sodium-amber city glow reflecting off damp surfaces. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm anamorphic film, fine grain, shallow depth of field"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "slate twilight blue, wet asphalt charcoal, sodium-amber city glow, muted steel"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "cool overcast dusk key from above, warm amber city-light rim on shoulders and hair, soft wet-concrete bounce fill"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "weathered concrete rooftop overlook, damp poured-concrete parapet, rain-slicked asphalt deck, blurred distant metropolis skyline"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a tailored steel-grey suit jacket, open-collar midnight-black dress shirt with amber wire aviators hooked in the collar, dark trousers, black leather dress shoes, brushed-silver signet ring, and steel chronograph watch; Lea in a structured black leather blazer, ivory silk button-down, tailored black trousers, black heels, small gold hoop earrings, and slim gold wristwatch"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Hair/Makeup",
+            "value": "Lea with a deep berry lip and damp-curled hair; Mark with damp-textured hair"
+          },
+          {
+            "id": "MB2.6",
+            "key": "Audio",
+            "value": "distant low-frequency city traffic hum, light evening wind across the parapet"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "MS two-shot at eye level, 50mm anamorphic lens, angled parallel to the weathered concrete parapet. Frame-left, Mark stands facing screen-right with a sleek black car key fob gripped in his right hand and his left arm at his side. Frame-right, Lea stands three feet away facing screen-left, shoulders squared, a slim dark leather clutch tucked firmly under her left arm. Their eyes are fixed on each other against the blurred city lights beyond the parapet."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "MS two-shot, eye-level"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, car key fob gripped in his right hand, leans slightly forward, eyes narrowing as he scans Lea's face"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(low, guarded)",
+              "line": "You told him I was out of town, right?"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea stands completely still, leather clutch tucked under her left arm, holding his gaze without blinking"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MCU on Lea, OTS Mark"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea, leather clutch tucked under her left arm, lifts her chin a fraction, jaw set"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Lea",
+              "modifiers": "(cool, barely above a whisper)",
+              "line": "I told him whatever you paid me to tell him."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's blurred shoulder in frame-left foreground remains motionless"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "MCU on Mark, OTS Lea"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's jaw clenches, car key fob gripped in his right hand, and he gives a slow, grim nod"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(intense, leaning closer)",
+              "line": "Good. Let's hope he bought it."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark abruptly freezes mid-breath, eyes dropping downward, while Lea's blurred silhouette in frame-right foreground stays poised"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark raises his left hand toward his collarbone while gripping the car key fob in his right hand"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(rattled)",
+              "line": "Hold on—"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark whips his head left and right, eyes darting across the dark rooftop behind Lea"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(tense)",
+              "line": "—what just happened to my voice?"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea's blurred shoulder in frame-right foreground shifts forward"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MCU on Lea, OTS Mark"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea furrows her brow and steps closer, leather clutch tucked under her left arm"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Lea",
+              "modifiers": "(fierce, hushed)",
+              "line": "You're fine, just keep—"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea stops dead mid-word, eyes widening and lips parting as her breath catches, while Mark's blurred gaze in frame-left foreground locks onto her face"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea blinks rapidly, leather clutch clamped under her left arm, raising her right hand slightly"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Lea",
+              "modifiers": "(breathless, unsettled)",
+              "line": "Wait, why do I sound like that?"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's blurred shoulders stiffen in frame-left foreground"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "MCU on Mark, OTS Lea"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark glares past Lea into the empty night air, jaw tight, car key fob gripped in his right hand"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(sharp, furious)",
+              "line": "Seriously, turn it off—"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's scowl slackens mid-breath, eyebrows lifting as he tilts his head, listening"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea's blurred silhouette in frame-right foreground stays frozen"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark straightens his spine, car key fob in his right hand, eyes widening slightly while Lea, leather clutch tucked under her left arm, stares at him with parted lips"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(quiet, enchanted)",
+              "line": "—wait, no, hang on. I sound amazing."
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea blinks slowly and takes a half-step back, head tilting"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea searches Mark's face, leather clutch tucked under her left arm, brow knitted"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "dialogue",
+              "speaker": "Lea",
+              "modifiers": "(intense, breathless)",
+              "line": "Wait... are we even doing a scene anymore?"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's blurred silhouette holds still in frame-left foreground"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "foley",
+              "sound": "crisp, sharp cut bell ringing out across the rooftop"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's shoulders slump as he exhales, car key fob dangling loosely in his right hand, while Lea drops her weight onto one hip, leather clutch tucked under her left arm"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark glances at Lea, then turns his head straight toward the camera"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(flat, deadpan)",
+              "line": "Seriously..."
+            },
+            {
+              "id": "S10.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lea turns straight toward the camera beside him, raising her eyebrows and giving a small shrug with her right hand"
+            },
+            {
+              "id": "S10.6",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(deadpan)",
+              "line": "—what kind of script is this?"
+            },
+            {
+              "id": "S10.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Both stand side by side facing the lens in quiet stillness"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Lea",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "MS two-shot, eye-level"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S2",
+        "initialFraming": "MCU on Lea, OTS Mark"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S3",
+        "initialFraming": "MCU on Mark, OTS Lea"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "MS two-shot, eye-level",
+        "effectiveFraming": "MS two-shot, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Lea, OTS Mark",
+        "effectiveFraming": "MCU on Lea, OTS Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Mark, OTS Lea",
+        "effectiveFraming": "MCU on Mark, OTS Lea",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Mark, OTS Lea",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "MCU on Lea, OTS Mark",
+        "effectiveFraming": "MCU on Lea, OTS Mark | MCU on Lea, OTS Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Lea, OTS Mark | MCU on Lea, OTS Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "MCU on Mark, OTS Lea",
+        "effectiveFraming": "MCU on Mark, OTS Lea | MCU on Mark, OTS Lea",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MS two-shot, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Lea, OTS Mark | MCU on Lea, OTS Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MS two-shot, eye-level",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": [
+      {
+        "id": "camera-redef-5-CAM03",
+        "ruleId": "camera-redefinition-guard",
+        "ruleName": "Camera Re-Definition & Oner Jump-Cut Guard",
+        "lens": "Lens 1: Spatial & Optics",
+        "severity": "warning",
+        "targetPhase": "execution",
+        "targetId": "S5",
+        "message": "[CAM 03] re-declares static framing \"MCU\" in S5 (already established in S2).",
+        "repairHint": "Use a bare recall ([CAM 03] ->) to hold/return to this setup, an operator move ([CAM 03] PAN / CRANING / TRACKING ->) to reframe continuously, or cut to a new camera slot.",
+        "excerpt": "[CAM 03] MCU on Lea, OTS Mark"
+      },
+      {
+        "id": "camera-redef-7-CAM02",
+        "ruleId": "camera-redefinition-guard",
+        "ruleName": "Camera Re-Definition & Oner Jump-Cut Guard",
+        "lens": "Lens 1: Spatial & Optics",
+        "severity": "warning",
+        "targetPhase": "execution",
+        "targetId": "S7",
+        "message": "[CAM 02] re-declares static framing \"MCU\" in S7 (already established in S3).",
+        "repairHint": "Use a bare recall ([CAM 02] ->) to hold/return to this setup, an operator move ([CAM 02] PAN / CRANING / TRACKING ->) to reframe continuously, or cut to a new camera slot.",
+        "excerpt": "[CAM 02] MCU on Mark, OTS Lea"
+      }
+    ]
+  }
+}

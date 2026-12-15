@@ -1,0 +1,275 @@
+{
+  "snapshotHash": "c3a84048",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Short, voyeuristic in-media-res office-cafe sequence capturing @image1 as Mark mid-thought as he pitches his next system idea to @image2 as Robert, ending on a sharp cliffhanger."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Continuous handheld voyeuristic single-camera coverage ([CAM 01]) observing from across a European-style cafe workspace, partially obscured by foreground glassware. Candid office-style cadence; Robert speaks only one line. Distinct wardrobes: Mark in a rumpled charcoal turtleneck under an olive overshirt with rolled sleeves; Robert in a crisp navy blazer over a white oxford collar."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "LENS",
+            "value": "35mm anamorphic, shallow depth of field, subtle handheld micro-shake"
+          },
+          {
+            "id": "MB2.1",
+            "key": "LIGHTING",
+            "value": "Overcast morning daylight through tall arched European street windows, warm tungsten practicals over the espresso counter"
+          },
+          {
+            "id": "MB2.2",
+            "key": "PALETTE",
+            "value": "Warm espresso browns, muted olive, cream marble, brushed brass"
+          },
+          {
+            "id": "MB2.3",
+            "key": "TEXTURE",
+            "value": "Naturalistic 35mm film grain, soft window reflections"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "European-style cafe office interior at mid-morning. Tall arched windows along frame-left with sheer linen curtains, dark walnut wainscoting, bentwood bistro chairs, and a marble-topped table at center. An espresso bar with brass trim and stacked ceramic cups sits softly out of focus in the background. MARK in a rumpled charcoal turtleneck under an olive overshirt with rolled sleeves, sits screen-left facing screen-right, elbows on the marble table over an open notebook and a half-empty espresso cup. ROBERT in a crisp navy blazer over a white oxford shirt, sits screen-right facing screen-left, posture upright with both hands resting beside a closed laptop. A tall glass water carafe and a brass table lamp stand in the soft foreground near frame-right, partially framing the two men."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "HANDHELD VOYEURISTIC MEDIUM TWO-SHOT PAST FOREGROUND CARAFE"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark taps the margin of his open notebook with a silver pen, leaning forward toward screen-right"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "candid, fast-paced",
+              "line": "The first pass catches the obvious rules automatically, no human needed."
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark flicks his pen lightly against the rim of his espresso cup, eyes narrowed in thought"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "foley",
+              "sound": "delicate ceramic clink"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark rubs the back of his neck, glancing down at the scribbled diagram in his notebook"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "dry, self-deprecating",
+              "line": "It's the second layer that's driving me crazy—it's smart, sure, but half the time it still guesses like a coin flip."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark flips a page back and flattens the crease with his palm"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "foley",
+              "sound": "crisp paper rustle"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "HANDHELD SLOW PUSH-IN PAST MARK'S SHOULDER TOWARD ROBERT"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert tilts his head slightly, his gaze fixed on Mark's notebook without touching his closed laptop"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "deadpan, quiet",
+              "line": "So you built a lint checker for a daydream—and you still need a human to tell you if it's any good."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lifts his espresso cup an inch off the saucer and sets it straight back down"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "foley",
+              "sound": "soft porcelain tap"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "HANDHELD WHIP-PAN BACK TO MARK"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark freezes mid-gesture, pen hovering over the page, staring across at Robert"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "sharp phone buzz against marble"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark glances down at the glowing phone screen beside his elbow, his jaw tightening"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "low, urgent",
+              "line": "Wait—look who just ran the prototype."
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark slides the phone face-up toward screen-right as the handheld frame holds tight on his widening eyes"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "HANDHELD VOYEURISTIC MEDIUM TWO-SHOT PAST FOREGROUND CARAFE"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "HANDHELD VOYEURISTIC MEDIUM TWO-SHOT PAST FOREGROUND CARAFE",
+        "effectiveFraming": "HANDHELD VOYEURISTIC MEDIUM TWO-SHOT PAST FOREGROUND CARAFE",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "HANDHELD VOYEURISTIC MEDIUM TWO-SHOT PAST FOREGROUND CARAFE",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "HANDHELD SLOW PUSH-IN PAST MARK'S SHOULDER TOWARD ROBERT",
+        "effectiveFraming": "HANDHELD VOYEURISTIC MEDIUM TWO-SHOT PAST FOREGROUND CARAFE | HANDHELD SLOW PUSH-IN PAST MARK'S SHOULDER TOWARD ROBERT",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "HANDHELD WHIP-PAN BACK TO MARK",
+        "effectiveFraming": "HANDHELD VOYEURISTIC MEDIUM TWO-SHOT PAST FOREGROUND CARAFE | HANDHELD WHIP-PAN BACK TO MARK",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

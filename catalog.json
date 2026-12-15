@@ -15,6 +15,26 @@
       "title": "Catch Me If You Clay",
       "clip_url": ""
     },
+    "ScriptFlow/vector-film-extras/across-the-counter.json": {
+      "title": "Across the Counter",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-across-the-counter"
+    },
+    "ScriptFlow/vector-film-extras/afternoon-overheard.json": {
+      "title": "Afternoon, Overheard",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-afternoon-overheard"
+    },
+    "ScriptFlow/vector-film-extras/backlot-trench-rehearsal.json": {
+      "title": "Backlot Trench Rehearsal",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-backlot-trench-rehearsal"
+    },
+    "ScriptFlow/vector-film-extras/beneath-the-tidal-wall.json": {
+      "title": "Beneath the Tidal Wall",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-beneath-the-tidal-wall"
+    },
+    "ScriptFlow/vector-film-extras/catch-me-if-you-clay.json": {
+      "title": "Catch Me If You Clay",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-catch-me-if-you-clay"
+    },
     "ScriptFlow/vector-film-extras/concrete-tides.json": {
       "title": "Concrete Tides",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-concrete-tides"
@@ -27,13 +47,37 @@
       "title": "Dawn Spar in the Shallows",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-13-dawn-spar-in-the-shallows"
     },
+    "ScriptFlow/vector-film-extras/dusk-on-the-gravel-shoulder.json": {
+      "title": "Dusk on the Gravel Shoulder",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-dusk-on-the-gravel-shoulder"
+    },
     "ScriptFlow/vector-film-extras/edges-in-the-wind.json": {
       "title": "Edges in the Wind",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-edges-in-the-wind"
     },
+    "ScriptFlow/vector-film-extras/first-light-soft-landing.json": {
+      "title": "First Light, Soft Landing",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-first-light-soft-landing"
+    },
+    "ScriptFlow/vector-film-extras/foreign-exchange.json": {
+      "title": "Foreign Exchange",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-foreign-exchange"
+    },
+    "ScriptFlow/vector-film-extras/golden-hour-scramble.json": {
+      "title": "Golden Hour Scramble",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-golden-hour-scramble"
+    },
+    "ScriptFlow/vector-film-extras/grief-on-the-overcast-pier.json": {
+      "title": "Grief on the Overcast Pier",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-grief-on-the-overcast-pier"
+    },
     "ScriptFlow/vector-film-extras/halfway-up.json": {
       "title": "Halfway Up",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-halfway-up"
+    },
+    "ScriptFlow/vector-film-extras/inverted-cenote.json": {
+      "title": "Inverted Cenote",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-inverted-cenote"
     },
     "ScriptFlow/vector-film-extras/margin-of-error.json": {
       "title": "Margin of Error",
@@ -43,13 +87,25 @@
       "title": "Mark Khemia",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-mark-khemia"
     },
+    "ScriptFlow/vector-film-extras/museum-heist.json": {
+      "title": "Museum Heist",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-museum-heist"
+    },
     "ScriptFlow/vector-film-extras/no-talking-just-funk.json": {
       "title": "No Talking, Just Funk",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-no-talking-just-funk"
     },
+    "ScriptFlow/vector-film-extras/overheard-in-amber.json": {
+      "title": "Overheard in Amber",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-overheard-in-amber"
+    },
     "ScriptFlow/vector-film-extras/overpass-crossfire.json": {
       "title": "Overpass Crossfire",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-overpass-crossfire"
+    },
+    "ScriptFlow/vector-film-extras/past-the-laundry-line.json": {
+      "title": "Past the Laundry Line",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-past-the-laundry-line"
     },
     "ScriptFlow/vector-film-extras/rain-pavilion-water-duel.json": {
       "title": "Rain Pavilion Water Duel",
@@ -59,13 +115,29 @@
       "title": "Robert Khemia",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-robert-khemia"
     },
+    "ScriptFlow/vector-film-extras/scarlet-poppies-to-alpine-peaks.json": {
+      "title": "Scarlet Poppies to Alpine Peaks",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-scarlet-poppies-to-alpine-peaks"
+    },
     "ScriptFlow/vector-film-extras/shattered-reservoir.json": {
       "title": "Shattered Reservoir",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-shattered-reservoir"
     },
+    "ScriptFlow/vector-film-extras/sirens-in-smoked-glass.json": {
+      "title": "Sirens in Smoked Glass",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-sirens-in-smoked-glass"
+    },
+    "ScriptFlow/vector-film-extras/sun-soaked-ramble.json": {
+      "title": "Sun-Soaked Ramble",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-sun-soaked-ramble"
+    },
     "ScriptFlow/vector-film-extras/the-bell-jar-containment.json": {
       "title": "The Bell-Jar Containment",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-the-bell-jar-containment"
+    },
+    "ScriptFlow/vector-film-extras/the-footbridge-impasse.json": {
+      "title": "The Footbridge Impasse",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-the-footbridge-impasse"
     },
     "ScriptFlow/vector-film-extras/the-ice-ring-thread.json": {
       "title": "The Ice-Ring Thread",
@@ -75,6 +147,10 @@
       "title": "The Meridian Vault",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-the-meridian-vault"
     },
+    "ScriptFlow/vector-film-extras/through-the-mortar-smoke.json": {
+      "title": "Through the Mortar Smoke",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-through-the-mortar-smoke"
+    },
     "ScriptFlow/vector-film-extras/tide-amber.json": {
       "title": "Tide & Amber",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-tide-amber"
@@ -82,6 +158,14 @@
     "ScriptFlow/vector-film-extras/tidebreaker.json": {
       "title": "Tidebreaker",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-tidebreaker"
+    },
+    "ScriptFlow/vector-film-extras/tiki-taka-solo.json": {
+      "title": "Tiki-Taka Solo",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-tiki-taka-solo"
+    },
+    "ScriptFlow/vector-film-extras/where-the-room-breaks.json": {
+      "title": "Where the Room Breaks",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-where-the-room-breaks"
     }
   },
   "agent_packs": {

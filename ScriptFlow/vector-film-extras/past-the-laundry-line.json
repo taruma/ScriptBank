@@ -1,0 +1,335 @@
+{
+  "snapshotHash": "8a6db173",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create an early-1920s adventure scene set on sunlit Istanbul rooftops, featuring @image1 as Mark and @image2 as Robert scouting a shadowed courtyard archway from a high rooftop terrace in one continuous aerial shot, as Mark urges a fearless airborne line of sight over Robert's cautious stair-bound approach."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Keep Robert positioned frame-left on the terrace with both hands planted on the stone parapet and Mark frame-right with his brown leather briefcase tucked securely under his left arm whenever visible on the terrace. Maintain warm late-afternoon sunlight from frame-left across the rooftops and terrace, illuminating the west courtyard wall while shadowing the opposite wall below, shifting to cool interior shadow only inside the lower vaulted archway. Ensure the camera follows one unbroken forward-facing trajectory—crossing the open rooftop gap before arcing wide around the awning corner to eye level over the courtyard void, pulling clear over open air before banking into the courtyard descent, and rolling level before entering the ground-floor archway."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Crisp wide-angle FPV cinematography in one unbroken continuous take, smooth stabilized glide during terrace dialogue, unlocked horizon banking on drops, natural motion blur"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Wardrobe",
+            "value": "Robert in ivory belted safari coat, patterned ascot, pith helmet, and amber tortoiseshell double-bridge glasses; Mark in khaki double-breasted safari coat, burgundy wool bowler hat, striped collared shirt, and brown leather briefcase (terrace & wardrobe reference: @image3)"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Audio",
+            "value": "Dry rooftop wind, distant harbor gulls and street murmur, subtle cloth rustle"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM FPV] Ultra-wide unobstructed forward-mounted aerial lens, poised motionless beside the terracotta eaves of an adjacent rooftop looking across an open rooftop gap toward the shaded side corner of a cream canvas terrace awning ahead in the midground, with the terrace occupants hidden behind the awning corner. Warm late-afternoon sunlight grazes frame-left across clay tiles while domed rooftops and slender minarets rise across the hazy background skyline."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "FPV",
+              "content": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(O.S., dry, exasperated)",
+              "line": "Useless from up here. Can't see inside the archway."
+            },
+            {
+              "id": "S1.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "FPV",
+              "content": "ARCING smoothly wide around the awning fringe out over the open courtyard drop to face the stone parapet at eye level"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "brief rushing slipstream over clay eaves"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "FPV",
+              "content": "DRIFTING slowly at eye level over the courtyard void facing Robert and Mark beneath the overhead cream canvas awning, wicker armchairs and a small round table behind them in the midground against sunlit domed rooftops in the background, warm golden sun from frame-left"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert stands frame-left in the midground facing the courtyard drop with both hands planted flat on the stone parapet in the foreground, squinting down past the coping edge; Mark stands beside him frame-right in the midground with his brown leather briefcase tucked firmly under his left arm and his right hand relaxed at his side"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(matter-of-fact)",
+              "line": "Because you're standing still."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark leans slightly forward over the stone parapet, gesturing downward toward the courtyard gap with his right hand while keeping the briefcase tucked under his left arm"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "line": "Drop off the ledge, bank past the laundry line, straight through."
+            },
+            {
+              "id": "S2.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert turns his head screen-right toward Mark while keeping both hands anchored on the stone parapet"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "FPV",
+              "content": "DRIFTING gently back over the open drop while holding a balanced two-shot across the stone parapet"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert, frame-left with both hands on the parapet, holds a flat deadpan stare screen-right; Mark, frame-right straightening back upright with the briefcase tucked under his left arm, faces screen-left watching him calmly"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(dry, deadpan)",
+              "line": "We're not birds, Mark."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark tilts his free right hand sideways in a smooth banking arc from frame-right down toward the open courtyard below"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(quiet grin)",
+              "line": "No. Just imagine that view."
+            },
+            {
+              "id": "S3.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert glances down past the stone parapet edge into the courtyard well, his brow knitting slightly"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "FPV",
+              "content": "ARCING cleanly 180 degrees out over open courtyard air away from the stone parapet, pitching forward into a smooth steep glide down into the narrow courtyard well"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "A warm sunlit brick facade slides down frame-left and a shaded plaster wall rises frame-right as twin clotheslines strung with fluttering white sheets and shirts stretch mid-drop above an open shadowed stone archway centered ahead across the cobblestones"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "sudden slipstream rush in open air"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "FPV",
+              "content": "BANKING smoothly left around the fluttering sheets and shirts along the lower clothesline while descending cleanly, rolling level onto the dark stone archway framed straight ahead at ground height"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "foley",
+              "sound": "crisp snap of taut laundry cloth"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "FPV",
+              "content": "GLIDING level straight beneath the stone lintel through the open archway"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Warm courtyard daylight drops abruptly into cool vaulted interior shadow, damp masonry walls narrowing on frame-left and frame-right along a dimly lit passage extending straight ahead"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "muffled doorway pressure drop"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(O.S., dry)",
+              "line": "Still taking the stairs."
+            },
+            {
+              "id": "S6.5",
+              "dimension": "foley",
+              "sound": "hollow interior stone echo"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "FPV": {
+        "subStateTag": "CAM",
+        "identifier": "FPV",
+        "establishedAt": "S1",
+        "initialFraming": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "FPV",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner",
+        "effectiveFraming": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "FPV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "DRIFTING slowly at eye level over the courtyard void facing Robert and Mark beneath the overhead cream canvas awning, wicker armchairs and a small round table behind them in the midground against sunlit domed rooftops in the background, warm golden sun from frame-left",
+        "effectiveFraming": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner | DRIFTING slowly at eye level over the courtyard void facing Robert and Mark beneath the overhead cream canvas awning, wicker armchairs and a small round table behind them in the midground against sunlit domed rooftops in the background, warm golden sun from frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "FPV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "DRIFTING gently back over the open drop while holding a balanced two-shot across the stone parapet",
+        "effectiveFraming": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner | DRIFTING gently back over the open drop while holding a balanced two-shot across the stone parapet",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "FPV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING cleanly 180 degrees out over open courtyard air away from the stone parapet, pitching forward into a smooth steep glide down into the narrow courtyard well",
+        "effectiveFraming": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner | ARCING cleanly 180 degrees out over open courtyard air away from the stone parapet, pitching forward into a smooth steep glide down into the narrow courtyard well",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "FPV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "BANKING smoothly left around the fluttering sheets and shirts along the lower clothesline while descending cleanly, rolling level onto the dark stone archway framed straight ahead at ground height",
+        "effectiveFraming": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner | BANKING smoothly left around the fluttering sheets and shirts along the lower clothesline while descending cleanly, rolling level onto the dark stone archway framed straight ahead at ground height",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "FPV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "GLIDING level straight beneath the stone lintel through the open archway",
+        "effectiveFraming": "PUSHING forward swiftly across the open rooftop gap toward the canvas awning corner | GLIDING level straight beneath the stone lintel through the open archway",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

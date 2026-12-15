@@ -1,0 +1,508 @@
+{
+  "snapshotHash": "13d0b2a4",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a candid, in-media-res behind-the-scenes documentary oner following casual visitor @image1 as Ruby guiding fellow visitor @image2 as Rosa through a war-film trench set, as actors @image3 as Mark and @image4 as Robert—playing an infantry scout and a field surgeon—rehearse lines moments before rolling on their final shot."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain one unbroken handheld documentary tracking perspective as Ruby leads Rosa along wet duckboards past a tall head-high burlap sandbag bend that hides the rehearsal alcove until the camera arcs left around it. Preserve consistent left-to-right spatial lanes so all four characters stay clear of each other, keep Mark holding folded script pages in his left hand until pocketing them on the final call, and keep Robert wearing thin round gold-wire vintage eyeglasses with his hands free in his greatcoat pockets. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Handheld 16mm-style documentary vlog footage, organic shoulder-rig micro-shake, natural depth of field, crisp grain"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Muddy umber, olive drab, charcoal wool, sandbag burlap tan, forest flannel green, burnt rust corduroy, cool slate smoke"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Overcast grey sky diffused through atmospheric haze, warm tungsten work-lights glowing inside sandbag alcoves"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Outdoor war-movie backlot featuring wet wooden duckboard trenches, tall head-high burlap sandbag walls, coiled power cables, and distant prop craters"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Ruby wearing an unbuttoned forest-green flannel overshirt over a heather-grey crewneck tee, relaxed charcoal trousers, mud-flecked canvas sneakers, and a visitor pass lanyard; Rosa wearing an open burnt-rust corduroy jacket over an off-white ribbed long-sleeve top, dark straight-leg jeans, scuffed tan ankle boots, and a red visitor pass lanyard; Mark wearing a strapped steel combat helmet over damp swept-back wavy hair, a mud-caked olive wool infantry tunic, canvas ammo bandolier, vintage field-radio pack, and heavy combat boots, with mud and charcoal soot smeared across his left cheek; Robert wearing thin round gold-wire vintage eyeglasses, a weathered charcoal-grey wool officer greatcoat open over a clean cream linen shirt, dark trousers, and muddy boots, with pomade-combed silver curls dusted in grey ash and a subtle healed brow scar"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Constant low hum of portable set generators, muted crew chatter, faint metallic rigging clinks"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Handheld documentary medium shot at eye level inside a narrow mud-walled trench lined with wet wooden duckboards and a tall head-high burlap sandbag wall ahead. In the center midground, Ruby stands three-quarter turned toward screen-right in her forest-green flannel overshirt and visitor lanyard, her gaze turned back over her left shoulder. Just behind her in the left foreground, Rosa stands angled toward screen-right in her burnt-rust corduroy jacket and red visitor pass lanyard, her eyes fixed down the smoky boards."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby leads Rosa along wet wooden duckboards toward screen-right past a tall head-high burlap sandbag wall"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Low grey stage smoke rolls across the trench timbers while an amber work-light glows ahead"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "rubber soles squelching on wet wooden duckboards"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby glances back in three-quarter profile toward Rosa, pointing down at a muddy puddle beside the boards"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "modifiers": "(half-smiling, casual)",
+              "line": "Stay on the wood."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa steps carefully over a coiled black cable, grinning down at her tan boots"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby and Rosa flatten briefly against the tall screen-left sandbag wall as a crew grip passes on the right carrying a coiled cable"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "foley",
+              "sound": "clanking metal rigging and distant radio squelch"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "modifiers": "(hushed, grinning)",
+              "line": "Did you tell Mark?"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby shakes her head once with a quick wink and steps toward the sandbag corner"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ARCING LEFT around the tall sandbag corner to reveal the open rehearsal alcove"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Ruby frame-left FG angled screen-right; Rosa frame-left MG facing screen-right; Mark frame-center MG angled screen-right; Robert frame-right MG facing screen-left"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, wearing his strapped steel helmet and holding folded script pages in his left hand, runs quiet lines beside Robert, who stands facing him in thin round gold-wire eyeglasses with both hands in his greatcoat pockets"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Warm tungsten alcove light catches drifting grey haze above a wooden ammo crate"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby nudges Rosa clear into view as Mark looks up from his script pages and turns left toward Rosa, his mud-streaked scowl breaking into a stunned grin"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(dropping character, surprised)",
+              "line": "Wait—Rosa?"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "foley",
+              "sound": "rustling paper script pages"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSHING IN gently to a loose handheld four-shot framing all four clearly"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa gives a bright two-handed wave while Robert smiles warmly behind his thin round gold-wire eyeglasses, keeping his hands in his greatcoat pockets"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "(dry, deadpan)",
+              "line": "Don't distract him. He barely knows his cues."
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark laughs, tapping his folded script pages against his thigh while Rosa grins across at him"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "modifiers": "(teasing, low)",
+              "line": "Better not blow the last shot."
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shakes his head with an amused smirk"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "dialogue",
+              "speaker": "Assistant Director",
+              "modifiers": "(O.S., shouting)",
+              "line": "Lock it up! Final take—marks!"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Twin smoke vents pour dense grey haze down the main trench rails"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shoves his folded script pages into his olive tunic pocket while Ruby taps Rosa's arm and motions backward"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "foley",
+              "sound": "sharp wooden slate clack off-screen"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PANNING RIGHT to follow Mark and Robert stepping rightward onto the main trench marks"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-center MG facing screen-right; Robert frame-right MG facing screen-right"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark and Robert step onto their trench marks as Ruby and Rosa clear cleanly out of frame-left"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "modifiers": "(O.S., hushed)",
+              "line": "Back—out of frame."
+            },
+            {
+              "id": "S9.5",
+              "dimension": "foley",
+              "sound": "boots crunching on wet wooden duckboards"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark adjusts his helmet strap once and settles into grim stillness beside Robert, who stands tall in his charcoal greatcoat and thin round gold-wire eyeglasses staring down the smoky trench"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Dense grey battlefield smoke drifts past their boots in the flickering amber work-light"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "foley",
+              "sound": "pressurized smoke-vent hiss and distant prop detonation thud"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Ruby",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Rosa",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image3",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image4",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING LEFT around the tall sandbag corner to reveal the open rehearsal alcove",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa | ARCING LEFT around the tall sandbag corner to reveal the open rehearsal alcove",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa | ARCING LEFT around the tall sandbag corner to reveal the open rehearsal alcove",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PUSHING IN gently to a loose handheld four-shot framing all four clearly",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa | PUSHING IN gently to a loose handheld four-shot framing all four clearly",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa | PUSHING IN gently to a loose handheld four-shot framing all four clearly",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa | PUSHING IN gently to a loose handheld four-shot framing all four clearly",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PANNING RIGHT to follow Mark and Robert stepping rightward onto the main trench marks",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa | PANNING RIGHT to follow Mark and Robert stepping rightward onto the main trench marks",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Handheld documentary MS, eye level, TRACKING FORWARD behind Ruby and Rosa | PANNING RIGHT to follow Mark and Robert stepping rightward onto the main trench marks",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "snapshotHash": "d555cd7a",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a high-energy, visually striking K-pop music video featuring @image1 as Fiona, a magnetic pop vocalist, and @image2 as Evan, a dynamic contemporary dancer and vocalist, synchronizing high-precision performance and vocal delivery within an ultramodern reflective brutalist pavilion."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Pacing, editing, and rapid transitions and cuts must be driven entirely by the 120 BPM tempo of music. Maintain strict 180-degree axis discipline during rapid whip pans between Fiona occupying frame-left coordinates and Evan anchoring frame-right depths. Ensure architectural reflections across monolithic smoked-glass panels preserve spatial permanence and physical actor coordinates without geometric warping. Preserve persistent optical flares originating from overhead vertical kinetic light battens, preventing unmotivated illumination resets across rhythmic camera cuts."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm digital anamorphic capture, razor-sharp edge contrast, pristine cinematic grain, wide aspect ratio"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Cold electric cobalt, deep midnight obsidian, vivid acid magenta accents, and reflective chrome highlights"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "High-contrast fashion rim lighting driven by motorized vertical RGB LED battens, hard directional key lights, and deep diffused floor uplighting bouncing off wet-look polished concrete"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "An expansive brutalist minimalist gallery pavilion framed by soaring polished concrete pillars and floor-to-ceiling smoked-glass panels. Mirrored floor surfaces create crisp vertical reflections of ambient architecture, while an open mezzanine overhead casts rhythmic slatted shadows across the central performance stage. Atmospheric haze lingers evenly at knee height, catching laser-sharp light ribbons."
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Fiona wearing an oversized structured cobalt-blue patent vinyl trench coat over a high-neck ribbed silver metallic knit crop top, paired with tailored wide-leg obsidian cargo trousers tucked into glossy lug-sole platform combat boots, accessorized with stacked polished chrome chain chokers and industrial ear cuffs; Evan wearing an asymmetrical distressed midnight-black calfskin biker jacket layered over an optic-white elongated raw-hem jersey shirt, paired with tapered charcoal pleated trousers and polished steel Cuban-link wrist cuffs"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Hair/Makeup",
+            "value": "Fiona styled with a sleek high-gloss blunt bob with feathered brow-skimming bangs, dewy glass-skin finish, sharp graphic wing eyeliner, and soft berry-tinted glossed lips; Evan styled with textured tousled dark waves with center-parted curtain fringe, clean matte complexion, defined jawline contour, and faint natural lip tint"
+          },
+          {
+            "id": "MB2.6",
+            "key": "Audio",
+            "value": "Studio-mastered contemporary K-pop and R&B track @audio1 driving full playback mix, featuring pulsing 120 BPM bass kicks, crisp syncopated hi-hats, and polished vocal multi-tracks"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "MCU, eye-level, framing Fiona off-center left in the mid-ground, her torso angled slightly inward while her head is turned half-profile toward the lens. Her chin is tilted subtly downward with eyes locked directly forward, right hand loosely resting against the notched collar of her cobalt coat. Evan stands in deep background frame-right as a sharp silhouette against a glowing electric-blue vertical light bar. The foreground remains empty and clean, revealing the glossy, mirror-finish concrete floor beneath them reflecting the vertical overhead neon geometry."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "timestamp": "00:00 - 00:02",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "MCU, eye-level, static lockoff on Fiona off-center left"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona tilts her chin upward, maintaining direct piercing eye contact with the camera lens"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "tier2",
+              "subStateTag": "LIPSYNC",
+              "content": "Fiona sings: \"Don't call call call\""
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona lowers her eyelashes halfway, holding her right hand poised against her collarbone in motionless poise."
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "timestamp": "00:02 - 00:04",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "MCU, rapid kinetic tracking push toward Fiona, executing a dynamic whip pan to the right on the final beat"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona snaps her head rightward with sharp rhythmic precision"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "tier2",
+              "subStateTag": "LIPSYNC",
+              "content": "Fiona sings: \"None of them hold you tight like me\""
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona finishes the vocal phrase with parted lips, her left shoulder dipping as the whip pan blurs the frame."
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "timestamp": "00:04 - 00:05",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "MS, low-angle on Evan in mid-ground, resolving instantly from whip pan blur to sudden lockoff"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan stands with his back half-turned to the lens, shoulders rigid against the blue neon pillar"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "MUSIC",
+              "content": "\"Please don't you chase it\""
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan clenches his left hand into a tight fist at his side, tension rippling through his upper back."
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "timestamp": "00:05 - 00:07",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "MCU, Dutch angle tilting upward, tracking Evan as he pivots"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan sharply turns his torso toward the lens, chest expanding with an assertive breath"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "tier2",
+              "subStateTag": "LIPSYNC",
+              "content": "Evan sings: \"The sirens call\""
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan fixes an intense gaze past the lens, fingers lightly brushing the lapel of his black biker jacket."
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "timestamp": "00:07 - 00:10",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "MWS, rapid 180-degree orbital dolly moving screen-left to screen-right, capturing Evan in mid-ground and Fiona entering foreground profile"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan steps forward in sync with the heavy rhythm, gesturing downward with open palms"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "LIPSYNC",
+              "content": "Evan sings: \"Darling you know that I can't reach through all this silence\""
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan holds his finishing dance stance, weight settled over his back foot as Fiona crosses into the foreground plane."
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "timestamp": "00:10 - 00:11",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "CU, high-speed tracking drift on Fiona's mirrored reflection in the smoked-glass panel"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona glides smoothly through the frame without looking back, lips unmoving"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "MUSIC",
+              "content": "\"(silence)\""
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona's reflection dissolves into deep shadow as she clears the glass pane."
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "timestamp": "00:11 - 00:14",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "WS, wide tracking dolly retreating backward along the mirrored floor corridor, keeping Fiona frame-left and Evan frame-right"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona glides forward with rhythmic swagger, hands slipping into her vinyl coat pockets"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "tier2",
+              "subStateTag": "LIPSYNC",
+              "content": "Fiona sings: \"I dropped the letters outside your door\""
+            },
+            {
+              "id": "S7.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona halts in place, cocking her head over her left shoulder while maintaining locked eye contact."
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "timestamp": "00:14 - 00:18",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "MCU, circular tracking arc gliding around Evan as he advances into the shared mid-ground space"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan extends his right arm forward with open fingers before pressing his hand flat to his chest"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "tier2",
+              "subStateTag": "LIPSYNC",
+              "content": "Evan sings: \"It is the only road to show you that I mean it\""
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan slowly drops his chin, shoulders settling as his fingers remain resting flat against his sternum."
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "timestamp": "00:18 - 00:20",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "MS, centered lockoff capturing both performers standing back-to-back beneath the vertical neon light array"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Fiona stands rigid on frame-left staring past camera-left, while Evan anchors frame-right staring past camera-right"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Both performers take one deep synchronized breath, freezing in place as the overhead LED battens fade to stark silhouettes."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Fiona",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Evan",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "discontinuous_montage",
+    "cameraSlots": {},
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "MCU, eye-level, static lockoff on Fiona off-center left",
+        "effectiveFraming": "MCU, eye-level, static lockoff on Fiona off-center left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "MCU, rapid kinetic tracking push toward Fiona, executing a dynamic whip pan to the right on the final beat",
+        "effectiveFraming": "MCU, rapid kinetic tracking push toward Fiona, executing a dynamic whip pan to the right on the final beat",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "MS, low-angle on Evan in mid-ground, resolving instantly from whip pan blur to sudden lockoff",
+        "effectiveFraming": "MS, low-angle on Evan in mid-ground, resolving instantly from whip pan blur to sudden lockoff",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "MCU, Dutch angle tilting upward, tracking Evan as he pivots",
+        "effectiveFraming": "MCU, Dutch angle tilting upward, tracking Evan as he pivots",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "MWS, rapid 180-degree orbital dolly moving screen-left to screen-right, capturing Evan in mid-ground and Fiona entering foreground profile",
+        "effectiveFraming": "MWS, rapid 180-degree orbital dolly moving screen-left to screen-right, capturing Evan in mid-ground and Fiona entering foreground profile",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "CU, high-speed tracking drift on Fiona's mirrored reflection in the smoked-glass panel",
+        "effectiveFraming": "CU, high-speed tracking drift on Fiona's mirrored reflection in the smoked-glass panel",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "WS, wide tracking dolly retreating backward along the mirrored floor corridor, keeping Fiona frame-left and Evan frame-right",
+        "effectiveFraming": "WS, wide tracking dolly retreating backward along the mirrored floor corridor, keeping Fiona frame-left and Evan frame-right",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "MCU, circular tracking arc gliding around Evan as he advances into the shared mid-ground space",
+        "effectiveFraming": "MCU, circular tracking arc gliding around Evan as he advances into the shared mid-ground space",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "MS, centered lockoff capturing both performers standing back-to-back beneath the vertical neon light array",
+        "effectiveFraming": "MS, centered lockoff capturing both performers standing back-to-back beneath the vertical neon light array",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "snapshotHash": "4bc36fc5",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a tense, naturalistic 10-second domestic drama scene in a cramped apartment kitchen at dusk, featuring @Rosa as Mara and @Evan as Devon as Mara confronts Devon over a hidden transfer letter."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain the 180-degree axis across the kitchen peninsula counter, keeping Mara positioned screen-left facing screen-right and Devon positioned screen-right facing screen-left throughout. Anchor the creased folded letter at the center of the stone countertop once slammed down. Preserve Mara's tear-streaked cheeks and Devon's averted, downward gaze across every angle. Keep physical motion grounded in natural weight and kitchen acoustics without abrupt teleportation."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm naturalistic drama cinematography, subtle handheld breathing, shallow depth of field, fine film grain"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "cool twilight slate blue, muted warm tungsten under-cabinet amber, cream ceramic, brushed stainless steel"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "cool overcast dusk window light from screen-left balanced against a warm under-cabinet practical glow across the counter"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "cramped apartment kitchen at dusk with a matte stone peninsula counter in midground, ceramic mug and dish rack near the sink behind, muted tiled backsplash"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mara in an oversized oatmeal knit cardigan over a faded charcoal crewneck tee and dark jeans, hair loose with bleached front streaks; Devon in a rumpled slate-blue button-down shirt with rolled forearms and dark chinos"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "quiet refrigerator hum, faint distant street murmur"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "MS two-shot at eye level across the cramped apartment kitchen peninsula counter. Frame-left, Mara stands facing screen-right with tears pooling along her lower lashes, gripping a creased folded white letter in her right hand raised just above the stone surface. Frame-right, Devon stands behind the counter facing screen-left in a rumpled slate-blue shirt, hands resting slackly near the sink edge."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mara, tears spilling down her cheeks, slams the creased folded letter flat onto the counter with her right hand while Devon flinches back a step"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "sharp paper slap on stone"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TILTS DOWN sharply onto the countertop"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mara draws her right hand back toward frame-left, leaving the folded letter lying flat in the center of the stone counter"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "MCU on Mara, frame-left facing screen-right"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mara, wet tears streaking her cheeks, leans forward slightly with eyes locked screen-right"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Mara",
+              "language": "English",
+              "modifiers": "(voice breaking, rapid)",
+              "line": "I knew about the transfer for three weeks, Devon."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mara swipes a tear from her cheek with her left wrist, breathing sharply"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Devon",
+              "language": "English",
+              "modifiers": "(O.S., quiet)",
+              "line": "Mara, wait—"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mara shakes her head sharply, cutting him off"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MCU on Devon, frame-right facing screen-left"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Devon stands stiffly with shoulders hunched, eyes dropping away toward the lower countertop"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Mara",
+              "language": "English",
+              "modifiers": "(O.S., bitter)",
+              "line": "Every morning across this counter—"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Devon swallows hard and shifts his weight slightly back without lifting his eyes"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "dialogue",
+              "speaker": "Mara",
+              "language": "English",
+              "modifiers": "(O.S., trembling)",
+              "line": "—and you never once looked me in the eye."
+            },
+            {
+              "id": "S3.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Devon blinks slowly, presses his lips together, and keeps his gaze pinned downward"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "PULLING BACK to MS two-shot across the counter"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mara stands frame-left, tear-streaked and gripping the counter edge with both hands, chest heaving; Devon stands frame-right a step back with his eyes fixed on the folded letter lying flat between them"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Devon parts his lips slightly, then shuts his mouth and drops his chin"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@Rosa",
+        "name": "Mara",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@Evan",
+        "name": "Devon",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": ""
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "MCU on Mara, frame-left facing screen-right"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S3",
+        "initialFraming": "MCU on Devon, frame-right facing screen-left"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Mara, frame-left facing screen-right",
+        "effectiveFraming": "MCU on Mara, frame-left facing screen-right",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Devon, frame-right facing screen-left",
+        "effectiveFraming": "MCU on Devon, frame-right facing screen-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PULLING BACK to MS two-shot across the counter",
+        "effectiveFraming": "MCU on Devon, frame-right facing screen-left | PULLING BACK to MS two-shot across the counter",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "snapshotHash": "73288f3c",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a joyful, wondrous live-action and 2D-animation hybrid comedy scene set in a sun-drenched cobbled alleyway in Turkey, featuring @image1 as Mark and @image2 as Lucas sharing an unhurried afternoon walk mid-conversation."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a continuous Steadicam oner moving down the alley with Mark on frame-left and Lucas on frame-right, preserving natural scale with Lucas at waist height. Keep the brown paper bakery bag in Mark's left hand and the torn sesame simit in his right, and keep the whole simit in Lucas's right hand with his left hand steadying his woven straw sling bag. Ground 2D cel-shaded Lucas in the live-action space with crisp sunlit contact shadows on the cobblestones. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm live-action photography composited seamlessly with crisp hand-drawn 2D cel animation, natural film grain"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "warm terracotta, sun-bleached limestone, vibrant magenta bougainvillea, olive green, toasted sesame gold"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "high afternoon Mediterranean sunlight, dappled leaf shadows, warm bounce light off limestone walls"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "narrow cobbled Turkish alleyway, whitewashed stone facades, terracotta planters, overhead bougainvillea trellises, wooden shutters"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in an open off-white linen button-down shirt with rolled sleeves over a faded terracotta crew-neck tee, sand-colored chinos, and worn tan leather loafers; Lucas in a bright teal-blue short-sleeved camp-collar shirt, khaki cargo shorts, and a small woven straw crossbody sling bag"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "distant tram bell, sparrows in the trellises, warm breeze through leaves, faint street chatter"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Low-angle Steadicam MS at waist height, framed down a sun-drenched cobbled alleyway toward sunlit limestone walls. Frame-left midground, Mark stands mid-stride facing camera, a brown paper bakery bag in his left hand and a torn piece of sesame simit in his right hand. Frame-right midground, 2D-animated Lucas stands at Mark's waist height facing camera, a whole sesame simit in his right hand and his left hand resting on his woven straw sling bag, his wide yellow gaze directed up toward overhead bougainvillea."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark walks forward down the cobbles frame-left, brown paper bag in his left hand and torn simit in his right, while Lucas hops in rhythm beside him frame-right, whole simit in his right hand and left hand resting on his woven straw sling bag"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "cobbles clacking under leather loafers, soft webbed slaps"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Steadicam ARCING RIGHT around them to a low two-shot profile"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark glances down at Lucas with an amused grin, paper bag in his left hand and torn simit in his right, while Lucas tilts his head back in wonder at the overhead bougainvillea, whole simit in his right hand and left hand on his woven straw sling bag"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "amused, casual",
+              "line": "You told the baker you were my nephew."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas blinks his wide yellow eyes upward, beaming as dappled sunlight slides across his green skin"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Steadicam PUSHING IN and CRANE-RISING over Lucas's shoulder toward Mark"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas, whole simit in his right hand and left hand steadying his woven straw sling bag, hops onto a low stone doorstep to match Mark's eye level"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Lucas",
+              "modifiers": "blithely, wondrous",
+              "line": "He didn't ask which side of the family."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark laughs softly, tearing a bite from the simit in his right hand while shifting the paper bag in his left hand"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Steadicam WHIP-PANNING DOWN to follow Lucas off the step, then TRACKING alongside them"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas drops lightly onto the cobbles with his camp-collar shirt fluttering, whole simit in his right hand and left hand on his woven straw sling bag, as Mark walks beside him with the paper bag in his left hand and simit in his right"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "dryly, warm",
+              "line": "Next time, don't tip him in river pebbles."
+            },
+            {
+              "id": "S4.4",
+              "dimension": "foley",
+              "sound": "soft webbed thud on cobbles, loafers scuffing stone"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Steadicam PULLING BACK and CRANE-RISING high above the alleyway"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas looks up at Mark with a serene grin, whole simit in his right hand and left hand on his woven straw sling bag, while Mark walks on with the paper bag in his left hand and torn simit in his right"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Lucas",
+              "modifiers": "matter-of-fact",
+              "line": "They were very round pebbles."
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shakes his head, laughing, as both continue together down the sun-drenched alley toward the warm afternoon haze"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Lucas",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas",
+        "effectiveFraming": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "Steadicam ARCING RIGHT around them to a low two-shot profile",
+        "effectiveFraming": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas | Steadicam ARCING RIGHT around them to a low two-shot profile",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "Steadicam PUSHING IN and CRANE-RISING over Lucas's shoulder toward Mark",
+        "effectiveFraming": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas | Steadicam PUSHING IN and CRANE-RISING over Lucas's shoulder toward Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "Steadicam WHIP-PANNING DOWN to follow Lucas off the step, then TRACKING alongside them",
+        "effectiveFraming": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas | Steadicam WHIP-PANNING DOWN to follow Lucas off the step, then TRACKING alongside them",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "Steadicam PULLING BACK and CRANE-RISING high above the alleyway",
+        "effectiveFraming": "Steadicam low-angle MS, tracking backward ahead of Mark and Lucas | Steadicam PULLING BACK and CRANE-RISING high above the alleyway",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

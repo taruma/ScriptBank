@@ -1,0 +1,568 @@
+{
+  "snapshotHash": "a5255a2f",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a raw coastal drama scene set on an overcast pier, featuring @image1 as Rosa and @image2 as Evan as Rosa erupts over a reckless mistake and collapses on the planks while Evan watches in paralyzed grief."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a strict 180-degree shot-reverse-shot axis along the pier, keeping Rosa on the screen-left side facing screen-right and Evan on the screen-right side facing screen-left across all close-ups and medium shots. Evan remains silent throughout, both characters have clean, unbruised faces and retain their weathered coastal workwear, and the kicked bait bucket stays overturned on the planks. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Handheld 35mm film cinematography, raw close-up intimacy, natural motion sway, fine grain, shallow depth of field"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Weathered driftwood gray, slate blue, muted olive, sea-foam white, oxidized rust"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Flat diffused overcast coastal daylight, soft mist bloom, cool natural shadows"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Salt-bleached wooden coastal pier flanked by timber pilings, coiled mooring ropes, a weathered wooden fish crate, and a plastic bait bucket beside gray ocean swell"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Rosa in a weathered olive canvas work jacket over a dark thermal henley, faded carpenter jeans, and salt-scuffed work boots; Evan in a faded navy duck-cloth chore coat over a gray fleece pullover, dark canvas trousers, and worn rubberized deck boots"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Steady coastal wind, lapping harbor swell against pilings, sharp plastic clatter, ragged sobs, creaking wet timber"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Handheld MCU at eye level on the overcast wooden pier against gray ocean mist and timber pilings. Frame-center, Rosa stands facing screen-right with both hands clenched loose at her sides, eyes red and glistening toward off-screen Evan."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "Handheld MCU, eye-level"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rosa frame-center MG facing screen-right"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa, both hands clenched loose at her sides and eyes glistening with anger, leans forward shouting toward off-screen Evan"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(raw, shouting through tears)",
+              "line": "Stop looking at me! What do you know?!"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "foley",
+              "sound": "sharp choked cough and ragged breath"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa swings her right foot hard into the plastic bait bucket beside the wooden crate while throwing both hands out wide"
+            },
+            {
+              "id": "S1.7",
+              "dimension": "foley",
+              "sound": "loud hollow plastic clatter skittering across wet planks"
+            },
+            {
+              "id": "S1.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa recoils a step back, chest heaving with both hands trembling near her waist"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Handheld MCU, eye-level"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Evan frame-center MG facing screen-left"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan stands motionless with both hands shoved inside his coat pockets, jaw set and eyes fixed steadily toward off-screen Rosa"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "foley",
+              "sound": "hollow bucket thud settling and sharp cry of distress off-screen"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(O.S., shrill, breaking)",
+              "line": "You don't know"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan blinks slowly, throat tightening as hurt settles around his eyes"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(O.S., hoarse whisper)",
+              "line": "what happened out there."
+            },
+            {
+              "id": "S2.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan pulls his right hand from his pocket to rub his mouth while keeping his left hand pocketed"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "Handheld MS, eye-level beside wooden fish crate at frame-left"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rosa frame-center MG facing screen-right"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa hunches forward with both hands hanging limp, bowing her head toward the planks as sobs shake her shoulders"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(broken, breathless)",
+              "line": "I heard the hull crack."
+            },
+            {
+              "id": "S3.5",
+              "dimension": "foley",
+              "sound": "wet sniffle and gusting coastal wind"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa presses her left hand hard over her mouth while clutching her ribs with her right hand, turning slightly away"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(agonized, choked through sobs)",
+              "line": "He was still below."
+            },
+            {
+              "id": "S3.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa drops her left hand to her jacket hem, squeezing her eyes shut as tears spill"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "PUSHING IN slowly onto Evan"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Evan frame-center FG facing screen-left"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan lowers his right hand to his side while keeping his left hand pocketed, eyes reddening with helpless sorrow as he watches off-screen Rosa"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "foley",
+              "sound": "ragged wheezing gasp from Rosa off-screen"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(O.S., trembling through tears)",
+              "line": "I tried to reach the hatch."
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan glances away briefly to blink back tears, half-lifting his right hand toward screen-left before letting it drop beside his hip"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(O.S., broken whisper)",
+              "line": "I panicked."
+            },
+            {
+              "id": "S4.8",
+              "dimension": "foley",
+              "sound": "creaking wet timber and distant gull cry"
+            },
+            {
+              "id": "S4.9",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan swallows hard, frozen in place with both hands hanging heavy at his sides"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "TILTING DOWN slowly as Rosa drops"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rosa frame-center FG beside wooden fish crate at frame-left"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa's knees buckle and she collapses down beside the wooden crate, burying her face in both hands against the timber edge"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "foley",
+              "sound": "heavy thud on planks and muffled coughing sobs"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(muffled, desperate)",
+              "line": "I just wanted us back safe."
+            },
+            {
+              "id": "S5.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa slides backward onto the damp boards against the crate, wiping her nose across her right sleeve while resting her left hand on her knee"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "foley",
+              "sound": "raspy wheezing inhale"
+            },
+            {
+              "id": "S5.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa stares blankly at the wet planks, chest heaving"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "PUSHING IN tighter on Evan"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Evan frame-center FG facing slightly down toward screen-left"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan tilts his gaze downward toward off-screen Rosa on the planks, both hands clenched tightly at his sides as tears glisten in his eyes"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(O.S., hoarse, pleading)",
+              "line": "Oh, God..."
+            },
+            {
+              "id": "S6.5",
+              "dimension": "foley",
+              "sound": "wet choked swallow from Evan and ragged off-screen wheezing"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(O.S., barely audible)",
+              "line": "please help me."
+            },
+            {
+              "id": "S6.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Evan's brow furrows deeply with unspoken grief, throat working in silence while both hands remain clenched at his sides"
+            },
+            {
+              "id": "S6.8",
+              "dimension": "foley",
+              "sound": "steady coastal wind and lapping swell"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rosa frame-center FG seated on planks beside wooden crate at frame-left, facing screen-right"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa lifts her tear-streaked face toward screen-right with her right hand on her knee and extends her open left hand trembling toward Evan"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(quiet, broken plea)",
+              "line": "Will you hold me?"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "foley",
+              "sound": "ragged wheezing breath and lapping harbor swell"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa draws both hands together at chest height, fingers clasped tightly in quiet supplication"
+            },
+            {
+              "id": "S7.7",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(soft whisper)",
+              "line": "Will you hold me, please?"
+            },
+            {
+              "id": "S7.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa keeps both hands clasped tightly at her chest, waiting in trembling stillness"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Rosa",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Evan",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Handheld MCU, eye-level"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "Handheld MCU, eye-level"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S3",
+        "initialFraming": "Handheld MS, eye-level beside wooden fish crate at frame-left"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "Handheld MCU, eye-level",
+        "effectiveFraming": "Handheld MCU, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Handheld MCU, eye-level",
+        "effectiveFraming": "Handheld MCU, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Handheld MS, eye-level beside wooden fish crate at frame-left",
+        "effectiveFraming": "Handheld MS, eye-level beside wooden fish crate at frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "PUSHING IN slowly onto Evan",
+        "effectiveFraming": "Handheld MCU, eye-level | PUSHING IN slowly onto Evan",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "TILTING DOWN slowly as Rosa drops",
+        "effectiveFraming": "Handheld MS, eye-level beside wooden fish crate at frame-left | TILTING DOWN slowly as Rosa drops",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "PUSHING IN tighter on Evan",
+        "effectiveFraming": "Handheld MCU, eye-level | PUSHING IN tighter on Evan",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "Handheld MS, eye-level beside wooden fish crate at frame-left | TILTING DOWN slowly as Rosa drops",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

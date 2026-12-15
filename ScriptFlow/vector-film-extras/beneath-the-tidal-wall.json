@@ -1,0 +1,555 @@
+{
+  "snapshotHash": "62c14258",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a tense sci-fi survival scene on an endless shallow ocean planet, featuring @image1 as Mark and @image2 as Robert stranded beside their battered shuttle. Opening in-media-res, stubborn navigator Mark pushes toward a submerged artifact while reasonable pilot Robert realizes the distant horizon ridge is actually a colossal tidal wave closing in."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain consistent spatial geography with the battered landing shuttle anchored toward screen-left and the jagged artifact spire and approaching wave wall positioned toward screen-right. Keep the handheld navigation scanner in Mark's left hand until he clips it onto his chest harness for the sprint back, leaving his right hand free to reach or brace. Preserve heavy knee-deep ocean drag, waterlogged expedition suit weight, wind-whipped wet hair, and sea spray on bare faces and Robert's tortoiseshell glasses. Ensure all spoken dialogue projects naturally against open crosswind and roaring surf."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Handheld 35mm and wide-format 65mm anamorphic cinematography, fine organic grain, crisp sea-spray droplets on the lens, natural motion blur"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Cold slate-grey water, pale overcast mist, weathered off-white and charcoal suits, oxidized iron rust"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Diffuse overcast daylight flattening the horizon, gradually darkening under the towering wave shadow"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Endless knee-deep dark alien sea with a jagged rusted artifact spire toward screen-right and a battered landing shuttle anchored toward screen-left"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a scuffed off-white expedition flight suit with a slate chest harness, open collar, heavy gloves, and no helmet; Robert in a matching weathered slate-trimmed expedition flight suit with pilot harness, open collar, tortoiseshell glasses, and no helmet"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Constant churning shallow surf, cold crosswind, distant sub-bass tidal rumble swelling across the water"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Handheld medium shot at eye level in the churning shallow sea. Frame-right foreground, Mark pushes forward facing screen-right, gripping a sputtering navigation scanner in his left hand while straining toward a jagged metallic artifact protruding from knee-deep water. Frame-left midground, Robert stands frozen in the swell behind him, staring past Mark toward a towering dark ridge across the screen-right horizon."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TRACKING RIGHT onto Mark"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, clutching the sputtering navigation scanner in his left hand, drives forward through knee-deep swells toward the rusted artifact spire with his right arm reaching ahead"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "heavy waterlogged boot splashes"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(O.S., low, tight over wind)",
+              "line": "Mark. Stop."
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, scanner raised in his left hand, ignores the call and leans closer to the jagged metal"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "CU on Robert"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert squints through sea-sprayed tortoiseshell glasses, his curly grey-streaked hair whipped by wind as his gaze tracks slowly upward across the screen-right horizon"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(quiet, dreading)",
+              "line": "Those aren't ridges. Look at the line."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert blinks hard against the mist and parts his lips in a sharp inhale"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "EWS low-angle across the vast ocean"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark at the jagged rusted spire and Robert standing behind him shrink to tiny white silhouettes across an endless expanse of dark rippling water, their battered shuttle a small wedge frame-left beneath a colossal, sky-blotting wall of grey-green water rising across the entire screen-right horizon"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "foley",
+              "sound": "deep sub-bass tidal roar swelling across the sea"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert surges forward through the churn and grabs Mark's right shoulder, spinning him partially toward screen-left while Mark keeps the scanner gripped tightly in his left hand"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(urgent, shouting over wind)",
+              "line": "The ridge is moving! We have to get back to the shuttle!"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, sea spray dripping from his wet hair and scanner clutched in his left hand, shoves Robert's arm off and jerks his chin back toward the spire"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(stubborn, strained)",
+              "line": "Three weeks stranded for nothing? The beacon core is right underneath us!"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark pivots back toward screen-right and plunges his right hand into the dark swell beside the artifact casing"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": "Tight low-angle over Mark's shoulder facing screen-right"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, navigation scanner still gripped in his left hand, freezes half-crouched in the rising surf as daylight dims beneath the sheer vertical face of the approaching wave wall"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "foley",
+              "sound": "sharp metallic scrape as Mark's right fingers slip off wet steel"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(O.S., panicked, shouting)",
+              "line": "Mark, it's cresting! Leave it!"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, scanner gripped in his left hand, tenses his shoulders as cold sea spray whips across his bare neck and wet hair"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": "CU on Mark"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark raises his head slowly with parted lips and wide eyes as cold sea spray stings his bare cheeks and wet dark hair, his chest heaving"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(O.S., roaring over surf)",
+              "line": "Move now!"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark swallows hard and blinks spray from his lashes, his stubborn expression breaking into shock"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(breathless, shaken)",
+              "line": "No... it's too fast."
+            },
+            {
+              "id": "S6.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark exhales a visible cold breath into the mist"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert's tiny white silhouette surges through white spray to pull Mark back from the rusted spire, both miniature figures churning toward the distant shuttle frame-left beneath the monumental cliff of dark water towering over the horizon"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "foley",
+              "sound": "thunderous roar of breaking surf"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": "Handheld tracking screen-left alongside them"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark clips the navigation scanner securely onto his chest harness with his left hand and pumps both arms beside Robert as they drive through waist-deep swells toward the open shuttle hatch"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(gasping, shouting)",
+              "line": "Head down! Do not look back!"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark stumbles onto one knee in a heavy wave trough, throwing up dark spray while keeping the scanner clipped to his chest"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": "PUSHING IN"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert clamps his left hand onto Mark's soaked collar strap and hauls him upright, both men lunging shoulder-to-shoulder toward the shuttle ramp with the scanner clipped to Mark's chest as white mist swallows the air behind them"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(ragged, breathless)",
+              "line": "Ramp! Hit the seal!"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert throws himself onto the wet deck with his right arm reaching for the bulkhead controls while Mark scrambles behind him"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "foley",
+              "sound": "heavy boot clangs on wet aluminum ramp"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "07",
+              "content": "Low-angle inside the shuttle looking out the open hatch"
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert slams his right palm onto the bulkhead switch while Mark collapses half-inside the doorway, scanner clipped to his chest, gripping the doorframe with both gloved hands as a monstrous vertical cliff of ocean fills the sky behind them"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "foley",
+              "sound": "deafening clang of hydraulic hatch slamming shut"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "TRACKING RIGHT onto Mark"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "CU on Robert"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S3",
+        "initialFraming": "EWS low-angle across the vast ocean"
+      },
+      "04": {
+        "subStateTag": "CAM",
+        "identifier": "04",
+        "establishedAt": "S5",
+        "initialFraming": "Tight low-angle over Mark's shoulder facing screen-right"
+      },
+      "05": {
+        "subStateTag": "CAM",
+        "identifier": "05",
+        "establishedAt": "S6",
+        "initialFraming": "CU on Mark"
+      },
+      "06": {
+        "subStateTag": "CAM",
+        "identifier": "06",
+        "establishedAt": "S8",
+        "initialFraming": "Handheld tracking screen-left alongside them"
+      },
+      "07": {
+        "subStateTag": "CAM",
+        "identifier": "07",
+        "establishedAt": "S10",
+        "initialFraming": "Low-angle inside the shuttle looking out the open hatch"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "TRACKING RIGHT onto Mark",
+        "effectiveFraming": "TRACKING RIGHT onto Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "CU on Robert",
+        "effectiveFraming": "CU on Robert",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "EWS low-angle across the vast ocean",
+        "effectiveFraming": "EWS low-angle across the vast ocean",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "TRACKING RIGHT onto Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "04",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Tight low-angle over Mark's shoulder facing screen-right",
+        "effectiveFraming": "Tight low-angle over Mark's shoulder facing screen-right",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "CU on Mark",
+        "effectiveFraming": "CU on Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "EWS low-angle across the vast ocean",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Handheld tracking screen-left alongside them",
+        "effectiveFraming": "Handheld tracking screen-left alongside them",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PUSHING IN",
+        "effectiveFraming": "Handheld tracking screen-left alongside them | PUSHING IN",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "07",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Low-angle inside the shuttle looking out the open hatch",
+        "effectiveFraming": "Low-angle inside the shuttle looking out the open hatch",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "snapshotHash": "f8632c18",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a heartfelt, wondrous mixed-media comedy scene set on a sunlit Cappadocia rooftop terrace in Turkey, blending live-action and tactile 3D claymation styles as @image1 as Uma, @image2 as Mark, and @image3 as Samira arrive for their vacation overlooking drifting hot air balloons."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a consistent 180-degree axis along the stone parapet overlooking the valley, with Mark and Uma on the left facing screen-right and Samira on the right facing screen-left until they turn toward the view. Preserve strict scale and medium rules throughout: Uma remains half of Mark's height in tactile 3D stop-motion claymation animated on twos with stepped frame-to-frame motion, while Mark and Samira remain full-scale photorealistic live action with smooth, continuous 24fps movement and natural motion blur, all casting grounded morning contact shadows on the limestone. Keep Mark's rangefinder camera in his right hand, Uma's folded map in his hands or tucked under his left arm, and Samira's rolling suitcase handle in her left hand until explicitly released. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "smooth 24fps 35mm live-action film base (Mark and Samira) seamlessly composited with stepped stop-motion claymation on twos (Uma), unified natural contact shadows"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "warm Cappadocia limestone, sunrise honey gold, turquoise embroidery, burgundy felt, pastel sky blue, terracotta linen"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "golden early-morning sun from screen-right, soft bounce off pale limestone walls, warm rim light on hair and clay surfaces"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "open-air limestone rooftop terrace with a low stone bench, carved parapet, clay pots, and a sweeping valley of fairy chimneys and hot air balloons below"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Uma in a miniature turquoise embroidered Turkish waistcoat over a cream cotton shirt, brown trousers, and a tilted burgundy felt fez with a black tassel; Mark in a terracotta linen camp-collar shirt with rolled sleeves, sand chinos, and a woven leather camera strap; Samira in a rumpled sage-green travel vest over a faded white tee, charcoal travel pants, and askew tortoiseshell glasses"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "gentle morning valley breeze, distant hot air balloon burners, soft rooftop ambience"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "MWS at eye level on a sunlit Cappadocia limestone terrace overlooking a valley of hot air balloons. Frame-left foreground, Mark stands facing screen-right with a leather-strapped rangefinder camera held in his right hand, grinning toward the valley. Frame-center foreground, half-sized claymation Uma stands at Mark's knee height facing screen-right, clutching a folded paper map in both hands with a tilted burgundy felt fez perched on his head. Frame-right midground, Samira slumps facing screen-left beside a rolling suitcase gripped in her left hand, her right hand pinched at the bridge of her nose beneath askew tortoiseshell glasses."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "MWS, eye-level"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left FG facing screen-right; Uma frame-center FG at knee height facing screen-right; Samira frame-right MG facing screen-left"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "tier2",
+              "subStateTag": "MOTION",
+              "content": "Uma animates on twos with a stepped-frame heel-bounce, subtle squash-and-stretch compression at the knees, and crisp pose-to-pose clay armature settle"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Uma, clutching the folded map in both hands, whips his head up toward the sky with his tassel swinging; Mark, camera in his right hand, steps to the parapet grinning wide; Samira, left hand on the suitcase handle, drags it a half-step forward and exhales heavily"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "dialogue",
+              "speaker": "Uma",
+              "modifiers": "bright, breathless",
+              "line": "Balloons! Real ones!"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "dialogue",
+              "speaker": "Samira",
+              "modifiers": "flat, exhausted",
+              "line": "Eleven hours in seat 42B."
+            },
+            {
+              "id": "S1.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Uma hops onto a low stone bench, still gripping the map in both hands, while Mark raises his camera with his right hand"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "MS, low-angle on Uma and Samira"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Uma frame-left FG on the stone bench facing screen-right; Samira frame-right MG slumping against the parapet facing screen-left"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Uma, folded map clutched in both hands, leans forward on his toes; Samira, left hand on the suitcase handle, squints through her glasses with her right hand shielding her eyes"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "A warm golden sun-flare washes across Uma's clay cheek and Samira's temple"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Uma",
+              "modifiers": "teasing, gentle",
+              "line": "You brought your grumpy face to Turkey?"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "dialogue",
+              "speaker": "Samira",
+              "modifiers": "dry, pausing to yawn",
+              "line": "It's... my only face, Uma."
+            },
+            {
+              "id": "S2.7",
+              "dimension": "foley",
+              "sound": "distant burner roar from a drifting balloon"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Uma grins, his clay eyebrows arching high, as Samira's shoulders sag an inch lower"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left FG facing screen-right; Uma frame-center FG on the stone bench facing screen-right; Samira frame-right MG facing screen-left"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, holding the rangefinder camera in his right hand, nudges Uma's shoulder gently with his left elbow while Samira still grips her suitcase handle in her left hand"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "warm, amused",
+              "line": "Give him ten minutes. Coffee fixes everything."
+            },
+            {
+              "id": "S3.5",
+              "dimension": "tier2",
+              "subStateTag": "MOTION",
+              "content": "Uma executes a snappy 360-degree stepped-frame armature spin on twos with brief squash-and-stretch anticipation, an expressive clay-smear turn, and a slight overshoot settle that tips his fez forward"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Uma catches his tilted fez with his right hand while clamping the folded map under his left arm"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "dialogue",
+              "speaker": "Uma",
+              "modifiers": "proud, playful",
+              "line": "Look! I blend right in!"
+            },
+            {
+              "id": "S3.8",
+              "dimension": "foley",
+              "sound": "soft clay-thump as Uma's boots land on the stone bench"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Morning breeze lifts sunlit dust motes across the frame as Uma's tassel sways and Samira's hair ripples in the wind"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Uma, right hand steadying his fez and left arm clamping the map, tilts his head toward Samira; Samira, left hand on the suitcase handle, slowly lowers her right hand from her glasses"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "dialogue",
+              "speaker": "Samira",
+              "modifiers": "softening, reluctant chuckle",
+              "line": "You look like a miniature carpet salesman."
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "O.S., teasing",
+              "line": "A very handsome one, though."
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira's mouth twitches into a tired half-smile as Uma puffs out his chest"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left FG facing screen-right; Uma frame-center FG on the bench in three-quarter profile-left toward Mark with the valley behind; Samira frame-right MG beside her suitcase in three-quarter profile-left toward Mark and the valley"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark raises the rangefinder camera to his eye with both hands, aiming screen-right at Uma and Samira; Uma rests his right hand on his hip with the map tucked under his left arm, and Samira releases the suitcase handle with her left hand to drape her right arm loosely toward Mark's side"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "foley",
+              "sound": "crisp mechanical camera shutter click"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "A brief warm sun-glint catches the camera lens as hot air balloons drift across the valley behind them"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Uma beams wide, Mark lowers the camera with a grin, and Samira exhales a quiet, contented breath"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Uma",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image3",
+        "name": "Samira",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "MWS, eye-level"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "MS, low-angle on Uma and Samira"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "MWS, eye-level",
+        "effectiveFraming": "MWS, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MS, low-angle on Uma and Samira",
+        "effectiveFraming": "MS, low-angle on Uma and Samira",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MWS, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MS, low-angle on Uma and Samira",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MWS, eye-level",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

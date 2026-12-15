@@ -1,0 +1,453 @@
+{
+  "snapshotHash": "64e31c0e",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create an in-media-res, emotionally raw dramatic scene set on a desolate rural gravel roadside at dusk, featuring @image1 as Robbie breaking down in rage and grief while wheezing uncontrollably as @image2 as Arthur stays calm to keep him from doing anything reckless."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a strict 180-degree axis along the gravel shoulder with Robbie positioned on the left facing screen-right and Arthur on the right facing screen-left. Keep both men's hands empty throughout, preserving Robbie's escalating wheezing, tears, and physical exhaustion across every continuous exchange. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm film, 2.39:1 anamorphic, fine natural grain, shallow depth of field"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "cold slate grey, damp gravel charcoal, muted olive, desaturated skin tones"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "flat overcast dusk sky, soft ambient mist, zero harsh shadows"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "empty rural gravel roadside bordered by bare winter trees and misty fields"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Robbie in a weathered dark olive canvas field jacket over a charcoal hoodie, dark jeans, and muddy work boots; Arthur in a worn brown waxed-canvas parka over a faded grey flannel shirt, dark trousers, and scuffed boots"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "cold wind rustling dry roadside brush, distant empty highway hum"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "MS at eye level, framed on an empty gravel roadside under a flat grey dusk sky. Frame-left midground, Robbie stands hunched facing screen-right with tears streaking his flushed face, his right hand pressed hard against his sternum and his left fist clenched at his side. Frame-right midground, Arthur stands facing screen-left with both open hands raised slightly at waist height, his posture calm and grounded."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "MS, two-shot, eye-level"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Robbie frame-left MG facing screen-right; Arthur frame-right MG facing screen-left"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie stands hunched with tears streaking his flushed face, his right hand pressed hard against his sternum and his left fist clenched at his side, his chest heaving as he wheezes; Arthur stands opposite with both open hands raised slightly at waist height, watching him steadily"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "ragged, whistling wheeze from Robbie's chest"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "shouting, voice cracking",
+              "line": "You don't get to stand there and tell me to breathe!"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie jerks his chin up, gasping for air while his left fist trembles at his side"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "CU on Robbie"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie, facing screen-right with tears cutting through his beard and sweat dampening his forehead, presses his right palm tighter against his chest as his shoulders hitch with another involuntary wheeze"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "crying, screaming through a shredded throat",
+              "line": "I had one job—one—and I left the door unlocked!"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie squeezes his eyes shut and drops his gaze toward the gravel, biting his lower lip to stifle a sob"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "CU on Arthur"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Arthur holds an unblinking, steady gaze toward screen-left, his jaw relaxed and brows knitted with quiet concern, keeping his posture still and non-threatening"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Arthur",
+              "modifiers": "low, calm, steady",
+              "line": "Hey. Listen to me. It's not your fault."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Arthur exhales slowly through his nose, holding Robbie's eyeline without flinching"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie, frame-left MG, pivots away toward screen-left and trudges four heavy paces down the gravel shoulder, dragging his left hand over his wet hair while his right hand grips the back of his neck; Arthur, frame-right MG, takes two measured steps after him, keeping both open hands visible at his sides"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "heavy boots crunching wet gravel and Robbie's sharp, wheezing cough"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "hoarse, breathless, back turned",
+              "line": "Just leave me alone, okay? I'm walking home."
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie waves his left hand dismissively behind him without turning around, his shoulders shaking"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Arthur, facing screen-left, leans forward slightly and raises his open right hand into the lower frame in a gentle stop gesture, his shoulders relaxed"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Arthur",
+              "modifiers": "firm, gentle, unhurried",
+              "line": "I'm not letting you walk off like this. It wasn't your fault."
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Arthur tilts his head slightly, watching Robbie's back with steady patience"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie spins back toward screen-right, face red and wet with tears, his neck cords straining and shoulders heaving violently for air"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "loud, rattling wheeze and sharp intake of cold air"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "screaming, breaking down in tears",
+              "line": "Stop saying that! You weren't there! You didn't hear it!"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie lurches forward toward screen-right, his shoulders hunching and head pitching down into the lower frame as a coughing fit wracks his chest"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie, frame-left MG facing screen-right with tears streaming down his cheeks and his left hand gripping his jacket lapel, surges into Arthur's space and jabs a trembling right index finger toward Arthur's chest; Arthur, frame-right MG facing screen-left, stands his ground calmly with both hands open at chest height"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "dialogue",
+              "speaker": "Robbie",
+              "modifiers": "screaming, voice breaking into a sob",
+              "line": "If something happens to her, that's on me! Every second of it is on me!"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie's raised right hand drops limply to his side as his knees sag slightly, his chest still heaving in ragged wheezes"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Arthur, frame-right MG facing screen-left, steps in half a pace and slowly rests his right hand on Robbie's left shoulder while keeping his left hand open at his side; Robbie, frame-left MG facing screen-right with his flushed face wet with tears and sweat, releases his lapel and bows his head toward the gravel, both hands hanging heavy and trembling at his sides"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "dialogue",
+              "speaker": "Arthur",
+              "modifiers": "quiet, grounded, deeply concerned",
+              "line": "It's not your fault. We're gonna find her. Just breathe with me."
+            },
+            {
+              "id": "S8.4",
+              "dimension": "foley",
+              "sound": "soft wind through bare branches and Robbie's slowing, ragged wheezes"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robbie squeezes his eyes shut, nodding once against the weight of Arthur's hand on his shoulder"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Robbie",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Arthur",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "MS, two-shot, eye-level"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "CU on Robbie"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S3",
+        "initialFraming": "CU on Arthur"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "MS, two-shot, eye-level",
+        "effectiveFraming": "MS, two-shot, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "CU on Robbie",
+        "effectiveFraming": "CU on Robbie",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "CU on Arthur",
+        "effectiveFraming": "CU on Arthur",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MS, two-shot, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "CU on Arthur",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "CU on Robbie",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MS, two-shot, eye-level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "MS, two-shot, eye-level",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}
