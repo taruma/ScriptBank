@@ -1,0 +1,640 @@
+{
+  "snapshotHash": "90720588",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a dry, deadpan outdoor buddy scene halfway up a steep open hillside road in late afternoon, featuring @image1 as Mark and @image2 as Robert paused beside their bikes after Mark blindly followed a \"fastest\" route tag uphill, leaving both winded while Mark refuses to admit defeat."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Keep the steep asphalt hill road dropping toward screen-left and climbing toward screen-right, with a low timber guardrail bordering the valley drop-off and a rising grassy bank across the road. Keep Robert straddling his uphill-angled bike frame-left facing screen-right, staggered one pace behind Mark's rear wheel, and Mark straddling his uphill-angled bike frame-right looking back over his right shoulder toward screen-left. Keep each rider's left hand anchored on his left brake lever to hold the slope, freeing his right hand for adjustments or the water bottle. Ground all sound strictly in breathless voices, bicycle mechanics, hillside wind, and faint distant valley traffic."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Location",
+            "value": "steep open two-lane asphalt hill road along a grassy ridge, faded white edge stripe, weathered timber guardrail, scattered roadside pines, wide valley drop below"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Wardrobe",
+            "value": "Mark in an olive waxed-canvas cycling jacket unzipped halfway at the collar over a damp slate Henley, dark utility trousers, fingerless leather cycling gloves, matte charcoal helmet tilted slightly back; Robert in a navy quilted vest over a grey crewneck, ankle-cuffed khaki chinos, tortoiseshell aviator glasses perched slightly low, canvas cycling cap tucked in his vest pocket"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "low late-afternoon golden sun slanting across the ridge, long shadows stretching down the warm asphalt"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Palette",
+            "value": "warm asphalt grey, sun-bleached grass, pine green, pale sky blue, late-day amber"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Audio",
+            "value": "open hillside acoustics, grass breeze, faint distant valley hum, breathless voices, dry bike creaks"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Props",
+            "value": "two heavy steel commuter bicycles angled uphill; smartphone clipped to Mark's stem; stainless water bottle in Robert's frame cage"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] high-angle EWS from high up the grassy hillside ridge looking down the long exposed ribbon of two-lane asphalt climbing from lower frame-left toward upper frame-right beside the timber guardrail, vast open valley dropping far below. Halfway up the relentless grade, two tiny silhouettes stand paused beside uphill-angled commuter bikes along the white edge stripe: Robert slightly lower frame-left standing upright, and Mark one pace ahead frame-right hunched forward over his handlebars."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert frame-left and Mark frame-right stand as two small figures dwarfed by the steep empty asphalt slope"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "breeze brushing dry grass"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(dry)",
+              "line": "Don't say it."
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's small silhouette turns slightly back toward screen-left"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MCU on Mark chest-up frame-right turning slightly toward screen-left, sunlit pines and grassy bank behind him with no valley drop in frame"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark clamps his jaw while unbuckling his helmet strap with his right hand"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(clipped)",
+              "line": "I'm—"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark turns into his raised right wrist, coughing once into his glove to mask an inhale"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "foley",
+              "sound": "rasping breath into gloved wrist"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "line": "—not saying anything."
+            },
+            {
+              "id": "S2.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops his eyes downward, avoiding Robert off-frame screen-left"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": "MCU on Robert chest-up frame-left facing screen-right, open pale sky and distant valley horizon behind him with no uphill road in frame"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert glances back screen-left down the slope, then faces screen-right and nudges his tortoiseshell glasses up with his right knuckle"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(dry)",
+              "line": "Easy afternoon loop."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert holds a calm stare off-frame screen-right"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "MWS two-shot across the shoulder framing both riders knees-up with full bikes by the timber guardrail, Robert frame-left facing screen-right and Mark one pace ahead frame-right looking back over his right shoulder"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark nudges his front wheel an inch and clamps his left brake, chest heaving beneath his open collar with unbuckled strap dangling and right hand on the grip"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "brake pad squeaking softly against rim"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(defensive)",
+              "line": "It had a green tag."
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert leans forward keeping his left hand on the brake, reaching his right hand to Mark's stem"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert flicks his bare right index finger up once across Mark's stem phone as Mark's eyes drop to the glass"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "foley",
+              "sound": "soft swipe on glass"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(dry)",
+              "line": "You didn't scroll down, did you."
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert leans back onto his bike while Mark wipes his damp forehead with the back of his gloved right hand"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Two tiny figures stand stranded halfway up the vast sunlit asphalt slope as Mark angles his posture downhill toward screen-left, then tilts back up toward the steep ridge climbing screen-right"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(resigned)",
+              "line": "Going back takes longer."
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's small silhouette slumps forward over his handlebars"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert stands motionless as a small upright silhouette beside his bike against the immense valley drop while Mark stays slumped ahead"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "foley",
+              "sound": "steady wind sweeping dry grass"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(flat)",
+              "line": "I was on my couch an hour ago."
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's small figure pushes slightly upright off his handlebars"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert dips his right shoulder to lift his stainless water bottle into chest frame and flips the nozzle open with his thumb"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "foley",
+              "sound": "sharp plastic nozzle click"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S., strained)",
+              "line": "Good—"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "foley",
+              "sound": "sharp nasal inhale off-frame"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S., clipped)",
+              "line": "—for the legs."
+            },
+            {
+              "id": "S8.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert freezes with the bottle halfway to his mouth, shoulders shaking in a quiet laugh"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark leans slightly forward with sweat glistening across his brow beneath his unbuckled helmet while his chest heaves"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(O.S., amused, dry)",
+              "line": "Take a breath, Mark."
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark snaps his chin up over his right shoulder toward screen-left, jaw tight"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(tight)",
+              "line": "I am—"
+            },
+            {
+              "id": "S9.6",
+              "dimension": "foley",
+              "sound": "loud ragged inhale through clenched teeth"
+            },
+            {
+              "id": "S9.7",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(breathless)",
+              "line": "—breathing."
+            },
+            {
+              "id": "S9.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's shoulders droop as he fights to hold his ribcage still"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert takes a slow sip from the bottle in his right hand with his left hand on the brake, watching Mark frame-right hunched panting with sweat shining on his brow beneath his unbuckled helmet, then lowers the bottle"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(deadpan)",
+              "line": "Unbelievable. Stubborn idiot."
+            },
+            {
+              "id": "S10.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops his forehead onto his gloved hands on the grips as Robert snaps the nozzle shut and slides the bottle into his frame cage"
+            },
+            {
+              "id": "S10.5",
+              "dimension": "foley",
+              "sound": "metallic clink of bottle seating in cage"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert stands frame-left gazing uphill as a tiny silhouette while Mark remains slumped forward over his bike frame-right along the vast empty ridge road"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "foley",
+              "sound": "breeze brushing dry grass above faint valley hum"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "high-angle EWS from high up the grassy hillside ridge looking down the long exposed ribbon of two-lane asphalt climbing from lower frame-left toward upper frame-right beside the timber guardrail, vast open valley dropping far below"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S2",
+        "initialFraming": "MCU on Mark chest-up frame-right turning slightly toward screen-left, sunlit pines and grassy bank behind him with no valley drop in frame"
+      },
+      "04": {
+        "subStateTag": "CAM",
+        "identifier": "04",
+        "establishedAt": "S3",
+        "initialFraming": "MCU on Robert chest-up frame-left facing screen-right, open pale sky and distant valley horizon behind him with no uphill road in frame"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S4",
+        "initialFraming": "MWS two-shot across the shoulder framing both riders knees-up with full bikes by the timber guardrail, Robert frame-left facing screen-right and Mark one pace ahead frame-right looking back over his right shoulder"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Mark chest-up frame-right turning slightly toward screen-left, sunlit pines and grassy bank behind him with no valley drop in frame",
+        "effectiveFraming": "MCU on Mark chest-up frame-right turning slightly toward screen-left, sunlit pines and grassy bank behind him with no valley drop in frame",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "04",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Robert chest-up frame-left facing screen-right, open pale sky and distant valley horizon behind him with no uphill road in frame",
+        "effectiveFraming": "MCU on Robert chest-up frame-left facing screen-right, open pale sky and distant valley horizon behind him with no uphill road in frame",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MWS two-shot across the shoulder framing both riders knees-up with full bikes by the timber guardrail, Robert frame-left facing screen-right and Mark one pace ahead frame-right looking back over his right shoulder",
+        "effectiveFraming": "MWS two-shot across the shoulder framing both riders knees-up with full bikes by the timber guardrail, Robert frame-left facing screen-right and Mark one pace ahead frame-right looking back over his right shoulder",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "MWS two-shot across the shoulder framing both riders knees-up with full bikes by the timber guardrail, Robert frame-left facing screen-right and Mark one pace ahead frame-right looking back over his right shoulder",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "04",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Robert chest-up frame-left facing screen-right, open pale sky and distant valley horizon behind him with no uphill road in frame",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Mark chest-up frame-right turning slightly toward screen-left, sunlit pines and grassy bank behind him with no valley drop in frame",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MWS two-shot across the shoulder framing both riders knees-up with full bikes by the timber guardrail, Robert frame-left facing screen-right and Mark one pace ahead frame-right looking back over his right shoulder",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

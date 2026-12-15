@@ -1,0 +1,389 @@
+{
+  "snapshotHash": "c20724ea",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a moody 10-second dark fantasy sequence inside a towering, rain-lashed medieval clocktower workshop featuring @image1 as Mark and @image2 as Robert as Robert unlocks a forbidden brass astrolabe, unleashing a volatile arcane surge that suspends dust and rainwater in mid-air before Mark slams a heavy iron bell-jar over the relic."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a strict 180-degree axis across the central oak workbench, keeping Robert positioned frame-left facing screen-right and Mark positioned frame-right facing screen-left throughout. Preserve both men in weathered medieval scholar and artisan attire with Mark bare-eyed and neither man wearing modern coats or eyewear. Keep the heavy iron bell-jar under Mark's two-handed control until he slams it onto the astrolabe, and ensure all suspended dust and rainwater remain frozen in mid-air from the arcane surge until the bell-jar seals the relic."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm dark fantasy cinematography, anamorphic depth of field, rich shadow detail, subtle damp air grain"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Tarnished bronze, wet slate stone, deep oak brown, warm tallow amber, piercing pale arcane blue"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Flickering warm beeswax candles along stone walls clashing with sudden cold pale-blue arcane luminescence from the workbench"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Towering medieval stone clocktower workshop with giant shadowed timber gears overhead, a scarred oak workbench at center, and tall iron-latched wooden storm shutters in the rear stone wall"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a soot-smudged charcoal linen shirt, laced boiled-leather artisan apron over a rough slate wool doublet, and worn leather boots; Robert in a damp moss-green homespun wool surcoat, unbleached laced linen collar, and scuffed leather wrist bracers"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Steady storm rain battering the tower stone, distant creaking of massive wooden clockwork, soft sputter of tallow candles"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] MS at eye level across the scarred oak workbench inside the candlelit clocktower workshop, with tall closed timber shutters and towering shadowed gears in the background. Frame-left, Robert leans forward facing screen-right, steadying an intricate tarnished brass astrolabe with his left hand while pinching its small locking pin between his right thumb and forefinger. Frame-right, Mark stands poised facing screen-left, gripping the top handle and lower rim of a heavy iron bell-jar in both hands."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert holds the brass astrolabe base steady with his left hand and eases the locking pin loose with his right fingers while Mark watches in tense silence, gripping the heavy iron bell-jar in both hands"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSHING IN slowly toward the workbench"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert twists the brass pin a quarter-turn clockwise with his right hand while steadying the astrolabe base with his left hand; Mark shifts his weight forward, tightening both hands on the heavy iron bell-jar"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "foley",
+              "sound": "sharp brass ratchet click"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "ECU on the brass astrolabe"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert pulls both hands clear as the nested brass rings snap upright and spin into a blur"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "jagged pale blue arcane arcs crackle between the whirling rings, flooding the oak bench in cold blue glare"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "rising bronze whirr and crisp electric snap"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "CU on Robert, facing screen-right"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert jerks his head back and throws his left forearm across his brow as pale blue light flickers over his eyes"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": "MS angled up at the arched storm shutters"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "the iron latch snaps and both wooden shutters blow inward in a violent wind gust, extinguishing the candles and driving rain sheets into the room"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "foley",
+              "sound": "heavy timber bang"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "swirling dust, candle smoke, and incoming raindrops freeze suspended mid-air in pale blue luminance"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "The astrolabe's brass rings spin faster, throwing bright sparks across the oak"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "intense pale blue arcs spiderweb outward toward the floating droplets"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": "CU on Mark, facing screen-left"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark squints hard against the freezing blue glare, inhales sharply, and drives his shoulders forward toward screen-left"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "foley",
+              "sound": "high-pitched arcane surge"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, gripping the heavy iron bell-jar in both hands, lunges toward screen-left across the bench and slams the iron bell-jar down squarely over the spinning astrolabe while Robert shields his face with his left forearm and stumbles back"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "deafening iron-on-oak thud"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "pale blue arcs choke inside the iron seams as all suspended dust and rainwater droplets plummet at once onto the bench and both men's damp shoulders"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark presses both palms flat atop the heavy iron bell-jar, chest heaving, while Robert lowers his left forearm and stares wide-eyed at the smoking iron rim"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "foley",
+              "sound": "wet patter of falling droplets and fading iron ring"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "MS at eye level across the scarred oak workbench inside the candlelit clocktower workshop, with tall closed timber shutters and towering shadowed gears in the background"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S3",
+        "initialFraming": "ECU on the brass astrolabe"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S4",
+        "initialFraming": "CU on Robert, facing screen-right"
+      },
+      "04": {
+        "subStateTag": "CAM",
+        "identifier": "04",
+        "establishedAt": "S4",
+        "initialFraming": "MS angled up at the arched storm shutters"
+      },
+      "05": {
+        "subStateTag": "CAM",
+        "identifier": "05",
+        "establishedAt": "S5",
+        "initialFraming": "CU on Mark, facing screen-left"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PUSHING IN slowly toward the workbench",
+        "effectiveFraming": "PUSHING IN slowly toward the workbench",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "ECU on the brass astrolabe",
+        "effectiveFraming": "ECU on the brass astrolabe",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "CU on Robert, facing screen-right",
+        "effectiveFraming": "CU on Robert, facing screen-right",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "ECU on the brass astrolabe",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSHING IN slowly toward the workbench",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSHING IN slowly toward the workbench",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

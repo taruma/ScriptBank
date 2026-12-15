@@ -1,0 +1,711 @@
+{
+  "snapshotHash": "fcdd80f7",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a relentless contemporary confrontation inside a concrete-and-glass penthouse atrium overlooking a dusk city skyline, featuring @image1 as Mark and @image2 as Robert as a visceral hand-to-hand brawl across a shallow reflecting pool erupts into hydrokinetic combat when Robert's dislodged sidearm becomes a desperate lifeline."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Keep Robert positioned frame-left facing screen-right and Mark positioned frame-right facing screen-left across the reflecting pool until Mark vaults overhead and later blasts Robert against the far-left glass while holding center floor. Keep Robert's matte-black pistol inside his inner coat holster until Mark slams him into the pool, skidding the pistol onto the wet dark tiles; Robert later snatches it with his left hand and loses his grip upon slamming into the window. Mark commands water only after dipping his right fingertips into the pool surface, and all sound remains grounded strictly in physical voices, wet impacts, surging water, sliding metal, and glass reverberation."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Palette",
+            "value": "slate concrete grey, storm-charcoal, overcast steel blue, warm dusk horizon amber, bone white"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Lighting",
+            "value": "cool diffuse overcast daylight from the wrap-around windows balanced against low-angle warm amber sunset from far screen-left and crisp linear overhead ceiling reflections across the dark water"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Location",
+            "value": "brutalist raw-concrete penthouse atrium enclosed by floor-to-ceiling glass walls overlooking a dense metropolitan skyline at dusk, centered around a glossy black-tiled shallow reflecting pool flanked by twin square dark-pebble Zen rock planters and tall concrete columns"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Wardrobe",
+            "value": "Mark in a bone-white heavyweight cotton pullover hoodie with hanging drawstrings, loose charcoal-indigo washed denim jeans, and matte-black leather boots; Robert in an open storm-grey technical trench coat with a high stand collar over a slate-black mock-neck compression shirt, dark charcoal trousers, black lace-up tactical boots, and no glasses"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Audio",
+            "value": "raw penthouse room acoustics with wet boot splashes, snapping body blows, sliding metal, pressurized water surges, glass shudder, and dry close dialogue"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] MWS at low eye level inside the concrete-and-glass penthouse atrium overlooking the dusk city skyline with an amber sunset glow on the far-left horizon. Across the shallow black-tiled reflecting pool flanked by twin rock planters, Robert stands frame-left facing screen-right in an open storm-grey trench coat while Mark stands frame-right facing screen-left in a bone-white hoodie. Locked chest-to-chest mid-splash, Robert drives his right knee up against Mark's torso while Mark clamps both forearms onto Robert's shoulders as sheets of water erupt around their planted boots."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark traps Robert's raised right boot under his left arm, twists his hips, and hurls Robert backward onto his skidding heel across the dark pool"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "explosive boot splash and trench snap"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Tight CU on Mark's face against blurred glass"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark slips low and snaps his eyes sharp toward screen-left, wet curls whipping across his brow"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "foley",
+              "sound": "sharp intake of breath"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MS two-shot TRACKING tight against the dusk skyline"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark fires a crisp inside jab while Robert, frame-left facing screen-right, blocks with his left forearm and chambers a heavy right hook; Mark tucks his chin behind his raised left shoulder to deflect the blow"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "foley",
+              "sound": "snapping leather impacts"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": "Low CU on black boots churning the pool"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark pivots hard on his left boot, kicking a sharp crescent of black water as he steps inside Robert's reach"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": "WHIP-PANNING close MS"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark ducks cleanly beneath Robert's wild blurred hook"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "foley",
+              "sound": "whipping air hiss and strained grunt"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": "High-angle MS looking down across the glossy pool and upper-right rock planter"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, frame-right facing screen-left, clamps both hands onto Robert's right wrist and shoulder, pivoting low to slam Robert hard onto his side across the water; Robert's trench coat flares open and a matte-black pistol spills from his inner holster, skidding across the wet tiles toward frame-center foreground"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "foley",
+              "sound": "thunderous pool splash and sliding metal clatter"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "07",
+              "content": "Low-angle WS across the concrete atrium"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched Robert scrambles stunned on hands and knees frame-left with the fallen pistol glinting ahead on the tiles while Mark, frame-center, vaults explosively off the pool surface into the air with knees tucked and arms spread near the concrete ceiling beams, water trailing from his boots"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "water burst and deep pressurized air whoosh"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "08",
+              "content": "MS PUSHING IN on Robert frame-center facing camera, dark rock planter behind him"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched Robert surges upright in the shallow water, wet hair plastered back and chest heaving"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(furious, bellowing)",
+              "line": "Stay down!"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lunges hard toward the camera with clenched fists"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "foley",
+              "sound": "heavy boots slapping shallow water"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "09",
+              "content": "Low water-level CU on Mark's right hand beside his planted black boot"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark plunges his right fingertips onto the dark glassy surface and whips his hand outward across the water"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a sharp curling crest of clear water rips upward off the pool behind his palm"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "foley",
+              "sound": "crisp liquid snap and rising surge"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "10",
+              "content": "Low water-level MS TRACKING across the pool"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched Robert spots the fallen matte-black pistol on the wet tiles and dives horizontally from frame-left through surging spray, snatching the grip in his left hand while bracing his right palm on the floor as Mark's right hand whips past from frame-right"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "foley",
+              "sound": "wet slide and hard metallic grab"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "11",
+              "content": "MCU on Robert"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched Robert whips the pistol upward in his left hand toward screen-right, arm jerking against a sudden pull"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a thick coiled ring of swirling clear water clamps tight around Robert's left wrist and forearm"
+            },
+            {
+              "id": "S7.7",
+              "dimension": "foley",
+              "sound": "taut whipping water hiss"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "12",
+              "content": "Low MS frontal on Mark standing in the pool"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark raises both hands to chest height, palms cupped inward"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a pressurized ribbon of clear water streams upward from the pool into Mark's right hand"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "13",
+              "content": "OTS from behind Robert frame-left FG facing screen-right toward Mark frame-right MG"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched Robert strains his left arm forward gripping the pistol while Mark violently twists both wrists"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the taut water tether yanks Robert's pistol wrist off-target"
+            },
+            {
+              "id": "S8.7",
+              "dimension": "foley",
+              "sound": "churning torrent roar"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "12",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark sweeps both palms forcefully toward screen-left"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a massive surging wall of water erupts from Mark's hands across the frame"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "14",
+              "content": "WS side-angle across the atrium"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the arcing torrent blasts from Mark frame-right into drenched Robert frame-left, hurling Robert airborne backward"
+            },
+            {
+              "id": "S9.6",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "15",
+              "content": "Dutch-tilted MCU on Robert"
+            },
+            {
+              "id": "S9.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched Robert slams back-first into the glass window, his left hand flying open to drop the pistol into the spray as sheets of water cascade down the pane"
+            },
+            {
+              "id": "S9.8",
+              "dimension": "foley",
+              "sound": "deafening wave crash and heavy glass shudder"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "16",
+              "content": "Frontal MCU on Mark frame-center facing camera, lifted hands at the lower frame edge"
+            },
+            {
+              "id": "S10.2",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "dozens of shimmering clear water spheres freeze motionless in mid-air around Mark's head and shoulders"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark parts his lips slightly, locking a cold, steady gaze"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(quiet, flat)",
+              "line": "Enough."
+            },
+            {
+              "id": "S10.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark holds both hands raised steadily as the suspended droplets glisten in the overcast light"
+            },
+            {
+              "id": "S10.6",
+              "dimension": "foley",
+              "sound": "sudden humming stillness and soft water drips"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "17",
+              "content": "Symmetrical EWS framing the concrete-and-glass atrium, twin rock planters flanking the pool, sunset amber far left, and wet glass pane"
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched Robert crouches battered at far frame-left against the concrete column facing screen-right while Mark stands upright frame-center facing screen-left with both hands raised"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a still halo of suspended water spheres floats around Mark"
+            },
+            {
+              "id": "S11.4",
+              "dimension": "foley",
+              "sound": "calm water droplets pattering across the pool"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "10": {
+        "subStateTag": "CAM",
+        "identifier": "10",
+        "establishedAt": "S7",
+        "initialFraming": "Low water-level MS TRACKING across the pool"
+      },
+      "11": {
+        "subStateTag": "CAM",
+        "identifier": "11",
+        "establishedAt": "S7",
+        "initialFraming": "MCU on Robert"
+      },
+      "12": {
+        "subStateTag": "CAM",
+        "identifier": "12",
+        "establishedAt": "S8",
+        "initialFraming": "Low MS frontal on Mark standing in the pool"
+      },
+      "13": {
+        "subStateTag": "CAM",
+        "identifier": "13",
+        "establishedAt": "S8",
+        "initialFraming": "OTS from behind Robert frame-left FG facing screen-right toward Mark frame-right MG"
+      },
+      "14": {
+        "subStateTag": "CAM",
+        "identifier": "14",
+        "establishedAt": "S9",
+        "initialFraming": "WS side-angle across the atrium"
+      },
+      "15": {
+        "subStateTag": "CAM",
+        "identifier": "15",
+        "establishedAt": "S9",
+        "initialFraming": "Dutch-tilted MCU on Robert"
+      },
+      "16": {
+        "subStateTag": "CAM",
+        "identifier": "16",
+        "establishedAt": "S10",
+        "initialFraming": "Frontal MCU on Mark frame-center facing camera, lifted hands at the lower frame edge"
+      },
+      "17": {
+        "subStateTag": "CAM",
+        "identifier": "17",
+        "establishedAt": "S11",
+        "initialFraming": "Symmetrical EWS framing the concrete-and-glass atrium, twin rock planters flanking the pool, sunset amber far left, and wet glass pane"
+      },
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "MWS at low eye level inside the concrete-and-glass penthouse atrium overlooking the dusk city skyline with an amber sunset glow on the far-left horizon"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S1",
+        "initialFraming": "Tight CU on Mark's face against blurred glass"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S2",
+        "initialFraming": "MS two-shot TRACKING tight against the dusk skyline"
+      },
+      "04": {
+        "subStateTag": "CAM",
+        "identifier": "04",
+        "establishedAt": "S2",
+        "initialFraming": "Low CU on black boots churning the pool"
+      },
+      "05": {
+        "subStateTag": "CAM",
+        "identifier": "05",
+        "establishedAt": "S2",
+        "initialFraming": "WHIP-PANNING close MS"
+      },
+      "06": {
+        "subStateTag": "CAM",
+        "identifier": "06",
+        "establishedAt": "S3",
+        "initialFraming": "High-angle MS looking down across the glossy pool and upper-right rock planter"
+      },
+      "07": {
+        "subStateTag": "CAM",
+        "identifier": "07",
+        "establishedAt": "S4",
+        "initialFraming": "Low-angle WS across the concrete atrium"
+      },
+      "08": {
+        "subStateTag": "CAM",
+        "identifier": "08",
+        "establishedAt": "S5",
+        "initialFraming": "MS PUSHING IN on Robert frame-center facing camera, dark rock planter behind him"
+      },
+      "09": {
+        "subStateTag": "CAM",
+        "identifier": "09",
+        "establishedAt": "S6",
+        "initialFraming": "Low water-level CU on Mark's right hand beside his planted black boot"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MS two-shot TRACKING tight against the dusk skyline",
+        "effectiveFraming": "MS two-shot TRACKING tight against the dusk skyline",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "High-angle MS looking down across the glossy pool and upper-right rock planter",
+        "effectiveFraming": "High-angle MS looking down across the glossy pool and upper-right rock planter",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "07",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Low-angle WS across the concrete atrium",
+        "effectiveFraming": "Low-angle WS across the concrete atrium",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "08",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MS PUSHING IN on Robert frame-center facing camera, dark rock planter behind him",
+        "effectiveFraming": "MS PUSHING IN on Robert frame-center facing camera, dark rock planter behind him",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "09",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Low water-level CU on Mark's right hand beside his planted black boot",
+        "effectiveFraming": "Low water-level CU on Mark's right hand beside his planted black boot",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "10",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Low water-level MS TRACKING across the pool",
+        "effectiveFraming": "Low water-level MS TRACKING across the pool",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "12",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Low MS frontal on Mark standing in the pool",
+        "effectiveFraming": "Low MS frontal on Mark standing in the pool",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "12",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low MS frontal on Mark standing in the pool",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "16",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Frontal MCU on Mark frame-center facing camera, lifted hands at the lower frame edge",
+        "effectiveFraming": "Frontal MCU on Mark frame-center facing camera, lifted hands at the lower frame edge",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "17",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Symmetrical EWS framing the concrete-and-glass atrium, twin rock planters flanking the pool, sunset amber far left, and wet glass pane",
+        "effectiveFraming": "Symmetrical EWS framing the concrete-and-glass atrium, twin rock planters flanking the pool, sunset amber far left, and wet glass pane",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

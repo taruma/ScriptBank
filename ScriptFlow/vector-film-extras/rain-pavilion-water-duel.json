@@ -1,0 +1,637 @@
+{
+  "snapshotHash": "3593e187",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a high-velocity twilight martial arts duel on a rain-lashed rooftop pavilion featuring @image1 as Mark and @image2 as Cherry, where relentless speed and bent rainwater decide who remains standing."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a consistent lateral axis across the rooftop court, carrying every sprint, slide, vault, and roll continuously along its prior vector so distance and side-swaps are physically traveled. Preserve true relative scale across every lens, keeping Mark broader and roughly half a head taller than Cherry against shared yardsticks of ankle-deep puddle height, knee-high stone edging, and towering pillars. Keep Mark's baton in his left hand until stripped away and his pistol holstered on his right hip until drawn. Ground all sound strictly in rain, wet cloth, physical effort, weapon mechanics, and pressurized water."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Location",
+            "value": "Expansive open-air slate rooftop pavilion in heavy twilight rain; distant knee-high stone planter wall screen-left, vast flooded slate court with ankle-deep puddles center, twin towering matte-steel pillars and shallow stone water trough far screen-right"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Wardrobe",
+            "value": "Cherry in sleeveless slate-teal wrap vest over charcoal compression top, wide indigo water-repellent split trousers with braided waist cord, dark split-toe boots, twin hammered-silver forearm bracers, dark leather wrist wraps, wet hair; Mark in open matte-black cropped technical rain shell over charcoal henley, articulated slate-gray combat trousers, lug-sole tactical boots, fingerless black leather gloves, collapsible black baton, compact black pistol in right-hip holster"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Overcast slate storm twilight cut by warm recessed amber strip lights under high eaves, rim-lighting falling rain and moving water"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Palette",
+            "value": "Storm slate, wet charcoal, deep indigo, slate-teal, hammered silver, warm amber"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Audio",
+            "value": "Driving downpour on slate and steel, hydroplaning boots, wet cloth snaps, human effort, dry pistol cracks, pressurized water shear"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM WIDE] Extreme wide architectural shot at knee height beneath towering eaves, vast empty flooded slate separating both small, compact full-body figures near opposite outer edges. Far screen-left by the planter wall, Mark crouches facing screen-right with the baton in his left hand, right hand poised, and pistol holstered on his right hip. Far screen-right ahead of the steel pillars, Cherry holds a low guard facing screen-left with empty raised hands and silver bracers catching amber rim light."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "WIDE",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "From the far outer edges of the expansive frame, Mark, baton gripped in his left hand, launches into a hard full-court sprint toward center court while Cherry charges inward from the distant steel pillars toward him across the wide open slate"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "silver rain curtains explode outward around both small sprinting silhouettes"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "LOW",
+              "content": "tight on boots skidding across the central puddle"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's lug-sole boots and Cherry's split-toe boots meet at center, carving overlapping arcs through ankle-deep water"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "twin sheets of bright puddle spray fan across the dark slate"
+            },
+            {
+              "id": "S1.7",
+              "dimension": "foley",
+              "sound": "sharp water splash and twin tight exhales"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "TRACK",
+              "content": "medium-wide moving parallel along the central puddle"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark vaults over Cherry toward screen-right, swinging the black baton downward with his left hand, as Cherry drops into a fast wet-slate knee slide underneath him toward screen-left"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "TIGHT",
+              "content": "close on the wet crossover"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Cherry's right silver-braced forearm snaps upward to parry Mark's baton wrist while her left palm hooks his trailing ankle"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark twists hard onto his boots on the right half of center court facing screen-left while Cherry springs upright on the left half facing screen-right"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "foley",
+              "sound": "crisp baton-on-bracer clack, hydroplaning skid, and Cherry's sharp exhale"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "TIGHT",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark plants wide boots facing screen-left, firing a rapid triple-strike combination of right fist, left baton jab, and right elbow while Cherry pivots fast facing screen-right, slipping and slapping each strike aside inches from her wet hair"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "TRACK",
+              "content": "WHIPPING tight around their shoulders"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Cherry drives a sharp open right palm into Mark's ribs, shoving him half a step backward toward screen-right as his open matte-black rain shell flares"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "foley",
+              "sound": "rapid impact thuds, snapping wet cloth, and Mark's clipped grunt"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "LOW",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Cherry drops into a low lunge in front of Mark's boots, slapping her right palm flat into the ankle-deep puddle"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "MACRO",
+              "content": "tight on her silver-braced fingers lifting out of the ripples"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Cherry snaps her right wrist upward out of the water"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a dense, swirling ribbon of clear rainwater rises from the puddle and coils tightly along her silver-braced forearm"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "WHIP",
+              "content": "medium two-shot rising from the puddle"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Cherry lashes her right arm forward toward screen-right as Mark recoils backward"
+            },
+            {
+              "id": "S4.8",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the pressurized water whip snaps around Mark's left wrist"
+            },
+            {
+              "id": "S4.9",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's grip breaks open and the black tactical baton spins away across the wet flagstones"
+            },
+            {
+              "id": "S4.10",
+              "dimension": "foley",
+              "sound": "razor-sharp water whip crack, metallic baton clatter, and Mark's startled breath"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "WIDE",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Knocked backward across the open flooded slate toward the distant right-side pillars, Mark converts his stumble into a long shoulder roll beside the near towering steel pillar while Cherry pivots cleanly as a compact full-body silhouette in center court facing screen-right, holding both forearms raised"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the hovering rainwater coil circles steadily around Cherry's arms"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "PILLAR",
+              "content": "waist-level MCU beside the right-side steel pillar"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark springs up onto one knee beside the steel pillar, drops his right hand to his hip holster, and draws the compact black pistol two-handed toward screen-left"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "foley",
+              "sound": "Mark's winded grunt, slick holster draw, and rain pelting steel"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "TRACK",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark darts laterally between the twin steel pillars on screen-right, firing rapid rounds two-handed across the court toward center"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "sharp muzzle flashes strobe across the pouring rain"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "MARK",
+              "content": "tight MCU on Mark's wet face and raised pistol"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark tracks Cherry down the wet sights, squeezing rapid shots toward screen-left"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "bright amber muzzle flash lights his soaked brow and wet leather-gloved grip"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "WIDE",
+              "content": ""
+            },
+            {
+              "id": "S6.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Small in the vast wide frame across the open slate from Mark's distant pillars, Cherry spins backward half a pace in center court facing screen-right, sweeping both silver-braced arms in tight inward arcs"
+            },
+            {
+              "id": "S6.9",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "falling rain sheets and puddle runoff surge together into a dense, spinning helical shield around her torso"
+            },
+            {
+              "id": "S6.10",
+              "dimension": "foley",
+              "sound": "sharp pistol cracks, Cherry's rhythmic spin exhales, and roaring water-vortex hum"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "VORTEX",
+              "content": "macro inside the swirling rim of the water barrier"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Cherry holds her right clenched fist and silver forearm bracer steady behind the translucent wall"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a pair of spinning brass rounds tear through the rain curtain from screen-right, plunge into the thick swirling water barrier, and stall mid-swirl inches from her knuckles as amber light glints off suspended droplets"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "foley",
+              "sound": "deep aquatic thump, decelerating water hiss, and Cherry's tight breath hold"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "MARK",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's pistol slide locks back empty on a dry click; gripping the empty pistol in both gloved hands, he drives off the wet slate from screen-right in a desperate leap toward center court"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "foley",
+              "sound": "metallic slide-lock click and Mark's straining grunt"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "CHERRY",
+              "content": "MCU behind the translucent water vortex"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Cherry locks eyes on Mark through the swirling wall, pulling both clenched fists back to her ribs before snapping a crisp double-palm punch forward toward screen-right"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the helical water wall and suspended rounds compress into a dense surging column launching off her palms"
+            },
+            {
+              "id": "S8.7",
+              "dimension": "foley",
+              "sound": "Cherry's sharp martial exhale and building hydraulic roar"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "WIDE",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Small beneath the towering pavilion eaves, Cherry holds her extended double-palm stance in center court as Mark catches the full blast mid-leap across the open court"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the compressed water torrent rockets clear across the broad flooded slate and explodes into a towering silver spray curtain against the far right perimeter trough"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark slams backward through the shallow stone water trough into the towering matte-steel pillar and slides down drenched onto the wet slate, chest heaving with the slide-locked pistol still clutched in his right hand, while Cherry settles smoothly as a calm compact silhouette in center court"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "foley",
+              "sound": "thunderous trough crash, Mark's wet coughing gasp, and steady rooftop downpour"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Cherry",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "WIDE": {
+        "subStateTag": "CAM",
+        "identifier": "WIDE",
+        "establishedAt": "S1",
+        "initialFraming": "Extreme wide architectural shot at knee height beneath towering eaves, vast empty flooded slate separating both small, compact full-body figures near opposite outer edges"
+      },
+      "LOW": {
+        "subStateTag": "CAM",
+        "identifier": "LOW",
+        "establishedAt": "S1",
+        "initialFraming": "tight on boots skidding across the central puddle"
+      },
+      "TRACK": {
+        "subStateTag": "CAM",
+        "identifier": "TRACK",
+        "establishedAt": "S2",
+        "initialFraming": "medium-wide moving parallel along the central puddle"
+      },
+      "TIGHT": {
+        "subStateTag": "CAM",
+        "identifier": "TIGHT",
+        "establishedAt": "S2",
+        "initialFraming": "close on the wet crossover"
+      },
+      "MACRO": {
+        "subStateTag": "CAM",
+        "identifier": "MACRO",
+        "establishedAt": "S4",
+        "initialFraming": "tight on her silver-braced fingers lifting out of the ripples"
+      },
+      "WHIP": {
+        "subStateTag": "CAM",
+        "identifier": "WHIP",
+        "establishedAt": "S4",
+        "initialFraming": "medium two-shot rising from the puddle"
+      },
+      "PILLAR": {
+        "subStateTag": "CAM",
+        "identifier": "PILLAR",
+        "establishedAt": "S5",
+        "initialFraming": "waist-level MCU beside the right-side steel pillar"
+      },
+      "MARK": {
+        "subStateTag": "CAM",
+        "identifier": "MARK",
+        "establishedAt": "S6",
+        "initialFraming": "tight MCU on Mark's wet face and raised pistol"
+      },
+      "VORTEX": {
+        "subStateTag": "CAM",
+        "identifier": "VORTEX",
+        "establishedAt": "S7",
+        "initialFraming": "macro inside the swirling rim of the water barrier"
+      },
+      "CHERRY": {
+        "subStateTag": "CAM",
+        "identifier": "CHERRY",
+        "establishedAt": "S8",
+        "initialFraming": "MCU behind the translucent water vortex"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "WIDE",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "TRACK",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "medium-wide moving parallel along the central puddle",
+        "effectiveFraming": "medium-wide moving parallel along the central puddle",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "TIGHT",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "LOW",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "WIDE",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "TRACK",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "medium-wide moving parallel along the central puddle",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "VORTEX",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "macro inside the swirling rim of the water barrier",
+        "effectiveFraming": "macro inside the swirling rim of the water barrier",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "MARK",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "WIDE",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

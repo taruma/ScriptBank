@@ -1,0 +1,836 @@
+{
+  "snapshotHash": "96216b53",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a dawn elemental sparring scene in the waist-deep shallows of a misty highland lake, featuring @image1 as Mark and @image2 as Robert. Beginning mid-lesson as veteran mentor Robert coaches prodigy Mark on turning defensive water into a sharp strike, the drill escalates from a lone controlled ribbon into a playful, full-lake duel—ending when Mark unleashes a massive tidal wall that Robert gracefully holds and redirects to drive his student back across the water."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Keep Mark far frame-left facing screen-right and Robert far frame-right facing screen-left, widely separated across a broad expanse of waist-deep shallows until Robert's counter-surge drives Mark even farther back toward the distant frame-left shore. Drive every water shape through grounded footwork, hip turns, palm circles, and wrist snaps with real drag and spray resistance. Ground all sound strictly in water motion, submerged steps, wind, breath, and open-air voices."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Naturalistic live-action cinema photography, organic warm film texture, subtle natural motion blur on fast strikes and whipping water"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "deep charcoal-indigo, warm dawn amber, dark pine slate, weathered bronze, silver-white spray"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "low golden-amber dawn sun from back-screen-left skimming morning mist, backlighting airborne water ribbons while leaving water troughs dark teal-slate"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "waist-deep shallows of an open cold highland lake at dawn with dark glassy water, a pebble-and-silt lakebed, low surface mist, and a dark-pine ridge along the distant shore"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a fitted sleeveless charcoal-indigo cross-wrap tunic, soaked dark linen trousers, leather-and-cord forearm bracers, braided hemp belt, and a weathered teal-slate cloth headband beneath dark curls; Robert in a layered slate-gray and deep-bronze martial vest over tucked dark-slate long sleeves, soaked navy wide trousers, wide navy sash with a carved pale-jade ring clasp, wooden wrist and hip beads, and tortoise-shell glasses"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "liquid whip cracks, heavy waist-deep wade drag, roaring wave surge, soft morning breeze, steady breath, dry open-air voices"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] WS at eye level across the broad misty lake cove, holding vast open glassy water between distant waist-deep figures beneath the far pine ridge. Far frame-left, Mark stands as a lean silhouette facing screen-right in a loose guard with both arms raised. Far frame-right, Robert stands as a grounded silhouette facing screen-left in a wide stance, both palms poised just above the dark surface while golden mist drifts across the wide gap between them."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert sinks deeper into his wide submerged stance while Mark holds both arms raised in guard across the wide misty gap"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "heavy submerged splash as trousers settle"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lifts his chest and sweeps both open arms upward in a broad slow circle"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a tall glassy ribbon of water rises cleanly above Robert's hands, catching golden dawn backlight"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "foley",
+              "sound": "low swirling rush of lifted lake water"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "MCU on Robert frame-right facing screen-left, Mark out of frame"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert anchors his left palm tight against his ribs and rotates his right shoulder back"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert pivots his hips and snaps his right wrist forward"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the suspended water ribbon lashes out into a thin whistling arc off-frame screen-left"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "foley",
+              "sound": "sharp liquid whip crack echoing across the cove"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(calm, carrying across the water)",
+              "line": "Don't fight the weight. Turn it."
+            },
+            {
+              "id": "S2.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lowers his right hand smoothly beside his left at waist height as stray spray drops past his sleeve"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "foley",
+              "sound": "soft scatter of droplets pattering onto water"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MCU on Mark frame-left facing screen-right, golden rim light along his dark curls and teal-slate headband"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark exhales calmly through his nose and lifts his left palm in a tight, economical arc"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a thin glassy sheet of water rises directly before his chest"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "soft vertical hum of rising water"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark keeps his left palm steady at his ribs and flicks his right bracered wrist sharply forward"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the sheet splits cleanly into paired fast-spinning rings of golden-lit water"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "foley",
+              "sound": "crisp overlapping slicing hisses"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Far frame-left, Mark holds both arms extended forward as the paired spinning rings streak all the way across the wide misty cove past Robert"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "parallel tall plumes of lake water erupt sharply behind Robert, scattering mist into the pines"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "foley",
+              "sound": "overlapping booming surface splashes"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": "CU on Robert frame-right facing screen-left, pine ridge blurred in amber mist"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert blinks slowly behind his tortoise-shell glasses, then the corners of his bearded mouth lift into a dry, subtle smile"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "foley",
+              "sound": "faint amused exhale"
+            },
+            {
+              "id": "S4.8",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S4.9",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark catches the smile, breaks into a competitive grin, nudges his headband straight with his left thumb, and drops his right hand low toward the water"
+            },
+            {
+              "id": "S4.10",
+              "dimension": "foley",
+              "sound": "light brisk slap of knuckles skimming the surface"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Far frame-left, Mark tucks his left arm tight to his side, pivots his torso hard, and sweeps his right arm cleanly across the lake"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a broad curling crescent wave whips off his swing and surges across the wide open gap toward Robert"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "foley",
+              "sound": "heavy tearing splash across the shallows"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S5.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert shifts his weight subtly backward and drives both flat palms forward into a clean wedge"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Mark's crescent splits around Robert's hands into symmetrical golden fans of spray"
+            },
+            {
+              "id": "S5.8",
+              "dimension": "foley",
+              "sound": "thick muffled wallop of parted water"
+            },
+            {
+              "id": "S5.9",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert rotates his shoulders and snaps alternating left-and-right palm jabs toward screen-left"
+            },
+            {
+              "id": "S5.10",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "consecutive compact water jets shoot rapidly across the cove"
+            },
+            {
+              "id": "S5.11",
+              "dimension": "foley",
+              "sound": "rapid consecutive booming bursts"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops his chin and shoulders swiftly to duck under the leading jet while shielding his chest with his right forearm"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "sharp whoosh of water passing overhead"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark raises his left hand, rotates his wrist inward, and catches the trailing jet smoothly"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the captured water coils into a fast glowing spiral wrapping his left forearm"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "foley",
+              "sound": "tight churning spin around wet leather"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark swings both arms wide in fluid motion blur to feed the stolen spin outward"
+            },
+            {
+              "id": "S6.8",
+              "dimension": "foley",
+              "sound": "spraying hiss whipping off both bracers"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": "low water-level WS sweeping wide around Mark frame-left with Robert a small grounded figure at frame-right against distant pines"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark sinks deep to his ribs in the water and sweeps both arms wide through a full, unbroken spinning turn"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "rings of silver mist peel outward off the lake as the entire surrounding cove begins churning inward toward Mark"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "foley",
+              "sound": "deep rising roar of churning lake water"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark brings both palms upward past his shoulders as he finishes the turn"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "multiple luminous spirals of golden-lit water lift off the surface and orbit steadily around his torso"
+            },
+            {
+              "id": "S7.7",
+              "dimension": "foley",
+              "sound": "heavy vibrating hum of circling water mass"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark widens his stance, plants both feet firmly into the submerged silt, and draws both bracered fists back to his ribs"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "foley",
+              "sound": "muffled churn of water surging behind his shoulders"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark leans forward and thrusts both open palms straight toward screen-right"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the gathered lake erupts upward into a towering, roaring wall of golden-lit waves charging across the shallows"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "foley",
+              "sound": "thunderous crashing roar of advancing water"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": "low-angle MS on Robert frame-right facing screen-left, towering backlit wave crest filling frame-left"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert glides smoothly back a short stride, keeping his shoulders level and relaxed"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "foley",
+              "sound": "soft submerged glide through waist-deep water"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert sweeps both arms out and inward through a wide, unhurried circular arc"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the entire towering wall of water halts trembling just short of his bronze vest, held suspended in a curved shimmering shield"
+            },
+            {
+              "id": "S9.6",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "dense mist and fine spray blast outward across the sunlit cove around Robert's calm figure"
+            },
+            {
+              "id": "S9.7",
+              "dimension": "foley",
+              "sound": "heavy vibrating roar of suspended water"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert exhales steadily, rotates both wrists inward to gather the trembling wall, and locks his elbows"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the massive sheet compresses tightly into a dense, gleaming tidal ram between his palms"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "foley",
+              "sound": "deep pressurized rush of compressed water"
+            },
+            {
+              "id": "S10.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert steps forward cleanly and drives both palms straight toward screen-left"
+            },
+            {
+              "id": "S10.6",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": ""
+            },
+            {
+              "id": "S10.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark crosses both bracered forearms tight in front of his chest as the booming tidal surge detonates across the cove"
+            },
+            {
+              "id": "S10.8",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a thick wall of compressed water slams into Mark's guard"
+            },
+            {
+              "id": "S10.9",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "exploding whitewater engulfs the cove as Mark slides far back across the water until his heels dig into the distant shoreward shallows"
+            },
+            {
+              "id": "S10.10",
+              "dimension": "foley",
+              "sound": "thunderous tidal impact and long cascading splash"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": ""
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Far back near frame-left, Mark braces both hands on his soaked hips, chest heaving as he shakes wet curls out of his face in a breathless laugh"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "foley",
+              "sound": "heavy breath and water streaming off sleeves"
+            },
+            {
+              "id": "S11.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": ""
+            },
+            {
+              "id": "S11.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lowers both arms slowly, resting his right palm over his jade sash clasp and his left hand relaxed at his hip with tortoise-shell glasses unspotted"
+            },
+            {
+              "id": "S11.6",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(warm, dry)",
+              "line": "Better. Now learn to stop what you start."
+            },
+            {
+              "id": "S11.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert tilts his chin slightly and holds a calm, knowing gaze toward screen-left"
+            },
+            {
+              "id": "S11.8",
+              "dimension": "foley",
+              "sound": "soft clink of wooden hip beads against wet fabric"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": ""
+            },
+            {
+              "id": "S12.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Widely separated across the sunlit cove, Mark stands as a smaller figure near the far shoreward shallows at frame-left breathing steadily while Robert holds closer to frame-right in calm posture"
+            },
+            {
+              "id": "S12.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "wide silver ripples flatten slowly across the dark glassy lake while thin golden mist drifts gently back over the surface"
+            },
+            {
+              "id": "S12.4",
+              "dimension": "foley",
+              "sound": "quiet lapping water and faint dawn breeze fading into stillness"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "WS at eye level across the broad misty lake cove, holding vast open glassy water between distant waist-deep figures beneath the far pine ridge"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "MCU on Robert frame-right facing screen-left, Mark out of frame"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S3",
+        "initialFraming": "MCU on Mark frame-left facing screen-right, golden rim light along his dark curls and teal-slate headband"
+      },
+      "04": {
+        "subStateTag": "CAM",
+        "identifier": "04",
+        "establishedAt": "S4",
+        "initialFraming": "CU on Robert frame-right facing screen-left, pine ridge blurred in amber mist"
+      },
+      "05": {
+        "subStateTag": "CAM",
+        "identifier": "05",
+        "establishedAt": "S7",
+        "initialFraming": "low water-level WS sweeping wide around Mark frame-left with Robert a small grounded figure at frame-right against distant pines"
+      },
+      "06": {
+        "subStateTag": "CAM",
+        "identifier": "06",
+        "establishedAt": "S9",
+        "initialFraming": "low-angle MS on Robert frame-right facing screen-left, towering backlit wave crest filling frame-left"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Robert frame-right facing screen-left, Mark out of frame",
+        "effectiveFraming": "MCU on Robert frame-right facing screen-left, Mark out of frame",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Mark frame-left facing screen-right, golden rim light along his dark curls and teal-slate headband",
+        "effectiveFraming": "MCU on Mark frame-left facing screen-right, golden rim light along his dark curls and teal-slate headband",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Mark frame-left facing screen-right, golden rim light along his dark curls and teal-slate headband",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "low water-level WS sweeping wide around Mark frame-left with Robert a small grounded figure at frame-right against distant pines",
+        "effectiveFraming": "low water-level WS sweeping wide around Mark frame-left with Robert a small grounded figure at frame-right against distant pines",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "low water-level WS sweeping wide around Mark frame-left with Robert a small grounded figure at frame-right against distant pines",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "low-angle MS on Robert frame-right facing screen-left, towering backlit wave crest filling frame-left",
+        "effectiveFraming": "low-angle MS on Robert frame-right facing screen-left, towering backlit wave crest filling frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "low-angle MS on Robert frame-right facing screen-left, towering backlit wave crest filling frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "low water-level WS sweeping wide around Mark frame-left with Robert a small grounded figure at frame-right against distant pines",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "low water-level WS sweeping wide around Mark frame-left with Robert a small grounded figure at frame-right against distant pines",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

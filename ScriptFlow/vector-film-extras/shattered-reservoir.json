@@ -1,0 +1,718 @@
+{
+  "snapshotHash": "f821e0ea",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a high-octane fantasy action sequence set in a flooded ancient courtyard under torrential rain, featuring @image1 as Mark and @image2 as Robert, and @image3 as Mark2D and @image4 as Robert2D, locked in an in-media-res hydro-kinetic duel that transitions seamlessly mid-combat from live-action cinema into kinetic 2D French graphic animation."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a strict 180-degree axis along the courtyard corridor, keeping Mark frame-left facing screen-right and Robert frame-right facing screen-left across all cuts. Interpret '||' as simultaneous execution where opposing forces, strikes, and counters occur at the exact same physical instant without delay. Mandate solid-body collision resistance preventing clipping, and proportional physical recoil and displacement on all impacts. Preserve strict hydraulic conservation where all manipulated water draws continuously from the waist-deep reservoir and falling torrents without spontaneous materialization. Execute a continuous mid-take visual metamorphosis at the designated transition beat, converting photographic realism into hand-drawn 2D animation while preserving absolute spatial momentum, eyelines, and combat trajectories. No subtitles appear on screen."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Photorealistic 35mm anamorphic film with high-speed shutter and optical halide grain -> MED01; Graphic 2D French animation with hand-drawn ligne claire contours, watercolor gouache washes, and visible paper grain -> MED02"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Bleak ocean charcoal, stormy cerulean, slate grey, and pale seafoam white -> PAL01; Saturated graphic cobalt, stark indigo, ink black, and gouache seafoam -> PAL02"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "High-contrast storm illumination with jagged ambient lightning flashes reflecting off turbulent water surfaces and soaked fabric"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Flooded imperial courtyard with submerged basalt colonnades, waist-deep black churned water, and pouring torrential downpour -> LOC01"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a sleeveless royal silver-trimmed tunic, azure silk sash, reinforced leather vambraces, and split-leg combat trousers soaked at the waist -> MK01; Robert in a sovereign obsidian battle mantle over an imperial teal chainmail tunic, chased bronze gauntlets, and a weighted royal battle skirt submerged in water -> RO01"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Deafening thunderclap resonance, roaring sheets of torrential rain, violent hydraulic undertow, and submerged churning water"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Eye-level wide two-shot, 35mm anamorphic, static amid turbulent storm spray at LOC01 under MED01 and PAL01. Frame-left, Mark in MK01 stands waist-deep in the surging dark water facing screen-right, torso coiled in a low lunging cat-stance, both forearms raised with dripping palms cupped to anchor two spiraling water arcs locked to the water surface. Frame-right, Robert in RO01 squares his broad shoulders facing screen-left, submerged to the hips, right bronze gauntlet thrust forward in an open-claw grip locking an opposing cresting water surge, left fist cocked at his waist. High-velocity raindrops hang suspended throughout the air between them above the churning waterline."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "plain",
+              "content": "Mark in MK01 whips both palms upward, ripping twin high-pressure water spouts from the surface || Robert in RO01 slams his bronze gauntlets downward, splitting the incoming surge into a defensive twin-wall with a concussive hydraulic boom"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "plain",
+              "content": "Ambient water spray and gale-force rain violently funnel into the vortex, creating a churning environmental hydraulic ring around both fighters"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "plain",
+              "content": "Robert in RO01 lunges forward through the waist-deep wake, driving a pressurized water lance toward Mark's sternum || Mark in MK01 pivots on his back heel and deflects the lance with a sweeping circular forearm parry"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "plain",
+              "content": "Deflected water jet shatters against a submerged basalt colonnade in the background into an explosive mist spray"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Low-angle MS, tracking screen-right at LOC01"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "plain",
+              "content": "Mark in MK01 carves an ascending double-handed arc through the waterline || Robert in RO01 plants his weighted stance, bracing into the surge with locked knees"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "plain",
+              "content": "A crescent water blade erupts from Mark's fingertips, carving across the water surface with a deafening aquatic hiss"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "plain",
+              "content": "Robert in RO01 raises both bronze gauntlets in a cross-block || crescent water blade collides against gauntlet bronze with a resonant metallic crack, spraying boiling foam into Robert's face"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "plain",
+              "content": "Robert in RO01 recoils half a step through the knee-deep drag, jaw clenched against the stinging spray"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "plain",
+              "content": "Robert in RO01 stabilizes his footing, right palm thrusting outward to seize Mark's receding spray"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "(commanding roar over torrential rain)",
+              "line": "Yield the tide, boy!"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "plain",
+              "content": "Robert in RO01 condenses three tons of surrounding surface water into a spinning toroidal ring"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "plain",
+              "content": "Churning reservoir deepens as the central current drains violently around their hips"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "plain",
+              "content": "Ring hurtles forward || Mark in MK01 slides sideways through the churning foam, narrowly ducking beneath the liquid guillotine"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "plain",
+              "content": "Torus impacts the water surface behind Mark, blasting a ten-foot fountain into the air"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "plain",
+              "content": "Mark in MK01 bounds off a submerged column base, driving both palms forward || Robert in RO01 sweeps both arms wide to raise a massive tidal barrier"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "plain",
+              "content": "Mark in MK01 launches three rapid compressed-water bullet thrusts to Robert's chest || Robert's tidal barrier absorbs the impacts with heavy thudding shockwaves"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "plain",
+              "content": "Torrential downpour intensifies, whipping sheets of rain across the courtyard as water levels rise to their waists"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "plain",
+              "content": "Mark in MK01 closes the gap into close-quarters grapple, right vambrace slamming against Robert's left gauntlet with a ringing clash"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSH IN to tight two-shot"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "plain",
+              "content": "Mark in MK01 twists Robert's left arm downward || Robert in RO01 delivers a brutal right hammer-fist to Mark's collarbone with a sickening bone thud"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "plain",
+              "content": "Mark in MK01 grunts and pulls a swirling whip of water from the surface with his left hand || Robert in RO01 mirrors the draw with his right gauntlet, coiling an opposing razor current"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "plain",
+              "content": "Twin water whips lash together at center frame, locking into an unstable, hyper-pressurized boiling sphere of foam between their chests"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "plain",
+              "content": "Both fighters strain forward, eyes locked, veins bulging at their temples against the surging pressure"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "plain",
+              "content": "The pressurized water sphere between their chests collapses into a blinding singularity of white-hot spray"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "TRANS",
+              "content": "Shockwave of exploding water droplets freezes in mid-air, instantaneously transmuting into graphic ink outlines, hand-drawn paper-texture cel layers, and bold French animation watercolor washes under MED02 and PAL02"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "plain",
+              "content": "Mark in MK01 transforms into Mark2D in MK01 with razor-sharp black ink contours and graphic windblown hair || Robert in RO01 transforms into Robert2D in RO01 with heavy expressive brushwork and broad angular silhouette"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "plain",
+              "content": "Explosive blast of animated stylized water surges outward in graphic radial speed lines, knocking both combatants backward across the churning cel-shaded surface"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "plain",
+              "content": "Dense animated rain sheets cascade diagonally through the frame, settling into a hyper-kinetic graphic downpour"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "plain",
+              "content": "Mark2D in MK01 skids across the animated water surface, boots kicking up stylized graphic spray fins, right hand plunged deep into the water"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "plain",
+              "content": "Mark2D in MK01 yanks his right hand skyward, sculpting three soaring water dragons rendered in fluid French animation smears and ink splashes"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "plain",
+              "content": "Sky and torrential rain morph into violent cel-shaded vertical streaks, dark clouds swirling in dynamic gouache layers"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "plain",
+              "content": "The three water dragons dive toward Robert2D in RO01 || Robert2D in RO01 stands resolute, planting his boots into the submerged floor"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "plain",
+              "content": "Water churns in violent animated eddies around Robert2D's hips as he anchors his stance"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "PULL OUT to dynamic wide tracking"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 thrusts both bronze-clad arms forward, catching the lead water dragon by the throat"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 roars and redirects the hydro-kinetic momentum in a complete 360-degree overhead spin"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "dialogue",
+              "speaker": "Mark2D",
+              "modifiers": "(defiant grit, breathless)",
+              "line": "I won't drown in your shadow!"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "plain",
+              "content": "Mark2D in MK01 vaults off a cresting tidal wave, drawing twin liquid daggers from the air"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 hurls the redirected dragon directly at Mark2D's midair trajectory with a stylized acoustic boom"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "plain",
+              "content": "Mark2D in MK01 slices through the oncoming dragon with crossed liquid daggers in mid-air, splitting the creature into twin cascading ink-wash waves"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "plain",
+              "content": "Stylized rain and severed water volumes splash in heavy, expressive gouache droplets across the lens"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "plain",
+              "content": "Mark2D in MK01 drops downward into waist-deep water, executing a sweeping low spinning heel kick wrapped in an expanding water scythe"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 drops into a defensive low horse-stance, crossing his heavy gauntlets to intercept the scythe at water level"
+            },
+            {
+              "id": "S9.6",
+              "dimension": "plain",
+              "content": "Impact creates a massive flat horizontal planar shockwave that shears the falling rain in two with an explosive hydraulic clap"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 absorbs the kinetic force and counters with a rapid three-strike hydraulic boxing combination to Mark2D's torso || Mark2D in MK01 parries the first two strikes with liquid vambraces, evading the third with an evasive backbend"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "plain",
+              "content": "Heavy water geysers erupt around each footstep and strike, tearing through the flooded courtyard floor in churning wakes"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 closes distance, driving his right bronze elbow into Mark2D's chest || Mark2D in MK01 rolls with the strike, redirecting the impact into a backward cartwheel across the surface"
+            },
+            {
+              "id": "S10.5",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 instantly grips the surrounding waist-deep reservoir, pulling four massive hydraulic pillars upright"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S11.2",
+              "dimension": "plain",
+              "content": "Four animated hydraulic pillars converge simultaneously onto Mark2D in MK01 from cardinal directions with crushing speed"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "plain",
+              "content": "Mark2D in MK01 lands upright, spreads both arms, and spins like a dervish, pulling the converging pillars into a singular colossal spiraling whirlpool around his body"
+            },
+            {
+              "id": "S11.4",
+              "dimension": "plain",
+              "content": "Courtyard environment is consumed by a towering animated maelstrom, ripping stone fragments and sheets of water toward the storm clouds"
+            },
+            {
+              "id": "S11.5",
+              "dimension": "plain",
+              "content": "Robert2D in RO01 leans forward against the immense gravitational vortex, water dragging at his battle skirts as he charges into the eye of the storm"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "CRASH PUSH IN to clashing two-shot"
+            },
+            {
+              "id": "S12.2",
+              "dimension": "plain",
+              "content": "Mark2D in MK01 condenses the entire vortex into an ultra-dense, vibrating water blade in his right fist || Robert2D in RO01 encases his right arm in a colossal ram-headed hydraulic fist"
+            },
+            {
+              "id": "S12.3",
+              "dimension": "plain",
+              "content": "Both combatants leap forward through the torrential rain, launching their ultimate strikes simultaneously at point-blank range"
+            },
+            {
+              "id": "S12.4",
+              "dimension": "plain",
+              "content": "Animated water blade || Hydraulic ram fist clash in an explosive dead-center collision at frame-center, freezing the frame in an expanding ring of thunderous kinetic spray and shattered liquid light"
+            },
+            {
+              "id": "S12.5",
+              "dimension": "plain",
+              "content": "The violent clash holds in-media-res as torrential rain sheets down around their straining, locked silhouettes"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image3",
+        "name": "Mark2D",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image4",
+        "name": "Robert2D",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [
+      {
+        "token": "MED01",
+        "description": "Photorealistic 35mm anamorphic film with high-speed shutter and optical halide grain",
+        "category": "Medium",
+        "entryId": "MB2.0"
+      },
+      {
+        "token": "MED02",
+        "description": "Graphic 2D French animation with hand-drawn ligne claire contours, watercolor gouache washes, and visible paper grain",
+        "category": "Medium",
+        "entryId": "MB2.0"
+      },
+      {
+        "token": "PAL01",
+        "description": "Bleak ocean charcoal, stormy cerulean, slate grey, and pale seafoam white",
+        "category": "Palette",
+        "entryId": "MB2.1"
+      },
+      {
+        "token": "PAL02",
+        "description": "Saturated graphic cobalt, stark indigo, ink black, and gouache seafoam",
+        "category": "Palette",
+        "entryId": "MB2.1"
+      },
+      {
+        "token": "LOC01",
+        "description": "Flooded imperial courtyard with submerged basalt colonnades, waist-deep black churned water, and pouring torrential downpour",
+        "category": "Location",
+        "entryId": "MB2.3"
+      },
+      {
+        "token": "MK01",
+        "description": "Mark in a sleeveless royal silver-trimmed tunic, azure silk sash, reinforced leather vambraces, and split-leg combat trousers soaked at the waist",
+        "category": "Wardrobe",
+        "entryId": "MB2.4"
+      },
+      {
+        "token": "RO01",
+        "description": "Robert in a sovereign obsidian battle mantle over an imperial teal chainmail tunic, chased bronze gauntlets, and a weighted royal battle skirt submerged in water",
+        "category": "Wardrobe",
+        "entryId": "MB2.4"
+      }
+    ],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Eye-level wide two-shot, 35mm anamorphic, static amid turbulent storm spray at LOC01 under MED01 and PAL01"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "Low-angle MS, tracking screen-right at LOC01"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Low-angle MS, tracking screen-right at LOC01",
+        "effectiveFraming": "Low-angle MS, tracking screen-right at LOC01",
+        "referencedTokens": [
+          "LOC01",
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle MS, tracking screen-right at LOC01",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PUSH IN to tight two-shot",
+        "effectiveFraming": "PUSH IN to tight two-shot",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSH IN to tight two-shot",
+        "referencedTokens": [
+          "MED02",
+          "PAL02",
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle MS, tracking screen-right at LOC01",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PULL OUT to dynamic wide tracking",
+        "effectiveFraming": "Low-angle MS, tracking screen-right at LOC01 | PULL OUT to dynamic wide tracking",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSH IN to tight two-shot",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "Low-angle MS, tracking screen-right at LOC01 | PULL OUT to dynamic wide tracking",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "PUSH IN to tight two-shot",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "CRASH PUSH IN to clashing two-shot",
+        "effectiveFraming": "CRASH PUSH IN to clashing two-shot",
+        "referencedTokens": [
+          "MK01",
+          "RO01"
+        ]
+      }
+    ],
+    "diagnostics": []
+  }
+}

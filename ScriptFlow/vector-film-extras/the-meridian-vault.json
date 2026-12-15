@@ -1,0 +1,791 @@
+{
+  "snapshotHash": "213e4b91",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a kinetic survival scene inside The Meridian Vault featuring @image1 as Dave as he endures and violently counters an unseen ambush from an elevated gallery using raw air-displacement telekinesis. Convey coiled focus, brutal physical strain, and stark monumental stillness."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Keep Dave moving from the South archway toward the central Pendulum Monolith, with every incoming fireball originating from the elevated East Upper Gallery on his right flank and cover props lining the West Catwalk on his left. Keep Dave unarmed and bare-handed, expressing telekinesis strictly through air displacement, shockwave distortion, trembling metal, shearing stone, and dust rings. Ground all sound strictly in physical impacts, fire, tearing metal, rushing air, paper, and breath."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Location",
+            "value": "Ten-story subterranean Brutalist concrete atrium (The Meridian Vault) with board-formed gray ribs, coffered ceiling, wet dark terrazzo walkways, central pit, suspended six-story concrete-and-bronze Pendulum Monolith with three counter-rotating matte-black basalt rings and steel cables, shadowed two-story East Upper Gallery, and West Catwalk lined with olive-drab cast-iron archival cabinets stuffed with cream paper dossiers, brushed-steel worktables holding tarnished brass calibration weights, steel tripod floodlights with rubber cables, and waist-high tempered-glass partitions"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Wardrobe",
+            "value": "Dave in a fitted matte-charcoal waxed-cotton field overshirt zipped to the collar with sleeves rolled to mid-forearm, slate-black ripstop utility trousers, and black leather lace-up boots; wavy jet-black hair with a bleached-blonde front-left lock"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Cold clinical white overhead volumetric shafts through concrete haze, deep slate shadows, clashing with saturated amber-orange fireball flashes"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Palette",
+            "value": "Concrete gray, slate black, matte charcoal, tarnished brass, cream paper, amber-orange flame"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Audio",
+            "value": "Cavernous concrete reverb, low basalt hum, fire roar, stone-and-glass shatters, tearing metal, paper flutter, sharp breath"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Soaring ultra-wide high-angle crane shot looking North from above the South archway down the wet Central Walkway. Tiny in the lower foreground, Dave faces North toward the Pendulum Monolith hovering dead center in the hazy void, flanked by the East Upper Gallery on screen-right and the West Catwalk on screen-left."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "CRANE GLIDING FORWARD above the Central Walkway"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-center MG, back to camera, facing Pendulum Monolith frame-center BG; East Upper Gallery upper frame-right BG; West Catwalk frame-left BG"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Dave walks steadily North across the wet terrazzo in his matte-charcoal overshirt, bare hands at his sides, advancing toward the Pendulum Monolith"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "wet tiles reflect overhead light shafts while gray haze drifts around the counter-rotating basalt rings"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "foley",
+              "sound": "low basalt hum and wet bootsteps"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "twin amber-orange fireballs erupt downward from the East Upper Gallery on upper screen-right, trailing black soot and sparks through the haze"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "foley",
+              "sound": "roaring twin flame gusts"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "low-angle floor-level tracking MS framing Dave from boots to head"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-center MG facing three-quarter screen-right"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Dave whips his head right toward the glare, drops into a deep squat, and slams both bare splayed palms downward"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "an invisible shockwave detonates beneath his palms, rippling the air haze outward"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "a ring of mist, dust, and stray cream paper blasts across the wet tiles"
+            },
+            {
+              "id": "S2.9",
+              "dimension": "foley",
+              "sound": "deep pressurized boom"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "WHIP-RISING STRAIGHT UP with Dave"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "rocketing twenty-five feet straight up out of the blast zone, Dave tucks both knees toward his chest while his black hair and blonde lock whip downward"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "directly beneath his rising boots, the twin fireballs slam into the vacated tiles in an amber double-explosion under-lighting his charcoal overshirt"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "shattered terrazzo slabs and sparks spray outward across the lower frame"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "foley",
+              "sound": "deafening double detonation and cracking stone"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "ARCING AROUND Dave twenty-five feet above the Central Walkway"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-center MG facing screen-right"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "hovering inside swirling orange smoke, Dave twists his torso mid-air to face the East Upper Gallery, snapping his head round and squaring his shoulders with open palms braced downward"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "orange smoke and embers swirl around his hovering frame"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "foley",
+              "sound": "crackling embers and pressurized air hum"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a rapid barrage of ember blasts streaks down from the East Upper Gallery straight at Dave"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "tucking his left shoulder and whipping his head left toward the West Catwalk, Dave snaps both arms across his chest to launch sideways mid-air"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "his silhouette stretches horizontally into a directional gravitational smear inside a conical tunnel of warped air and embers"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "WHIP-TRACKING LATERALLY above the West Catwalk alongside the smear"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-center MG facing screen-right above West Catwalk"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "snapping back into crisp focus above the West Catwalk, Dave spreads his boots in mid-air and leans back hard to brake as his black hair and blonde lock whip forward"
+            },
+            {
+              "id": "S5.8",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "the missed blasts detonate below against a tempered-glass partition and cast-iron cabinets, blowing cream paper dossiers and glass shards skyward"
+            },
+            {
+              "id": "S5.9",
+              "dimension": "foley",
+              "sound": "pressurized air-snap, shattering glass, and fluttering paper blizzard"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "hovering amidst the rising paper blizzard, Dave sweeps both bare forearms outward from his chest, fine gray concrete dust clinging to his charcoal overshirt"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MS on twin concrete pillars along the West Catwalk"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "twin concrete pillars frame-left and frame-right MG"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "foot-thick slabs of board-formed concrete crack and shear off both pillars, rising skyward in cascades of gray dust"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "foley",
+              "sound": "deep grinding concrete fracture"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": "MCU on a brushed-steel worktable below"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "brushed-steel worktable with three brass calibration weights frame-center FG; steel tripod floodlights frame-left and frame-right MG"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "three tarnished brass calibration weights slide, rattle, and yank skyward beside steel tripod work-light legs ripping free from black rubber cables"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "foley",
+              "sound": "rattling brass and snapping cables"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": "low-angle CU on the littered catwalk tiles"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "wet catwalk tiles littered with crumpled olive-drab drawers frame-left FG and tempered-glass shards frame-right FG"
+            },
+            {
+              "id": "S7.7",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "crumpled olive-drab cabinet drawers and tempered-glass shards wrench upward off the wet concrete"
+            },
+            {
+              "id": "S7.8",
+              "dimension": "foley",
+              "sound": "scraping steel and tinkling glass"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "ORBITING RAPIDLY around Dave above the West Catwalk"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-center MG facing screen-right; spinning debris ring encircling Dave frame-center MG"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "rotating his shoulders and sweeping both arms in tight circles, Dave pulls the rising debris into orbit while keeping his legs braced in mid-air"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "concrete slabs, crumpled steel panels, brass weights, and glass shards lock into a dense orbital ring spinning around his torso amid clouds of cream paper"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "two amber fireballs streak down from the East Upper Gallery and slam into the outer stone ring, bursting into sparks without touching Dave"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "foley",
+              "sound": "wind-tunnel stone roar and twin fireball impacts"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": "85mm MCU tracking tight through a gap in the spinning concrete onto Dave's head and shoulders"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-center MG facing screen-right; blurred spinning stone slabs frame-left and frame-right FG"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Dave ducks his chin, braces his shoulders against the wind, and snaps his head toward the East Upper Gallery as his blonde lock whips across his forehead"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "spinning stone slabs and glowing embers blur across the foreground edges"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "foley",
+              "sound": "muffled roar of spinning stone"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "PUSHING IN from MS toward MCU on Dave inside the vortex"
+            },
+            {
+              "id": "S10.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-left MG facing screen-right; compressed debris wall hovering frame-right MG"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "kicking his right leg back into a mid-air brace, Dave hauls both clawed hands inward toward his chest as his dust-streaked charcoal overshirt pulls taut across his shoulders and upper arms"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "the wide orbital ring compresses inward into a tight, vibrating wall of concrete slabs, torn iron, and brass weights in front of his chest"
+            },
+            {
+              "id": "S10.5",
+              "dimension": "foley",
+              "sound": "groaning metal tension and vibrating air hum"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "07",
+              "content": "TRACKING low-angle three-quarter in mid-air behind Dave's left shoulder toward the East Upper Gallery"
+            },
+            {
+              "id": "S11.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-left FG angled toward upper screen-right, three-quarter back to camera; compressed debris wall frame-center MG; East Upper Gallery upper frame-right BG"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "twisting his hips forward mid-air, Dave thrusts both open palms straight out toward the gallery with a sharp shoulder recoil"
+            },
+            {
+              "id": "S11.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a concussive ripple of warped air blasts from his hands, firing the compressed wall of concrete, iron, brass, and glass across the chasm and carving a shock-tunnel through the haze"
+            },
+            {
+              "id": "S11.5",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "floating cream papers blow outward in the wake"
+            },
+            {
+              "id": "S11.6",
+              "dimension": "foley",
+              "sound": "supersonic kinetic crack and rushing air boom"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S12.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "East Upper Gallery upper frame-right BG; Central Walkway frame-center MG; Pendulum Monolith frame-center BG"
+            },
+            {
+              "id": "S12.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the debris barrage smashes into the East Upper Gallery on upper screen-right in exploding concrete, snapping steel railings, and billowing gray dust that extinguishes the fire in dense smoke"
+            },
+            {
+              "id": "S12.4",
+              "dimension": "foley",
+              "sound": "thunderous structural collapse"
+            },
+            {
+              "id": "S12.5",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "TRACKING DOWNWARD with Dave dropping diagonally onto the ruined Central Walkway"
+            },
+            {
+              "id": "S12.6",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave frame-center MG facing screen-right"
+            },
+            {
+              "id": "S12.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Dave lands on both black boots in a cushioned half-bend, straightens his spine, and drops both arms to his sides as his chest heaves beneath his dust-coated charcoal overshirt"
+            },
+            {
+              "id": "S12.8",
+              "dimension": "foley",
+              "sound": "heavy double boot thud on wet terrazzo"
+            }
+          ]
+        },
+        {
+          "id": "S13",
+          "subStates": [
+            {
+              "id": "S13.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "CRANING BACKWARD AND UPWARD"
+            },
+            {
+              "id": "S13.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Dave tiny at frame-center MG facing screen-right; smoking East Upper Gallery upper frame-right BG; Pendulum Monolith frame-center BG"
+            },
+            {
+              "id": "S13.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "tiny on the ruined Central Walkway, Dave stands motionless facing the smoking gallery"
+            },
+            {
+              "id": "S13.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "thousands of cream archival papers drift slowly downward like snow through white light beneath the counter-rotating Pendulum Monolith"
+            },
+            {
+              "id": "S13.5",
+              "dimension": "foley",
+              "sound": "soft paper rustle and low basalt hum"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Dave",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "CRANE GLIDING FORWARD above the Central Walkway"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "low-angle floor-level tracking MS framing Dave from boots to head"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S6",
+        "initialFraming": "MS on twin concrete pillars along the West Catwalk"
+      },
+      "04": {
+        "subStateTag": "CAM",
+        "identifier": "04",
+        "establishedAt": "S7",
+        "initialFraming": "MCU on a brushed-steel worktable below"
+      },
+      "05": {
+        "subStateTag": "CAM",
+        "identifier": "05",
+        "establishedAt": "S7",
+        "initialFraming": "low-angle CU on the littered catwalk tiles"
+      },
+      "06": {
+        "subStateTag": "CAM",
+        "identifier": "06",
+        "establishedAt": "S9",
+        "initialFraming": "85mm MCU tracking tight through a gap in the spinning concrete onto Dave's head and shoulders"
+      },
+      "07": {
+        "subStateTag": "CAM",
+        "identifier": "07",
+        "establishedAt": "S11",
+        "initialFraming": "TRACKING low-angle three-quarter in mid-air behind Dave's left shoulder toward the East Upper Gallery"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "CRANE GLIDING FORWARD above the Central Walkway",
+        "effectiveFraming": "CRANE GLIDING FORWARD above the Central Walkway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "CRANE GLIDING FORWARD above the Central Walkway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "WHIP-RISING STRAIGHT UP with Dave",
+        "effectiveFraming": "WHIP-RISING STRAIGHT UP with Dave",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING AROUND Dave twenty-five feet above the Central Walkway",
+        "effectiveFraming": "ARCING AROUND Dave twenty-five feet above the Central Walkway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "ARCING AROUND Dave twenty-five feet above the Central Walkway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "ARCING AROUND Dave twenty-five feet above the Central Walkway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "04",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on a brushed-steel worktable below",
+        "effectiveFraming": "MCU on a brushed-steel worktable below",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "ORBITING RAPIDLY around Dave above the West Catwalk",
+        "effectiveFraming": "ORBITING RAPIDLY around Dave above the West Catwalk",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "85mm MCU tracking tight through a gap in the spinning concrete onto Dave's head and shoulders",
+        "effectiveFraming": "85mm MCU tracking tight through a gap in the spinning concrete onto Dave's head and shoulders",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "PUSHING IN from MS toward MCU on Dave inside the vortex",
+        "effectiveFraming": "PUSHING IN from MS toward MCU on Dave inside the vortex",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "07",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "TRACKING low-angle three-quarter in mid-air behind Dave's left shoulder toward the East Upper Gallery",
+        "effectiveFraming": "TRACKING low-angle three-quarter in mid-air behind Dave's left shoulder toward the East Upper Gallery",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "CRANE GLIDING FORWARD above the Central Walkway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S13",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "CRANING BACKWARD AND UPWARD",
+        "effectiveFraming": "CRANE GLIDING FORWARD above the Central Walkway | CRANING BACKWARD AND UPWARD",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

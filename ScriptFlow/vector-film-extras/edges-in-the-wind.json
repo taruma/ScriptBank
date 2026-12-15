@@ -1,0 +1,531 @@
+{
+  "snapshotHash": "055b76ff",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a playful, wind-swept skating scene on a vast frozen alpine lake at dusk, featuring @image1 as Mark as an effortless, skilled skater carving freely across the ice in perpetual motion."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain one unbroken, continuous wide-angle camera glide following Mark across the open lake from the first frame to the last, without any interruption, pause, or sudden shift in vantage. Keep the camera at a wide distance with the distant shoreline anchored in the lower third so expansive sunset sky fills the upper two-thirds while Mark and his ice reflection remain small below. Keep Mark in perpetual, fluid skating motion throughout—already carving in mid-glide at the start and still slicing rapidly across the ice at the end without ever slowing to a stop. Preserve steady crosswinds blowing toward screen-right, whipping Mark's hair and untucked scarf while crisp white blade arcs accumulate across the dark ice."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Crisp wide-angle 4K digital cinematography, clean edge sharpness, subtle gimbal sway in wind gusts, natural motion blur"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Fiery coral-amber and dusty rose-violet sunset, deep teal-green black ice, cobalt blue, burnt ochre, shadowed evergreen"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Low-angle alpenglow dusk underlighting layered clouds, cool twilight fill, warm horizon rim light, mirror-sharp sky reflections across the ice"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Vast mirror-smooth dark teal frozen mountain lake, dense pine shoreline, jagged snow-capped alpine peak in the distance, powdery white spindrift skimming low across etched ice"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark with hair loose in the wind, wearing a slightly oversized vintage cobalt-blue nylon alpine windbreaker with a popped collar, matte charcoal wind trousers, dark knit gloves, scuffed black ice skates, and a long untucked burnt-ochre wool scarf trailing from his neck"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Raw open-lake winter acoustics, gusting alpine wind, rapid nylon jacket and wool scarf flutter, crisp steel-on-ice blade carves, faint sub-surface lake-ice groans, and wind-carried cold breaths"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Distant low-horizon wide-angle tracking shot skimming over the mirror-dark lake ice, upper two-thirds open to fiery coral and violet sunset clouds above the distant shoreline. Far in the lower third, Mark is already slicing diagonally at speed through a steep outside-edge carve, his cobalt-blue windbreaker rippling, hair whipping sideways, and burnt-ochre scarf streaming toward screen-right as white ice spray arcs off his blade."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "GLIDING WIDE across the mirror ice"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark slices smoothly out of his steep opening carve at speed, swinging his gloved arms casually as he shifts into fluid backward crossovers across the distant lower third"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "sharp dual-edge blade carve and brisk crosswind"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TRACKING WIDE at distance"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark flows backward from edge to edge with relaxed shoulders, his loose cobalt-blue windbreaker billowing and his long burnt-ochre scarf streaming horizontally toward screen-right"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "foley",
+              "sound": "rhythmic steel crossover taps across dark ice"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark snaps effortlessly through a clean backward-to-forward pivot, spreading his arms wide like wings as he rides a long, playful one-foot glide across the vast reflection"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "foley",
+              "sound": "smooth single-blade hum resonating over black ice"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ARCING WIDE toward the pine shoreline"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark leans steeply into a sweeping inside-edge curve with his free skate tucked neatly behind his ankle, hair whipping sideways in the steady crosswind"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "hollow sub-surface lake-ice groan beneath the fast arc"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "GLIDING PARALLEL at wide distance"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops playfully into a low, fluid lunge carve past the dark evergreens, leaning far over the ice as his gloved fingertips skim lightly past the powdery spindrift"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "foley",
+              "sound": "crisp frost spray hissing off a deep steel edge"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark springs smoothly upright out of the low carve without losing speed, tilting his head back with a carefree grin as a heavy gust whips his burnt-ochre scarf"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "loud nylon windbreaker snap and whistling wind"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SWEEPING WIDE around Mark"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark kicks lightly off his toe pick into a nimble, playful hop-turn mid-glide, spinning cleanly once in mid-air while his cobalt-blue windbreaker flares outward"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "foley",
+              "sound": "clean dual-blade landing scrape on hard ice"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark lands on a deep outside edge and flows immediately into swift, rhythmic slalom carves paralleling the treeline, crisp twin white ribbons etching behind him"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "foley",
+              "sound": "sustained alpine wind sighing through distant pines"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PULLING WIDE across the open lake"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark straightens playfully while gliding fast on both parallel blades, opening his arms wide to catch a surging tailwind that boosts him across the distant ice"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "foley",
+              "sound": "surging mountain gust rushing past flapping wool"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ARCING WIDE toward the glowing mountain peaks"
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shifts his weight fluidly into a broad S-curve back toward the coral-amber horizon, scarf snapping like a banner behind his left shoulder"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "foley",
+              "sound": "rhythmic edge-to-edge ice hiss and wind roar"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "GLIDING BACKWARD at wide distance ahead of Mark"
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark accelerates effortlessly into strong forward crossovers across the vast dark ice, leaning low into each stroke as fine snow dust swirls around his ankles"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "foley",
+              "sound": "rapid crisp skate-blade strokes biting deep ice"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S12.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark flows straight out of the crossovers into a playful spread-eagle glide, heels turned outward and chest lifted toward the fiery sunset clouds overhead"
+            },
+            {
+              "id": "S12.3",
+              "dimension": "foley",
+              "sound": "resonant harmonic ice vibration under twin edges"
+            }
+          ]
+        },
+        {
+          "id": "S13",
+          "subStates": [
+            {
+              "id": "S13.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TRACKING WIDE laterally over the mirror surface"
+            },
+            {
+              "id": "S13.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark snaps cleanly out of the spread-eagle through a quick three-turn into a fast, sweeping backward curve, hair whipping across his brow as he coasts across the reflection"
+            },
+            {
+              "id": "S13.3",
+              "dimension": "foley",
+              "sound": "brisk cold-air exhale and rapid scarf flutter"
+            }
+          ]
+        },
+        {
+          "id": "S14",
+          "subStates": [
+            {
+              "id": "S14.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "GLIDING WIDE as Mark carves away toward the horizon"
+            },
+            {
+              "id": "S14.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark leans deep into a fast, unbroken outside-edge arc slicing across the distant lower third toward the snow-capped peak, cobalt-blue windbreaker billowing and burnt-ochre scarf streaming horizontally as white spray arcs off his blade"
+            },
+            {
+              "id": "S14.3",
+              "dimension": "foley",
+              "sound": "sustained carving blade hiss fading into howling alpine wind"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "GLIDING WIDE across the mirror ice"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "GLIDING WIDE across the mirror ice",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "TRACKING WIDE at distance",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | TRACKING WIDE at distance",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | TRACKING WIDE at distance",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING WIDE toward the pine shoreline",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | ARCING WIDE toward the pine shoreline",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "GLIDING PARALLEL at wide distance",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | GLIDING PARALLEL at wide distance",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | GLIDING PARALLEL at wide distance",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SWEEPING WIDE around Mark",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | SWEEPING WIDE around Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | SWEEPING WIDE around Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PULLING WIDE across the open lake",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | PULLING WIDE across the open lake",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING WIDE toward the glowing mountain peaks",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | ARCING WIDE toward the glowing mountain peaks",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "GLIDING BACKWARD at wide distance ahead of Mark",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | GLIDING BACKWARD at wide distance ahead of Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | GLIDING BACKWARD at wide distance ahead of Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S13",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "TRACKING WIDE laterally over the mirror surface",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | TRACKING WIDE laterally over the mirror surface",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S14",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "GLIDING WIDE as Mark carves away toward the horizon",
+        "effectiveFraming": "GLIDING WIDE across the mirror ice | GLIDING WIDE as Mark carves away toward the horizon",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "snapshotHash": "298b6597",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a high-stakes dark fantasy action sequence captured on large-format cinema lenses inside a crumbling cathedral sanctum, featuring @image1 as Robert, a battle-hardened chronomancer who halts a lethal ambush from unseen assailants and redirects the kinetic onslaught into a devastating counter-offensive."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain strict 180-degree axis discipline along the linear cathedral aisle, anchoring Robert's defensive posture screen-left while tracking the incoming volley trajectory screen-right. Enforce absolute time-dilation physics: the environment and projectile vectors govern under explicit temporal dilation rates, while Robert retains fluid, grounded physical agency. Preserve continuous prop permanence for Robert's carved ironwood focus wand across all hand grips. Directional illumination from chronological spell glyphs must cast dynamic, high-contrast shadows across the surrounding basalt architecture."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "65mm digital cinema, anamorphic flares, hyper-sharp edge acuity, deep volumetric atmosphere"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Deep obsidian black, fractured slate grey, vibrant chronal gold, ionized cerulean plasma"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "High-contrast directional rim light cutting through atmospheric haze, reinforced by vivid golden emissive light radiating from active spell rings"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Ruined gothic sanctum with cracked basalt colonnades, floating fractured stone pavers, and soot-stained ribbed vaulting"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Robert in layered charcoal and midnight-blue battle robes with silver-embroidered runic cuffs, a high stiffened leather gorget, dark vambraces, heavy leather travelling boots, and his signature tortoise-shell glasses"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Diegetic only. Low oscillating vacuum hum, pressurized air whistle, crackling electrical discharge, and heavy stone vibrations"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Low-angle medium two-shot composition at waist height looking down the shattered cathedral aisle. Robert stands grounded at frame-left in a three-quarter defensive profile, left foot braced on cracked stone with his carved ironwood focus wand poised horizontally at chest level. Frame-right background reveals a lethal cloud of jagged black-iron crossbow bolts caught suspended in mid-trajectory before him."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert snaps his open right palm forward toward the incoming barrage"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "expanding interlocking golden clockwork dials erupt from his skin into a radiant kinetic barrier"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "(commanding, guttural)",
+              "line": "Chronos Stasis!"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "foley",
+              "sound": "violent concussive boom of displaced atmosphere"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "tier2",
+              "subStateTag": "SPEED",
+              "content": "instantaneous absolute freeze"
+            },
+            {
+              "id": "S1.7",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "floating embers, dust trails, and shattered masonry lock motionless in mid-air"
+            },
+            {
+              "id": "S1.8",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "suspended iron bolts shudder and freeze solid inside glowing amber refraction fields"
+            },
+            {
+              "id": "S1.9",
+              "dimension": "foley",
+              "sound": "high-frequency crystalline ringing hum"
+            },
+            {
+              "id": "S1.10",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert exhales slowly, lowering his bracing arm while keeping his gaze locked on the frozen volley"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SLOW DOLLY IN to MCU"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert advances with measured strides between hovering iron darts, the tails still smoking with black powder"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "tier2",
+              "subStateTag": "SPEED",
+              "content": "absolute freeze"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "microscopic clockwork rings rotate within Robert's blue irises behind his spectacles"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert sweeps his ironwood focus wand across the field of suspended bolts"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "glowing azure runic script ignites along the polished wand grain"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "drifting ash flakes remain frozen as sharp crystal flakes"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert pivots his wrist to weave intricate light filaments between each weapon"
+            },
+            {
+              "id": "S2.9",
+              "dimension": "foley",
+              "sound": "low oscillating magnetic hum"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PULLING BACK TO WIDE TWO-POINT PERSPECTIVE"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert plants his rear boot into a deep combat stance, twisting his hips screen-right"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "SPEED",
+              "content": "hyper-slow-mo"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "shattered floor tiles slowly levitate millimeters above the grout"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "bright golden energy tethers shoot from Robert's fingertips, latching onto every frozen projectile"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "foley",
+              "sound": "taut metallic wire tension sound"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert wrenches his closed fists backward in a violent pulling motion"
+            },
+            {
+              "id": "S3.8",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "thirty suspended iron bolts flip 180 degrees in mid-air toward the dark shadows"
+            },
+            {
+              "id": "S3.9",
+              "dimension": "foley",
+              "sound": "simultaneous mechanical clicking of reversing metal"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "LOW-ANGLE TRACKING RIGHT"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert drives the tip of his ironwood focus into the core of the converging projectile cluster"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "tier2",
+              "subStateTag": "SPEED",
+              "content": "hyper-slow-mo"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "volatile rings of cerulean temporal plasma condense around the inverted bolt heads"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert bares his teeth, neck veins bulging under the immense magical load"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "foley",
+              "sound": "creaking leather vambraces and crackling electrical ozone"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "hairline fractures spiderweb across the flagstones under his boots"
+            },
+            {
+              "id": "S4.8",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "raw blinding lightning arcs tether the bolts into a singular kinetic matrix"
+            },
+            {
+              "id": "S4.9",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert draws his right hand back to his cheek like a taut longbow"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "RAPID PUSH IN TO CU"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert thrusts his palm forward with explosive follow-through"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "(fierce, roaring effort)",
+              "line": "Tempus Fractura!"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "tier2",
+              "subStateTag": "SPEED",
+              "content": "instantaneous snap to full velocity"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "blinding chronal detonation shatters the surrounding atmosphere into prismatic shards"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "foley",
+              "sound": "deafening sonic shockwave roar"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the entire redirected volley launches forward in a blinding supersonic sheet of golden fire"
+            },
+            {
+              "id": "S5.8",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "monolithic stone pillars fracture and shear from the kinetic vacuum"
+            },
+            {
+              "id": "S5.9",
+              "dimension": "foley",
+              "sound": "screaming air whistle down the corridor"
+            },
+            {
+              "id": "S5.10",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert drops his stance to brace against the concussive backlash"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SWOOPING CRANE UP TO HIGH-ANGLE FS"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "tier2",
+              "subStateTag": "SPEED",
+              "content": "normal velocity"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "billowing waves of pulverized stone and acrid white smoke roll through the darkened colonnade"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "lingering golden particle embers drift and extinguish against cold stone"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "foley",
+              "sound": "distant cascading collapse of distant masonry in the dark"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert rolls his shoulders back and exhales a ragged breath through his beard"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert reaches up with his left index finger to nudge the bridge of his glasses"
+            },
+            {
+              "id": "S6.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert rests the ironwood focus against his thigh, standing immovable amidst the settling debris"
+            },
+            {
+              "id": "S6.9",
+              "dimension": "foley",
+              "sound": "soft crunch of settling gravel underfoot"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": ""
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SLOW DOLLY IN to MCU",
+        "effectiveFraming": "SLOW DOLLY IN to MCU",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PULLING BACK TO WIDE TWO-POINT PERSPECTIVE",
+        "effectiveFraming": "PULLING BACK TO WIDE TWO-POINT PERSPECTIVE",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "LOW-ANGLE TRACKING RIGHT",
+        "effectiveFraming": "LOW-ANGLE TRACKING RIGHT",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "RAPID PUSH IN TO CU",
+        "effectiveFraming": "RAPID PUSH IN TO CU",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SWOOPING CRANE UP TO HIGH-ANGLE FS",
+        "effectiveFraming": "SWOOPING CRANE UP TO HIGH-ANGLE FS",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

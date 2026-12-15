@@ -1,0 +1,92 @@
+{
+  "github_repo": "taruma/ScriptBank",
+  "branch": "main",
+  "scriptflow_app": "https://scriptflow.taruma.my.id",
+  "scripts": {
+    "ScriptFlow/aisle-four-hostage-20261125-182514-41f8afb9.json": {
+      "title": "Aisle Four Hostage",
+      "clip_url": ""
+    },
+    "ScriptFlow/by-the-shore-match-cut-montage-20261128-030514-5fbd3856.json": {
+      "title": "By the Shore Match Cut Montage",
+      "clip_url": ""
+    },
+    "ScriptFlow/catch-me-if-you-clay-20261126-021556-41792c15.json": {
+      "title": "Catch Me If You Clay",
+      "clip_url": ""
+    },
+    "ScriptFlow/vector-film-extras/concrete-tides.json": {
+      "title": "Concrete Tides",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-concrete-tides"
+    },
+    "ScriptFlow/vector-film-extras/courtyard-deluge.json": {
+      "title": "Courtyard Deluge",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-courtyard-deluge"
+    },
+    "ScriptFlow/vector-film-extras/dawn-spar-in-the-shallows.json": {
+      "title": "Dawn Spar in the Shallows",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-13-dawn-spar-in-the-shallows"
+    },
+    "ScriptFlow/vector-film-extras/edges-in-the-wind.json": {
+      "title": "Edges in the Wind",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-edges-in-the-wind"
+    },
+    "ScriptFlow/vector-film-extras/halfway-up.json": {
+      "title": "Halfway Up",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-halfway-up"
+    },
+    "ScriptFlow/vector-film-extras/margin-of-error.json": {
+      "title": "Margin of Error",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-10-margin-of-error"
+    },
+    "ScriptFlow/vector-film-extras/mark-khemia.json": {
+      "title": "Mark Khemia",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-mark-khemia"
+    },
+    "ScriptFlow/vector-film-extras/no-talking-just-funk.json": {
+      "title": "No Talking, Just Funk",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-no-talking-just-funk"
+    },
+    "ScriptFlow/vector-film-extras/overpass-crossfire.json": {
+      "title": "Overpass Crossfire",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-overpass-crossfire"
+    },
+    "ScriptFlow/vector-film-extras/rain-pavilion-water-duel.json": {
+      "title": "Rain Pavilion Water Duel",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-rain-pavilion-water-duel"
+    },
+    "ScriptFlow/vector-film-extras/robert-khemia.json": {
+      "title": "Robert Khemia",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-robert-khemia"
+    },
+    "ScriptFlow/vector-film-extras/shattered-reservoir.json": {
+      "title": "Shattered Reservoir",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-shattered-reservoir"
+    },
+    "ScriptFlow/vector-film-extras/the-bell-jar-containment.json": {
+      "title": "The Bell-Jar Containment",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-the-bell-jar-containment"
+    },
+    "ScriptFlow/vector-film-extras/the-ice-ring-thread.json": {
+      "title": "The Ice-Ring Thread",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-the-ice-ring-thread"
+    },
+    "ScriptFlow/vector-film-extras/the-meridian-vault.json": {
+      "title": "The Meridian Vault",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-the-meridian-vault"
+    },
+    "ScriptFlow/vector-film-extras/tide-amber.json": {
+      "title": "Tide & Amber",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-tide-amber"
+    },
+    "ScriptFlow/vector-film-extras/tidebreaker.json": {
+      "title": "Tidebreaker",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-tidebreaker"
+    }
+  },
+  "agent_packs": {
+    "ScriptFlow/AgentPacks/auteur-pov-pacing-pack.json": {
+      "title": "Auteur POV & Pacing Pack"
+    }
+  }
+}

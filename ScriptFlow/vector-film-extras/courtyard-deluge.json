@@ -1,0 +1,852 @@
+{
+  "snapshotHash": "9b013f9f",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a fast-paced action fantasy sequence featuring @image1 as Mark and @iamge2 as Robert as rival water-benders clashing violently in a flooded, rain-swept courtyard."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Ensure strict 180-degree axis discipline across combatants. Interpret '||' as simultaneous execution where opposing forces, strikes, and counters occur at the exact same physical instant without sequential delay. Mandate solid-body collision resistance preventing clipping during aquatic impacts. Enforce momentum conservation and fluid hydrodynamic drag across knee-deep water displacement."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm anamorphic, high shutter speed, sharp motion clarity"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Midnight blue, bioluminescent cyan, rain-slick basalt black, deep crimson"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Harsh overhead lightning strobes mixing with cold blue rim lighting"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Flooded stone temple courtyard with knee-deep murky water and cracked pillars"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a crimson sleeveless martial tunic and black shin wraps; Robert in an ivory-and-silver reinforced longcoat"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Diegetic only; driving rain, concussive water blasts, splashing footwork, low thunder"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Low-angle medium shot (MS), tracking backward at water level. Heavy rain lashes knee-deep floodwater in a ruined courtyard. Mark crouches frame-left in a southpaw stance with submerged fists, facing screen-right. Robert stands frame-right bracing an upright guard, eyelines locked in mid-combat tension."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Torrential rain lashes the churning knee-deep water"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark rips both hands upward from the surface"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Twin pressurized hydro-spikes erupt from the water"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark thrusts both palms forward || Robert crosses gauntlets in defense"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "The water spikes crash into Robert's barrier, exploding into spray"
+            },
+            {
+              "id": "S1.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert slides backward through the surge, carving deep wakes"
+            },
+            {
+              "id": "S1.8",
+              "dimension": "foley",
+              "sound": "deafening hydro-concussion blast"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert sweeps his right arm in an upward crescent"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "A razor-thin water blade slices out of the flooded floor"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Lightning flash illuminates the foaming ripples"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark ducks beneath the blade || Robert lunges forward through the spray"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "(shouting over the storm)",
+              "line": "Yield the courtyard!"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark pivots on his back heel, sweeping his lead forearm"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "foley",
+              "sound": "wet rushing splash of displaced water"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "High-angle wide shot (WS) craning downward through rainfall"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left, Robert frame-right"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Rain sheets cascade across submerged temple flagstones"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark spins 360 degrees, dragging water with his knuckles"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "A massive circular whirlpool funnel churns between them"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert leaps upward off a submerged altar"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Robert condenses a defensive water dome beneath his boots"
+            },
+            {
+              "id": "S3.8",
+              "dimension": "foley",
+              "sound": "heavy cascading roar of the vortex"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark collapses the funnel into a concentrated water javelin"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Pressurized spiral jet hurls skyward toward Robert"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(gritting teeth, roaring)",
+              "line": "Never to you!"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert deflects the jet with a downward palm thrust || Mark charges forward through the knee-deep surge"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Deflected water stream obliterates a basalt pillar in the background"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Broken masonry crashes into the deep water"
+            },
+            {
+              "id": "S4.8",
+              "dimension": "foley",
+              "sound": "thunderous masonry splash"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "Tight close-up (CU) handheld at chest level"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lands heavily into knee-deep water, splashing water into the lens"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Raindrops bead and stream down Robert's furrowed brow"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert unleashes three rapid palm strikes"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Three compact water bullets shoot from his fingertips"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark parries each strike with backhand slaps || Robert drives a knee into Mark's ribs"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark absorbs the knee strike, staggering backward into a pillar"
+            },
+            {
+              "id": "S5.8",
+              "dimension": "foley",
+              "sound": "dull wet impact thud"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark braces against the stone pillar with his left shoulder"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Water cascades off the carved stone reliefs"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark thrusts an open palm directly toward the water surface"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "A violent geyser erupts beneath Robert's footing"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert tilts his torso mid-air to dodge || Mark drives a rising elbow"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Spray blinds Robert's vision as the geyser crests"
+            },
+            {
+              "id": "S6.8",
+              "dimension": "foley",
+              "sound": "rushing hydrostatic geyser blast"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left recovering stance, Robert frame-right landing"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Howling wind whips the torrential rain sideways"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert recovers his balance and sweeps both hands outward"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Twin tidal waves rise five feet high on either flank"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "(straining against the current)",
+              "line": "You cannot hold it!"
+            },
+            {
+              "id": "S7.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark plants his boots into the flooded gravel, clenching both fists"
+            },
+            {
+              "id": "S7.8",
+              "dimension": "foley",
+              "sound": "surging roar of twin converging waves"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drives both fists into the water"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "An opposing hydrostatic shockwave detonates radially from Mark"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Water droplets freeze momentarily in mid-air from concussive force"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's shockwave collides with Robert's waves || Robert braces against the backlash"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "The collision atomizes the water into a dense wall of white mist"
+            },
+            {
+              "id": "S8.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark charges forward blindly through the vapor"
+            },
+            {
+              "id": "S8.8",
+              "dimension": "foley",
+              "sound": "violent concussive water detonation"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Lightning illuminates the courtyard in harsh monochrome"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark bursts out of the mist with a sweeping roundhouse kick"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "A crescent blade of water arcs off Mark's boot"
+            },
+            {
+              "id": "S9.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(gasping from effort)",
+              "line": "Watch me!"
+            },
+            {
+              "id": "S9.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert catches the crescent with crossed palms || Mark spins into a backfist"
+            },
+            {
+              "id": "S9.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Water blade shatters into mist between their forearms"
+            },
+            {
+              "id": "S9.8",
+              "dimension": "foley",
+              "sound": "sharp hydrodynamic crack"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert grips Mark's wrist with his left hand"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Heavy rain drums relentlessly against their faces"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert draws water along his right forearm, forming an ice-edged whip"
+            },
+            {
+              "id": "S10.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Liquid whip crackles and solidifies into jagged ice needles"
+            },
+            {
+              "id": "S10.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lashes the whip downward || Mark sweeps his free hand upward"
+            },
+            {
+              "id": "S10.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Mark boils the surrounding water into a pressurized steam burst"
+            },
+            {
+              "id": "S10.8",
+              "dimension": "foley",
+              "sound": "hissing scald of detonating steam"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert recoils from the heat, releasing the wrist grip"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Swirling steam mingles with the torrential downpour"
+            },
+            {
+              "id": "S11.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark advances two rapid steps, driving an open palm at Robert's chest"
+            },
+            {
+              "id": "S11.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "modifiers": "(breathless, snarling)",
+              "line": "Not enough!"
+            },
+            {
+              "id": "S11.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert counters with an inside forearm deflect || Mark drives a low heel stomp"
+            },
+            {
+              "id": "S11.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Displaced floodwater sprays violently into a fan shape"
+            },
+            {
+              "id": "S11.8",
+              "dimension": "foley",
+              "sound": "heavy wet slap of bone and water"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S12.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left lunging forward, Robert frame-right raising dual arcs"
+            },
+            {
+              "id": "S12.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "Gale-force squall churns the knee-deep water into rolling froth"
+            },
+            {
+              "id": "S12.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark summons a massive hydro-ram from the flooded ground"
+            },
+            {
+              "id": "S12.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "Heavy surging battering ram of water spirals forward"
+            },
+            {
+              "id": "S12.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert thrusts both palms forward to summon a massive whirlpool vortex || Mark unleashes the ram"
+            },
+            {
+              "id": "S12.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "The opposing torrents collide at point-blank range, erupting into a monstrous water wall"
+            },
+            {
+              "id": "S12.8",
+              "dimension": "foley",
+              "sound": "apocalyptic hydro-concussion blast tearing across the courtyard"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@iamge2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Low-angle medium shot (MS), tracking backward at water level"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S3",
+        "initialFraming": "High-angle wide shot (WS) craning downward through rainfall"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S5",
+        "initialFraming": "Tight close-up (CU) handheld at chest level"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "High-angle wide shot (WS) craning downward through rainfall",
+        "effectiveFraming": "High-angle wide shot (WS) craning downward through rainfall",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "High-angle wide shot (WS) craning downward through rainfall",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Tight close-up (CU) handheld at chest level",
+        "effectiveFraming": "Tight close-up (CU) handheld at chest level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Tight close-up (CU) handheld at chest level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "High-angle wide shot (WS) craning downward through rainfall",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "Tight close-up (CU) handheld at chest level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "Tight close-up (CU) handheld at chest level",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

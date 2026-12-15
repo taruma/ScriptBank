@@ -1,0 +1,703 @@
+{
+  "snapshotHash": "d0e51b6b",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create an intimate contemporary two-hander inside Mark's walk-up kitchenette on a rainy Sunday afternoon, featuring @image1 as Mark and @image2 as Robert as Mark packs away years of public work and puts the kettle on with his longtime mentor—balancing dry understatement with unguarded emotional closure."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Keep the kitchenette layout and camera axis consistent across cuts, with Robert staying on the left side of the room and Mark on the right once seated. Track every held prop continuously by left, right, or both hands without off-screen teleports. Ground all sound strictly in physical voices, ceramic and metal contact, kettle hum and switch click, and window rain."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Palette",
+            "value": "cool slate overcast, warm pendant amber, faded charcoal, pale Oxford blue, worn oak"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Lighting",
+            "value": "cool diffused afternoon rain light from the sash window, balanced by a warm low-hanging yellow pendant over the table and a faint desk-lamp glow from the adjacent room"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Location",
+            "value": "narrow walk-up kitchenette with a scarred wooden table holding an open masking-taped cardboard box, flanked by wooden chairs; laminate counter beneath a tall rain-streaked sash window holding a gooseneck electric kettle, dark digital pocket scale with a masking-tape sticky note, open loose-leaf tea tin, metal teaspoon, mismatched ceramic mugs, and a wooden metronome atop a microwave; adjacent doorway revealing a rolling whiteboard covered in half-erased diagrams under a desk lamp"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Wardrobe",
+            "value": "Mark in a faded heather-charcoal crewneck sweatshirt with pushed-up sleeves, dark cotton drawstring trousers, and thick wool house socks; Robert in an unbuttoned charcoal knit blazer-cardigan over a pale-blue Oxford shirt, pressed dark chinos, and retro amber tortoiseshell aviator glasses, along with a damp wool coat and folded umbrella"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Audio",
+            "value": "quiet apartment acoustics, soft rain on window glass, kettle hum, light ceramic and metal contact, and close-range unhurried dialogue"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] WS at seated chest height looking straight across the kitchenette. Frame-center, the open cardboard box sits on the table beside the left chair draped with Robert's damp coat and folded umbrella, while the counter and sash window line frame-right. Frame-left midground, Mark walks out of the whiteboard doorway facing screen-right carrying spiral notebooks in both hands, with Robert a step behind him, both hands tucked in his pockets."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark crosses past the frame-left chair to the table, drops the notebooks into the open cardboard box with both hands, and folds the flaps shut without taping them"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "soft cardboard flap rustle"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark walks to the frame-right counter with empty hands while Robert pauses in the doorway, glances across the kitchen, and leans his shoulder against the frame facing screen-right, both hands in his pockets"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "INS on Mark's hands at the counter beside the kettle edge in frame-left FG, holding the pocket scale, open tea tin, and both mugs in frame"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's right hand hovers over the unlit pocket scale and sticky note, picks up the teaspoon, scoops loose tea from the open tin into both mugs while his left hand steadies each mug in turn, and sets the teaspoon down beside the scale"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "foley",
+              "sound": "light metal clink against ceramic"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "OTS MS past Mark's right shoulder and counter edge in frame-right FG toward Robert in the frame-left MG doorway"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark stands angled to the counter with both hands resting on its edge while Robert leans in the doorway with both hands in his pockets and lowers his chin to peer over his glasses"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(dry, deadpan)",
+              "line": "No scale."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark glances slightly over his right shoulder without turning around"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark stays angled to the counter with empty hands while Robert watches from the doorway with both hands in his pockets"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(quiet amusement)",
+              "line": "Fifteen percent margin of error."
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert watches steadily from the doorway without blinking"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(deadpan)",
+              "line": "Now I know you're closing."
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert gives a small, knowing tilt of his chin"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark clicks the electric kettle switch on with his right hand, leaving the kettle and dry mugs on the counter"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "foley",
+              "sound": "soft kettle switch click"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark steps back from the counter with empty hands, pulls out the frame-right chair beside the table, and drops onto it facing screen-left, resting his forearms on his knees with eyes lowered while Robert stays leaning in the doorway, hands in his pockets"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "04",
+              "content": "OTS MWS past Robert in the frame-left FG doorway, angled past the table corner toward Mark seated in frame-right MG"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert leans in the doorway with both hands in his pockets watching Mark, who sits beside the closed box with forearms on his knees and empty hands, eyes lowered"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(quiet)",
+              "line": "Before January."
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark keeps his eyes on the floorboards for a quiet beat, his shoulders settling"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(unguarded)",
+              "line": "Hated someone knocking, finding a dark room."
+            },
+            {
+              "id": "S6.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert pushes off the doorframe and walks toward the table while Mark stays seated"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "foley",
+              "sound": "soft tread across floorboards"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert reaches the table, draws his hands from his pockets, pulls out the frame-left chair, sits facing screen-right, and rests his right palm flat on the closed box lid while Mark stays seated frame-right, empty hands on his knees"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": "OTS MS past Mark in frame-right FG toward Robert seated across the table in frame-left MG"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark leans slightly forward in frame-right FG, watching Robert's right palm on the box lid while Robert sits across from him with his left hand resting on the table edge"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(steady, gentle)",
+              "line": "Key's under the mat."
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert keeps his palm flat on the box lid, waiting a beat"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "line": "Anyone can still run it on a kitchen table."
+            },
+            {
+              "id": "S8.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert holds still across the table, his gaze softening"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark stays quiet in frame-right FG, eyes still down on the box"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(quiet)",
+              "line": "That's enough."
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's shoulders drop in a slow exhale, his gaze fixed on Robert's hand"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": "OTS MS past Robert in frame-left FG toward Mark seated across the table in frame-right MG"
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lifts his right palm back off the box as Mark raises his eyes to meet Robert's gaze and gives a small, honest nod"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(quiet, relieved)",
+              "line": "Yeah."
+            },
+            {
+              "id": "S10.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert leans back slightly in his chair, folding both hands calmly on the table edge"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": ""
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert sits with folded hands in frame-left FG as Mark straightens up and rests his forearms along the table edge"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(quiet)",
+              "line": "You good?"
+            },
+            {
+              "id": "S11.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark looks down at his empty hands on the wood with a tired, wry grin"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "06",
+              "content": ""
+            },
+            {
+              "id": "S12.2",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(wry, warm)",
+              "line": "Mostly."
+            },
+            {
+              "id": "S12.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark pauses a quiet beat, hands resting still on the table"
+            },
+            {
+              "id": "S12.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "line": "Still gonna ramble next week about how it worked."
+            },
+            {
+              "id": "S12.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark lifts his eyes across the closed box toward Robert"
+            }
+          ]
+        },
+        {
+          "id": "S13",
+          "subStates": [
+            {
+              "id": "S13.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "05",
+              "content": ""
+            },
+            {
+              "id": "S13.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark rests his forearms on the table edge in frame-right FG, angled toward Robert, while Robert keeps both hands folded calmly on the table, completely deadpan"
+            },
+            {
+              "id": "S13.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(deadpan)",
+              "line": "Statistically inevitable."
+            },
+            {
+              "id": "S13.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lets a faint smile reach his eyes as Mark dips his head slightly in frame-right FG"
+            }
+          ]
+        },
+        {
+          "id": "S14",
+          "subStates": [
+            {
+              "id": "S14.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S14.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Both men sit calmly across the closed box—Robert frame-left facing screen-right with folded hands, Mark frame-right facing screen-left with forearms on the table—as rain patters against the frame-right window"
+            },
+            {
+              "id": "S14.3",
+              "dimension": "foley",
+              "sound": "soft kettle switch click settling into window rain"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "WS at seated chest height looking straight across the kitchenette"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "INS on Mark's hands at the counter beside the kettle edge in frame-left FG, holding the pocket scale, open tea tin, and both mugs in frame"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S3",
+        "initialFraming": "OTS MS past Mark's right shoulder and counter edge in frame-right FG toward Robert in the frame-left MG doorway"
+      },
+      "04": {
+        "subStateTag": "CAM",
+        "identifier": "04",
+        "establishedAt": "S6",
+        "initialFraming": "OTS MWS past Robert in the frame-left FG doorway, angled past the table corner toward Mark seated in frame-right MG"
+      },
+      "05": {
+        "subStateTag": "CAM",
+        "identifier": "05",
+        "establishedAt": "S8",
+        "initialFraming": "OTS MS past Mark in frame-right FG toward Robert seated across the table in frame-left MG"
+      },
+      "06": {
+        "subStateTag": "CAM",
+        "identifier": "06",
+        "establishedAt": "S10",
+        "initialFraming": "OTS MS past Robert in frame-left FG toward Mark seated across the table in frame-right MG"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "INS on Mark's hands at the counter beside the kettle edge in frame-left FG, holding the pocket scale, open tea tin, and both mugs in frame",
+        "effectiveFraming": "INS on Mark's hands at the counter beside the kettle edge in frame-left FG, holding the pocket scale, open tea tin, and both mugs in frame",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "OTS MS past Mark's right shoulder and counter edge in frame-right FG toward Robert in the frame-left MG doorway",
+        "effectiveFraming": "OTS MS past Mark's right shoulder and counter edge in frame-right FG toward Robert in the frame-left MG doorway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "OTS MS past Mark's right shoulder and counter edge in frame-right FG toward Robert in the frame-left MG doorway",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "04",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "OTS MWS past Robert in the frame-left FG doorway, angled past the table corner toward Mark seated in frame-right MG",
+        "effectiveFraming": "OTS MWS past Robert in the frame-left FG doorway, angled past the table corner toward Mark seated in frame-right MG",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "OTS MS past Mark in frame-right FG toward Robert seated across the table in frame-left MG",
+        "effectiveFraming": "OTS MS past Mark in frame-right FG toward Robert seated across the table in frame-left MG",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "OTS MS past Mark in frame-right FG toward Robert seated across the table in frame-left MG",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "OTS MS past Robert in frame-left FG toward Mark seated across the table in frame-right MG",
+        "effectiveFraming": "OTS MS past Robert in frame-left FG toward Mark seated across the table in frame-right MG",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "OTS MS past Robert in frame-left FG toward Mark seated across the table in frame-right MG",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "06",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "OTS MS past Robert in frame-left FG toward Mark seated across the table in frame-right MG",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S13",
+        "activeCameraIdentifier": "05",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "OTS MS past Mark in frame-right FG toward Robert seated across the table in frame-left MG",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S14",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

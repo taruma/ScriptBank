@@ -1,0 +1,465 @@
+{
+  "snapshotHash": "ecb6da0c",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a high-octane action fantasy battle scene set inside a flooded sunken basalt temple courtyard under a torrential monsoon storm, featuring @image1 as MARK and @image2 as ROBERT fighting in-media-res against the hovering obsidian-armored entity KARMA across waist-deep floodwater. Both Mark and Robert fight as coordinated long-distance water benders whose shields, whips, and hydro-lances draw continuously from the surrounding floodwater, culminating in a mid-collision escalation before the outcome settles."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a consistent combat axis with Robert holding frame-left facing screen-right and Karma occupying frame-right until Karma charges the center and Mark flanks onto frame-right facing screen-left. Ensure every manipulated water shield, crescent blade, whip, vortex, and hydro-ram rises continuously from the waist-deep floodwater or siphons directly from an existing airborne stream before draining back into the basin. Keep Mark in his drenched deep-crimson brigandine tunic and bone-white forearm wraps, Robert in his drenched emerald-jade storm mantle, charcoal-plum gambeson, and cord-secured tortoiseshell glasses, and Karma in its matte obsidian-black laminar cloak and cracked ivory mask with empty hands channeling burnt-amber kinetic strikes. Preserve soaked hair, heavy water spray, and churning surface wakes across every cut."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Anamorphic live-action fantasy cinema, 35mm film grain, crisp high-shutter water droplet clarity, wet specular reflections"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Stormy slate-blue, gunmetal rain, deep oxblood crimson, bone-white, emerald-jade, charcoal-plum, matte obsidian-black, burnt-amber energy"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Cold overcast monsoon stormlight broken by overhead silver lightning strobes and sharp burnt-amber kinetic flashes reflecting off the floodwater"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Vast sunken basalt temple courtyard submerged in murky waist-deep floodwater hiding the stone floor, broken fluted basalt pillars rising from the water beneath torrential rain"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a drenched deep-crimson hooded brigandine tunic (hood down) with bone-white linen forearm wraps and charcoal trousers; Robert in a drenched emerald-jade high-collared storm mantle over a charcoal-plum gambeson with silver-buckled leather bracers and tortoiseshell glasses anchored by a dark temple cord; Karma in a matte obsidian-black laminar cloak with glowing burnt-amber seam fissures and a cracked ivory mask"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Roaring monsoon downpour, heavy slapping floodwater swells, distant rolling thunder, whistling storm gusts"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Low-angle wide two-shot skimming inches above the waist-deep floodwater across the rain-lashed sunken courtyard. Frame-left foreground, Mark stands submerged to his waist facing screen-right in a wide athletic lunge, right palm pulled back to his hip as a continuous ribbon of floodwater spirals up from the churning surface around his forearm. Frame-center-left midground, Robert braces in a low wide stance facing screen-right, both forearms crossed low in the waist-deep water as a thick curved sheet of basin water surges upward in front of them. Frame-right background, Karma hovers inches above the floodwater facing screen-left, obsidian cloak whipping in the storm as burnt-amber shock rings crackle around its outstretched fists."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSHING IN"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left FG facing screen-right; Robert frame-center-left MG facing screen-right; Karma frame-right BG hovering facing screen-left"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Karma snaps both open palms forward"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "three burnt-amber kinetic darts blast from Karma's fists, carving razor troughs across the floodwater surface toward Mark and Robert"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert sinks both forearms into the waist-deep water and wrenches his elbows upward"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a thick concave sheet of murky floodwater erupts continuously out of the basin in front of Robert, catching the amber darts in exploding bursts of steam and mist"
+            },
+            {
+              "id": "S1.7",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "breathless",
+              "line": "Catch the spill—push!"
+            },
+            {
+              "id": "S1.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark ducks his shoulder under the falling shield-spray, left hand braced across his chest, and sweeps his right hand through the cascading water edge"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Low-angle tracking whip-arc sweeping from Mark's right side toward Karma"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark pivots on his submerged front heel and whips his right arm across his chest with his left hand braced at his ribs"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the siphoned shield-water elongates into a continuous spiraling ribbon tethered to the waist-deep wake and lashes forward as a razor-edged hydro-crescent"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "a fierce monsoon cross-gust flattens falling rain sheets sideways while overhead lightning strobes across the broken basalt pillars"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Karma slashes its right forearm downward in a sharp diagonal chop"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a glowing amber shock-arc bisects Mark's water crescent mid-air, shattering the ribbon back down into the waist-deep floodwater in heavy raindrop curtains"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "strained",
+              "line": "Already on it—feed me the wake!"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "foley",
+              "sound": "thunderous water-wall slap echoing across wet stone"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ARCING RIGHT"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "torrential rain hammers harder as swirling surface foam races outward from the courtyard center"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Karma streaks low across the water toward screen-left and drives both fists downward"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a burnt-amber shock-ring detonates against the surface, parting the waist-deep floodwater into a roaring circular water-wall that briefly exposes slick dark basalt"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert drops chest-deep into the churning backwash frame-left with both palms pressed beneath the current while Mark vaults laterally onto a half-submerged pillar base frame-right facing screen-left"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "foley",
+              "sound": "concussive hydro-boom and churning backwash roar"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "High-angle sweeping crane shot circling above the ringed water-wall"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Robert frame-left MG chest-deep facing screen-right; Karma frame-center FG hovering above the closing trough facing screen-left; Mark frame-right MG crouched on wet pillar base facing screen-left"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark hooks both curled hands outward and rips his arms inward from the collapsing water-wall"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "twin coiled ribbons of dark floodwater tear cleanly off the closing trough crest and lash inward like barbed whips toward Karma's flanks"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Karma twists mid-hover, seizing one whip-stream in an amber-lit left gauntlet while firing a shock-pulse right-handed at Mark's pillar"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the seized water-whip vaporizes into hissing white steam around Karma's gauntlet as the shock-pulse shatters the stone pillar beneath Mark's boots"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark kicks off the crumbling stone back into the waist-deep floodwater with both hands sweeping low to catch his balance"
+            },
+            {
+              "id": "S4.8",
+              "dimension": "foley",
+              "sound": "cracking stone splash and sizzling steam hiss"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "TRACKING LOW over the churning floodwater past Robert's water-sprayed profile toward Karma"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert plants his boots wide beneath the waist-deep current, plunges both hands underwater, and twists his torso violently upward while spiraling his wrists"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "twin thick columns of murky floodwater screw upward straight out of the basin beneath Karma, coiling around Karma's obsidian cloak like twisting serpents"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "fierce vortex updrafts yank falling raindrops inward in spinning spirals as lightning flickers through low storm clouds"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Karma strains against the rising water-coils, amber fissures flaring along both arms as it wrenches its right shoulder free"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "clipped",
+              "line": "Now—pin it down!"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert locks both palms downward in a heavy anchor grip, muscles straining as his strapped tortoiseshell glasses glisten with rain"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "PUSHING IN FAST between Mark and Karma"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark sprints waist-deep through the swirling basin from frame-right, vaults onto the outer crest of Robert's rising water-column, and thrusts both palms straight ahead toward screen-left"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a massive continuous torrent spirals straight out of the waist-deep floodwater behind Mark's wake, compressing past his outstretched palms into a roaring hydro-ram aimed at Karma"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "gale-force spray blasts across the lens as rain sheets whip horizontally across the flooded courtyard"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Karma crosses both gauntlets in front of its cracked ivory mask and snaps them wide apart"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a blinding burnt-amber shock-dome erupts between Karma's palms, colliding head-on with Mark's roaring hydro-ram in a towering burst of backlit foam and sparks"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "foley",
+              "sound": "deafening hydro-shockwave thunderclap"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "MARK",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "ROBERT",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "PUSHING IN"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S2",
+        "initialFraming": "Low-angle tracking whip-arc sweeping from Mark's right side toward Karma"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S4",
+        "initialFraming": "High-angle sweeping crane shot circling above the ringed water-wall"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "PUSHING IN",
+        "effectiveFraming": "PUSHING IN",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "Low-angle tracking whip-arc sweeping from Mark's right side toward Karma",
+        "effectiveFraming": "Low-angle tracking whip-arc sweeping from Mark's right side toward Karma",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "ARCING RIGHT",
+        "effectiveFraming": "PUSHING IN | ARCING RIGHT",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "High-angle sweeping crane shot circling above the ringed water-wall",
+        "effectiveFraming": "High-angle sweeping crane shot circling above the ringed water-wall",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "TRACKING LOW over the churning floodwater past Robert's water-sprayed profile toward Karma",
+        "effectiveFraming": "Low-angle tracking whip-arc sweeping from Mark's right side toward Karma | TRACKING LOW over the churning floodwater past Robert's water-sprayed profile toward Karma",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "PUSHING IN FAST between Mark and Karma",
+        "effectiveFraming": "High-angle sweeping crane shot circling above the ringed water-wall | PUSHING IN FAST between Mark and Karma",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

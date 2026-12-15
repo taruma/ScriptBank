@@ -1,0 +1,273 @@
+{
+  "snapshotHash": "1fd170ee",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a comedic 9:16 motion-control choreography scene in media res set in the middle of a quiet library, featuring @image1 as Mark grooving alone in his headphones while the camera executes the Cinebot trajectory of @stagecam."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Use @stagecam as STAGECAM to define the exact continuous camera framing, rapid diagonal whip-pan and tilt trajectory, and final equatorial orbit around Mark without any editorial cuts. Keep Mark planted in one central spot facing straight forward toward the front axis throughout the entire take, with his over-ear headphones secured on his head as he dances straight ahead regardless of where the camera whips. Preserve consistent library geography with the mahogany reading table and green hardcover stack behind him to frame-left, and maintain shallow 85mm depth-of-field focus locked on Mark's eyes."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "9:16 vertical digital cinema, 85mm prime lens, shallow depth of field, crisp motion-control clarity"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "warm mahogany wood, mustard ochre, cream, forest green, soft library tungsten"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "warm overhead library pendant key, gentle tungsten glow from reading lamps, soft bookshelf rim separation"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "grand classic library with tall mahogany bookshelves lining three walls, worn oak floorboards, a heavy timber reading table with a neat stack of green hardcovers in the rear"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a relaxed mustard-ochre corduroy overshirt worn open over a faded cream vintage graphic tee, charcoal pleated trousers, chunky cream sneakers, and bulky brushed-silver and tan leather over-ear studio headphones"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "muffled bleed of upbeat funk bassline from Mark's headphones, soft sneaker squeaks on oak floorboards, subtle mechanical Cinebot whirr"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Eye-level 85mm medium close-up in a vertical frame, centered on Mark standing in the middle of the library facing straight toward the lens. His bulky silver-and-tan over-ear headphones sit snug over his ears, right hand poised near the right earcup and left hand loosely curled at chest height. Behind him in soft focus, a mahogany bookshelf spans the rear wall beside a reading table topped with a stack of green hardcovers at frame-left."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "plain",
+              "content": "[00:00.000 - 00:01.169] [CAM]"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, headphones snug over his ears, nods his chin to the beat, taps the right earcup with his right fingertips, and pops his shoulders forward in a tight chest groove while his left hand snaps at chest height"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "plain",
+              "content": "[00:01.169 - 00:03.719] [CAM]"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark stays planted facing straight ahead, oblivious to the sudden high overhead angle, rolling both shoulders in a loose funk bounce and sliding his right hand down to his overshirt lapel while his left palm slices rhythmically through the air"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "foley",
+              "sound": "muffled snare snap from headphones"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "plain",
+              "content": "[00:03.719 - 00:06.077] [CAM]"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark keeps his feet rooted and his eyes locked forward as the frame plunges low, puffing his cheeks out on the downbeat, dropping his chin toward his corduroy collar, and pointing both index fingers straight ahead in alternating stabs"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "foley",
+              "sound": "soft sneaker squeak on oak"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "plain",
+              "content": "[00:06.077 - 00:08.472] [CAM]"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, headphones still clamped over his ears, tilts his head back in blissed-out concentration, mouthing silent bass notes while his right hand strums an imaginary bassline at his hip and his left hand grips the left earcup"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "tiny muffled bass thump"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "plain",
+              "content": "[00:08.472 - 00:10.517] [CAM]"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark holds his front-facing stance, knees bouncing deeper as he drops into a deadpan shoulder-shimmy, both hands framing his jaw in mock-serious groove while his eyebrows flick upward on the offbeat"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "plain",
+              "content": "[00:10.517 - 00:15.200] [CAM]"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark remains rooted facing straight forward as the camera sweeps in a full circle around him, clapping his hands once cleanly at chest level, then rolling his wrists in a smooth celebratory wave before freezing his grin with both thumbs hooked into his overshirt pockets as the final beat lands"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "crisp handclap echoing softly in the library"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@stagecam",
+        "name": "STAGECAM",
+        "sourceMacroBlockId": "MB1",
+        "sourceMacroBlock": "LOGIC"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "mixed",
+    "cameraSlots": {},
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "NONE",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": [
+      {
+        "id": "ref-isolation-staging-1-4",
+        "ruleId": "multimodal-reference-isolation",
+        "ruleName": "Multimodal Reference Isolation",
+        "lens": "Lens 5: Blocks & Grammar",
+        "severity": "warning",
+        "targetPhase": "staging",
+        "targetId": "MB1",
+        "message": "Reference tag (@stagecam) repeated in [LOGIC] (already declared in [INTENT]). Declare each @ref once in Phase 1 Staging.",
+        "repairHint": "Declare each @ref once in the Phase 1 Staging Macro-Block where it contextually fits, then use canonical character or asset names in other blocks.",
+        "excerpt": "@stagecam"
+      }
+    ]
+  }
+}

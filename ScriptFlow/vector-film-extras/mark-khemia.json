@@ -1,0 +1,493 @@
+{
+  "snapshotHash": "7436d601",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a hyper-kinetic 35mm dark fantasy action sequence captured in rapid, dynamic widescreen cinematography inside a crumbling subterranean temple, featuring @image1 as Mark, a battle-hardened mage engaged in a desperate acrobatic survival duel against an unseen supernatural force, culminating in an explosive sorcerous counterstrike."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Ensure continuous physical momentum across all acrobatic evasions, rolls, and sudden vector shifts along the temple nave. Maintain 180-degree axis discipline by orienting Mark's evasive retreats screen-left while directing incoming hostile projectile fire consistently from screen-right. Anchor WAND01 firmly in Mark's right hand immediately upon materialization, preserving prop grip continuity across all cuts and stunts. Enforce authentic gravitational weight on stone debris and shockwaves, ensuring every magical discharge projects dynamic, motivated ambient illumination that casts sharp moving shadows across the basalt architecture."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm anamorphic film, fine silver halide grain, sharp optical contrast, intense horizontal anamorphic streak flaring"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Deep obsidian black, cold lapis lazuli blue, incandescent ethereal teal, blazing solar amber, oxidized copper"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "High-contrast chiaroscuro with pulsing bioluminescent rune glow, harsh directional rims from incoming energy bolts, and deep volumetric atmospheric shadows"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Ruined subterranean nave lined with 40-foot fluted basalt colonnades, cracked obsidian flagstones engraved with inactive arcane channels, suspended pulverized dust, and monolithic sacrificial dais in background"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in an articulated midnight-blue combat tunic reinforced with blackened steel pauldrons, embossed leather forearm bracers, charcoal wool trousers, and strapped calf-high dueling boots"
+          },
+          {
+            "id": "MB2.5",
+            "key": "PROP",
+            "value": "Obsidian-hilted hybrid athame-wand featuring a seven-inch Damascus steel blade, gold-inlaid runic fuller, and an exposed raw prismatic sapphire pommel -> WAND01"
+          },
+          {
+            "id": "MB2.6",
+            "key": "Audio",
+            "value": "Diegetic only. Deep cavern sub-bass reverberation, supersonic air shearing, crackling electrostatic hum, and crumbling masonry"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "Low-angle Dutch wide shot framed looking down the ruined temple nave littered with basalt rubble. In midground frame-left, Mark is suspended at the apex of a sideways aerial evasive leap, body angled forty-five degrees with empty hands spread wide. High overhead frame-right, a blinding cluster of jagged crimson energy bolts illuminates the fluted pillars in harsh silhouette."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark contorts his torso mid-air to clear the incoming crimson trajectory"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "high-velocity energy spears impact the basalt floor inches beneath him"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "violent detonation of crimson plasma ripples outward in concentric shockwaves"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "foley",
+              "sound": "deafening concussive explosion and shattering stone"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops onto the flagstones in a skidding shoulder roll, absorbing inertia across his leather bracers"
+            },
+            {
+              "id": "S1.7",
+              "dimension": "foley",
+              "sound": "leather and boot soles scraping heavily on gritty basalt"
+            },
+            {
+              "id": "S1.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark springs off his left heel into a low crouch facing screen-right"
+            },
+            {
+              "id": "S1.9",
+              "dimension": "foley",
+              "sound": "guttural grunt of physical exertion"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "RAPID TRACKING IN to MCU"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark extends his open right hand forward with clawed, trembling fingers"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "blinding ribbons of turquoise light and swirling geometric glyphs coalesce violently within his open palm"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "foley",
+              "sound": "high-pitched crystalline chiming and singing metal resonance"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark snaps his fingers shut around the emerging hilt, solidifying WAND01 in his right hand"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a searing pulse of cyan radiance erupts from the sapphire pommel of WAND01, casting hard blue specular highlights across his face"
+            },
+            {
+              "id": "S2.7",
+              "dimension": "foley",
+              "sound": "sharp metallic slide and locking click of athame blade"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops into a wide dueling stance, pivoting WAND01 in a rapid defensive flourish"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "WIDE PROFILE SHOT panning left"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "unseen supernatural assailant unleashes a sweeping scythe of invisible kinetic pressure through the nave"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "atmospheric distortion wave shears through the air, fracturing light and warping the background pillars"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "screaming supersonic air-tear"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark executes a backward aerial handspring across shattered stone, gripping WAND01 tight in his right hand"
+            },
+            {
+              "id": "S3.6",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "two colossal fluted pillars are severed clean in half by the unseen shockwave behind him"
+            },
+            {
+              "id": "S3.7",
+              "dimension": "foley",
+              "sound": "thundering crash of collapsing multi-ton marble pillars"
+            },
+            {
+              "id": "S3.8",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark plants both boots on a sliding rubble slab, digging his heels into stone dust"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "LOW-ANGLE MS tracking forward"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark slashes WAND01 in an intricate figure-eight arc, sweeping his left arm across his chest"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "twin blazing trails of molten golden ether hang suspended in the wake of WAND01's Damascus blade"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "foley",
+              "sound": "intense hum of superheated plasma vibrating"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "floating stone fragments and gravel lift off the floor in anti-gravity orbit around Mark's boots"
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops his weight onto his rear knee, thrusting the sapphire pommel toward the sky"
+            },
+            {
+              "id": "S4.7",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "runic inscriptions along the fuller of WAND01 ignite in blinding white-hot brilliance"
+            },
+            {
+              "id": "S4.8",
+              "dimension": "foley",
+              "sound": "rising resonant harmonic chord"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "TIGHT MCU OTS over Mark's shoulder looking toward the dark altar"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark draws WAND01 back to his cheek like an archer, eyes blazing with luminescent amber focus"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "modifiers": "(commanding roar of power)",
+              "line": "Khor-Vaelen-Toth!"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drives WAND01 forward in a lunging, full-body thrust toward screen-right"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "a monumental spiral of braided solar lightning and sapphire dragonfire erupts from the tip of WAND01"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "foley",
+              "sound": "ear-splitting thunderclap and roaring acoustic vortex"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "stone flagstones rip upward from the floor, pulverized into glowing embers along the projectile beam"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "EXTREME WIDE SHOT from high elevation looking down temple nave"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "the colossal beam detonates against the unseen entity at the altar in an expanding nova of blinding prismatic fire"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "cataclysmic bass shockwave resonating through stone foundation"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "ancient vaulted ceiling fractures, raining down massive jagged obsidian stalactites into the raging inferno"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark braces both boots wide, lowering WAND01 into a smoking ready guard as the backblast whips his hair and tunic"
+            },
+            {
+              "id": "S6.6",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "dissipating ethereal sparks and floating ember filaments rain through the thick smoke veil"
+            },
+            {
+              "id": "S6.7",
+              "dimension": "foley",
+              "sound": "hissing crackle of cooling superheated rock and settling dust"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [
+      {
+        "token": "WAND01",
+        "description": "Obsidian-hilted hybrid athame-wand featuring a seven-inch Damascus steel blade, gold-inlaid runic fuller, and an exposed raw prismatic sapphire pommel",
+        "category": "PROP",
+        "entryId": "MB2.5"
+      }
+    ],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": ""
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S3",
+        "initialFraming": "WIDE PROFILE SHOT panning left"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "RAPID TRACKING IN to MCU",
+        "effectiveFraming": "RAPID TRACKING IN to MCU",
+        "referencedTokens": [
+          "WAND01"
+        ]
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "WIDE PROFILE SHOT panning left",
+        "effectiveFraming": "WIDE PROFILE SHOT panning left",
+        "referencedTokens": [
+          "WAND01"
+        ]
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "LOW-ANGLE MS tracking forward",
+        "effectiveFraming": "LOW-ANGLE MS tracking forward",
+        "referencedTokens": [
+          "WAND01"
+        ]
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "TIGHT MCU OTS over Mark's shoulder looking toward the dark altar",
+        "effectiveFraming": "WIDE PROFILE SHOT panning left | TIGHT MCU OTS over Mark's shoulder looking toward the dark altar",
+        "referencedTokens": [
+          "WAND01"
+        ]
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "EXTREME WIDE SHOT from high elevation looking down temple nave",
+        "effectiveFraming": "EXTREME WIDE SHOT from high elevation looking down temple nave",
+        "referencedTokens": [
+          "WAND01"
+        ]
+      }
+    ],
+    "diagnostics": [
+      {
+        "id": "camera-redef-5-CAM02",
+        "ruleId": "camera-redefinition-guard",
+        "ruleName": "Camera Re-Definition & Oner Jump-Cut Guard",
+        "lens": "Lens 1: Spatial & Optics",
+        "severity": "warning",
+        "targetPhase": "execution",
+        "targetId": "S5",
+        "message": "[CAM 02] re-declares static framing \"MCU\" in S5 (already established in S3).",
+        "repairHint": "Use a bare recall ([CAM 02] ->) to hold/return to this setup, an operator move ([CAM 02] PAN / CRANING / TRACKING ->) to reframe continuously, or cut to a new camera slot.",
+        "excerpt": "[CAM 02] TIGHT MCU OTS over Mark's shoulder looking toward the dark altar"
+      }
+    ]
+  }
+}

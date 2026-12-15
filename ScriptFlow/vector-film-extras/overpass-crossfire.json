@@ -1,0 +1,439 @@
+{
+  "snapshotHash": "b19cd2e0",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a hyper-kinetic, daylight zombie-survival action montage set on a sun-bleached concrete highway overpass choked with rusted car wrecks, featuring @image1 as Mark and @image2 as Rosa fighting back-to-back against an encroaching horde. Blending Mark's crisp long-distance pistol marksmanship with Rosa's ferocious close-quarters gun-fu choreography, the sequence drives relentless momentum through synchronized speed-reloads, overlapping fields of fire, rapid match-on-action cuts, and bold low- and overhead camera angles as the duo shifts from tight back-to-back defense to dynamic perimeter sweeps."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Ensure every rapid montage cut flows via continuous match-on-action momentum around the central highway encirclement without teleporting weapons or breaking screen geography. Keep the matte-black semi-automatic pistol in Mark's right hand and spare magazines in his left hand during reloads, while keeping the brushed-stainless semi-automatic pistol in Rosa's right hand and spare magazines in her left hand during reloads, with both hip and thigh holsters empty. Maintain harsh midday sunlight angled from high screen-right across every shot, along with accumulating brass shell casings on the dusty asphalt and drifting muzzle smoke. Preserve Mark's charcoal tactical field jacket and Rosa's cropped olive utility jacket with her yellow-blonde hair streak across every cut."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Crisp 35mm anamorphic action cinematography, 45-degree shutter kinetic snap, raw sunlit film grain, high-contrast clarity"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Bleached concrete grey, oxidized car-wreck rust, dusty olive, matte gunmetal black, brushed stainless steel, sun-faded amber"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Harsh overhead midday sunlight from high screen-right casting razor-sharp shadows, glinting steel highlights, drifting sunlit asphalt dust"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Abandoned elevated concrete highway overpass littered with burned-out sedans, shattered windshields, concrete jersey barriers, and dry weeds"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a faded charcoal tactical field jacket with rolled sleeves over a sweat-darkened grey henley, leather gun-belt with an empty right-hip holster and spare magazine pouches on his left hip, reinforced cargo trousers, fingerless shooting gloves, and scuffed combat boots; Rosa in a cropped distressed olive canvas utility jacket over a dark ribbed tank top, black tactical leggings with an empty drop-leg holster on her right thigh and spare magazine pouches on her left thigh, wrapped linen forearm bracers, and worn leather combat boots, her yellow-blonde front hair streak framing her face"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Dry midday highway wind, distant guttural zombie rasps, gritty asphalt dust underfoot"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM] Low-angle wide shot from asphalt level looking up at the center of the sun-bleached highway overpass framed by rusted sedans. Back-to-back in frame-center, Mark faces screen-left aiming his matte-black pistol downrange in his right hand, while Rosa crouches facing screen-right gripping her brushed-stainless pistol at low-ready in both hands as midday sunlight glints along her slide and staggered zombies close in from both flanks."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, matte-black pistol steady in his right hand, fires two rapid long-distance rounds toward screen-left while Rosa pivots low off his back, kicking a lunging zombie into a rusted sedan and firing a point-blank double-tap with her stainless pistol in her right hand"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "sharp staggered 9mm cracks and brass casings clinking on asphalt"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "ECU at Mark's left hip"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops an empty magazine with his right thumb while slapping a fresh magazine from his left hand into his matte-black pistol grip"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "foley",
+              "sound": "crisp metallic mag snap"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Whip-pan across Mark's shoulders to Rosa facing screen-right"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa ducks under reaching claws and fires two rapid shots with her stainless pistol in both hands to guard Mark's blind side"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Tight Dutch-angle CU on Mark's jaw and matte-black pistol"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark snaps the steel slide back with his left hand and locks onto a distant target as sunlight catches a spinning brass shell"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "foley",
+              "sound": "metallic slide clack"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Snap-zoom wide downrange across a burned-out taxi hood"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark fires twice with his right hand, dropping two sprinting zombies mid-stride before they breach the inner ring"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Low-angle tracking shot skimming the dusty asphalt"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark backpedals toward screen-left firing controlled shots with his matte-black pistol in his right hand while Rosa sprints onto a dented SUV hood, gripping her stainless pistol in her right hand, and vaults skyward"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "boot heels booming off dented hood steel"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Worm's-eye wide angle looking straight up against blinding midday sky"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa arcs inverted overhead with her yellow-blonde hair streak whipping across her eyes, firing downward in a tight burst with both hands on her stainless pistol"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "foley",
+              "sound": "rapid overhead gunshots snapping through air"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Tight side-profile tracking shot at ground level"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa lands in a sliding crouch beside Mark, kicking up sunlit dust as she fires low toward screen-right with her stainless pistol in her right hand"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Overhead spinning top-down crane shot centered directly above them"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark and Rosa lock shoulders back-to-back again and pivot clockwise together as Mark fires long-range rounds toward screen-left with his matte-black pistol in his right hand and Rosa fires overlapping close-range bursts toward screen-right with her stainless pistol in her right hand"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "foley",
+              "sound": "alternating rapid gunfire and raining brass casings"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Over-the-shoulder MCU past Rosa's braced arm toward Mark"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's slide locks open on empty as he drops to one knee, feeds a fresh magazine and racks the slide with his left hand, while Rosa steps smoothly across his back, shoves a lunging zombie away with her left forearm, and fires point-blank with her stainless pistol in her right hand"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "foley",
+              "sound": "point-blank gunshot crack and heavy body thud"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "ECU angled along the polished stainless slide of Rosa's pistol"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "The bright steel slide snaps open and locks empty, reflecting Mark raising his matte-black pistol behind her shoulder and firing downrange"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "foley",
+              "sound": "thunderous close gunshot crack"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Snap-cut wide side-profile"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's round drops the last distant runner through a shattered windshield while Rosa drops her spent mag and slams a fresh magazine into her grip with her left hand"
+            },
+            {
+              "id": "S8.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa releases the slide with her right thumb and fires one crisp shot with her right hand, dropping the final close threat"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": null,
+              "content": "Dynamic low-angle arc pushing in to a hero two-shot"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa holds her stainless pistol and Mark holds his matte-black pistol at low-ready in their right hands as muzzle smoke curls upward and the last body hits the asphalt"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "foley",
+              "sound": "settling brass casings and shattered glass shards"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark and Rosa turn their heads sideways, chests heaving with fierce, breathless grins, leaning shoulder-to-shoulder amid gleaming brass casings"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Rosa",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "discontinuous_montage",
+    "cameraSlots": {},
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "ECU at Mark's left hip",
+        "effectiveFraming": "ECU at Mark's left hip",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "Tight Dutch-angle CU on Mark's jaw and matte-black pistol",
+        "effectiveFraming": "Tight Dutch-angle CU on Mark's jaw and matte-black pistol",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "Low-angle tracking shot skimming the dusty asphalt",
+        "effectiveFraming": "Low-angle tracking shot skimming the dusty asphalt",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "Worm's-eye wide angle looking straight up against blinding midday sky",
+        "effectiveFraming": "Worm's-eye wide angle looking straight up against blinding midday sky",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "Overhead spinning top-down crane shot centered directly above them",
+        "effectiveFraming": "Overhead spinning top-down crane shot centered directly above them",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "Over-the-shoulder MCU past Rosa's braced arm toward Mark",
+        "effectiveFraming": "Over-the-shoulder MCU past Rosa's braced arm toward Mark",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "ECU angled along the polished stainless slide of Rosa's pistol",
+        "effectiveFraming": "ECU angled along the polished stainless slide of Rosa's pistol",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": null,
+        "cameraTransition": "MONTAGE",
+        "currentDescriptor": "Dynamic low-angle arc pushing in to a hero two-shot",
+        "effectiveFraming": "Dynamic low-angle arc pushing in to a hero two-shot",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}
