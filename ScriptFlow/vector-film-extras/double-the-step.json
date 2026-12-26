@@ -1,0 +1,332 @@
+{
+  "snapshotHash": "b2f58b4a",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a dry, mixed-media buddy-comedy scene set inside a grand, sunlit museum archive corridor, featuring live-action investigator @image1 as Mark and half-height 2D cel-shaded frog partner @image2 as Lucas (character design only, dressed in fresh streetwear). Already mid-stride en route to an overdue meeting, the odd-couple partners navigate their mismatched pace as Mark's brisk walk forces Lucas to negotiate a breather once the camera merges into Mark's first-person perspective."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain continuous spatial geography throughout the uninterrupted single take down the museum archive corridor, transitioning smoothly from the opening wide tracking shot into Mark's embodied eye-level perspective without cutting. Anchor tall arched daylight windows along Mark's right wall and warm brass wall sconces beside tall oak display cases along his left wall so asymmetric side-light orientation stays locked as the camera arcs around Mark's right shoulder—shifting the daylight windows cleanly from frame-left to frame-right. Keep Lucas at half Mark's height—standing near Mark's hip level—rendered in crisp 2D cel-shaded animation with grounded contact shadows on the polished marble floor. Preserve Mark's long forward stride, keep Lucas's charcoal crossbody sling bag strap gripped in his right hand during brisk movement, and bring Mark's hand into the lower frame edge in first-person view strictly on deliberate gestures."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm live-action cinematography seamlessly composited with hand-drawn 2D cel-shaded character animation for Lucas, grounded contact shadows and matched motion blur"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Warm travertine marble, polished walnut oak, cool slate daylight, charcoal olive, rust orange, vivid moss green"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Asymmetric side-lighting—cool late-afternoon daylight streaming through tall arched windows on Mark's right side, balanced by warm amber brass sconces along the left oak wall"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Long grand museum archive corridor lined with tall glass-and-oak artifact display cases, arched mullioned windows, and veined marble floor tiles"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in an unzipped charcoal-olive nylon bomber jacket over a heather-gray crewneck sweatshirt, dark indigo relaxed jeans, and worn slate-and-white low-top sneakers; Lucas in an oversized rust-orange pullover hoodie with sleeves pushed up, dark slate cargo joggers, cream-and-green canvas high-top sneakers, and a charcoal nylon crossbody sling bag"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Quiet vaulted museum hall acoustics, faint distant echoes, soft jacket and fleece rustle, and dry marble room tone"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Wide shot at eye level down the center of the grand museum archive corridor, tracking backward ahead of Mark and Lucas as both stride briskly toward the foreground. Frame-center-left, Mark marches forward in mid-stride in his open bomber jacket and jeans with his gaze fixed straight ahead down the corridor and both hands loose at his sides, crisp daylight from the frame-left arched windows grazing his right shoulder against warm sconce light on the frame-right oak cases. Beside Mark's left hip at frame-center-right, half-height Lucas leans forward mid-jog in his rust-orange hoodie and sneakers, gripping his charcoal crossbody sling strap with his right hand and pumping his left arm to keep pace."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, both hands loose at his jacket sides, maintains his brisk forward march toward the foreground without breaking stride while Lucas, beside Mark's left hip, hurries in rapid sneaker-clad strides with his right hand clutching his sling bag strap and his left arm pumping"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "dialogue",
+              "speaker": "Lucas",
+              "language": "English",
+              "modifiers": "(breathless, deadpan)",
+              "line": "Mark. Half-height means double the steps."
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "rapid rubber-soled sneaker squeaks and nylon sling bag bouncing against fleece"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ARCING smoothly around Mark's right shoulder and ZOOMING IN to merge seamlessly into Mark's eye line"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "Embodied eye-level perspective (~45mm natural focal cone) as the arched daylight windows sweep past into frame-right and warm brass sconces anchor frame-left, easing to a standstill"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Top of Lucas's green head and rust-orange hoodie collar slows inside the lower frame-left edge"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "foley",
+              "sound": "nylon jacket and fleece rustling softly as stride halts"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "TILTING DOWN from eye level to hip height toward lower frame-left"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas, right hand clutching his sling bag strap and left hand braced on his hip, stands flat-footed in his high-top sneakers on the marble and tilts his head up, locking his yellow eyes straight into the lens"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Lucas",
+              "language": "English",
+              "modifiers": "(wheezing, negotiating)",
+              "line": "Breather. Ten seconds, or you carry the bag."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas blinks slowly up into the lens"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas shifts onto his left sneaker, right hand on the sling bag strap and left hand on his hip, squinting patiently straight up into the lens"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S., dry, unhurried)",
+              "line": "We're already late for the curator."
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas drops his left hand from his hip and holds up two fingers toward the lens"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Lucas",
+              "language": "English",
+              "modifiers": "(deadpan, firm)",
+              "line": "Espresso after."
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas tilts his chin up expectantly while holding the lens gaze"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's right hand, bomber cuff visible at the wrist, enters the lower frame-right edge in a brief, reluctant wave-on gesture"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S., resigned)",
+              "line": "Fine. Walk."
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Lucas drops his left hand, keeps his right hand on the sling bag strap, and hops forward into stride"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "TILTING UP to Mark's walking eye level and TRACKING forward down the corridor"
+            },
+            {
+              "id": "S5.6",
+              "dimension": "foley",
+              "sound": "steady rubber-soled sneaker steps resuming in unison down the marble hall"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Lucas",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Wide shot at eye level down the center of the grand museum archive corridor, tracking backward ahead of Mark and Lucas as both stride briskly toward the foreground"
+      },
+      "POV": {
+        "subStateTag": "CAM",
+        "identifier": "POV",
+        "establishedAt": "S2",
+        "initialFraming": "Embodied eye-level perspective (~45mm natural focal cone) as the arched daylight windows sweep past into frame-right and warm brass sconces anchor frame-left, easing to a standstill"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING smoothly around Mark's right shoulder and ZOOMING IN to merge seamlessly into Mark's eye line",
+        "effectiveFraming": "ARCING smoothly around Mark's right shoulder and ZOOMING IN to merge seamlessly into Mark's eye line",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "TILTING DOWN from eye level to hip height toward lower frame-left",
+        "effectiveFraming": "TILTING DOWN from eye level to hip height toward lower frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "TILTING DOWN from eye level to hip height toward lower frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "TILTING DOWN from eye level to hip height toward lower frame-left",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

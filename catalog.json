@@ -19,6 +19,10 @@
       "title": "Across the Counter",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-across-the-counter"
     },
+    "ScriptFlow/vector-film-extras/after-the-first-bridge.json": {
+      "title": "After the First Bridge",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-after-the-first-bridge"
+    },
     "ScriptFlow/vector-film-extras/afternoon-overheard.json": {
       "title": "Afternoon, Overheard",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-afternoon-overheard"
@@ -43,9 +47,17 @@
       "title": "Courtyard Deluge",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-courtyard-deluge"
     },
+    "ScriptFlow/vector-film-extras/dandelion-arbitration.json": {
+      "title": "Dandelion Arbitration",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-dandelion-arbitration"
+    },
     "ScriptFlow/vector-film-extras/dawn-spar-in-the-shallows.json": {
       "title": "Dawn Spar in the Shallows",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-13-dawn-spar-in-the-shallows"
+    },
+    "ScriptFlow/vector-film-extras/double-the-step.json": {
+      "title": "Double the Step",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-double-the-step"
     },
     "ScriptFlow/vector-film-extras/dusk-on-the-gravel-shoulder.json": {
       "title": "Dusk on the Gravel Shoulder",
@@ -58,6 +70,10 @@
     "ScriptFlow/vector-film-extras/first-light-soft-landing.json": {
       "title": "First Light, Soft Landing",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-first-light-soft-landing"
+    },
+    "ScriptFlow/vector-film-extras/five-minutes.json": {
+      "title": "Five Minutes",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-five-minutes-01"
     },
     "ScriptFlow/vector-film-extras/foreign-exchange.json": {
       "title": "Foreign Exchange",
@@ -75,9 +91,17 @@
       "title": "Halfway Up",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-halfway-up"
     },
+    "ScriptFlow/vector-film-extras/honest-hands.json": {
+      "title": "Honest Hands",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-honest-hands"
+    },
     "ScriptFlow/vector-film-extras/inverted-cenote.json": {
       "title": "Inverted Cenote",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-inverted-cenote"
+    },
+    "ScriptFlow/vector-film-extras/late-afternoon-aegean-yazlik.json": {
+      "title": "Late Afternoon, Aegean Yazlık",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-late-afternoon-aegean-yazlik"
     },
     "ScriptFlow/vector-film-extras/margin-of-error.json": {
       "title": "Margin of Error",
@@ -95,6 +119,10 @@
       "title": "No Talking, Just Funk",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-14-no-talking-just-funk"
     },
+    "ScriptFlow/vector-film-extras/nordic-detour.json": {
+      "title": "Nordic Detour",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-nordic-detour"
+    },
     "ScriptFlow/vector-film-extras/overheard-in-amber.json": {
       "title": "Overheard in Amber",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-overheard-in-amber"
@@ -106,6 +134,10 @@
     "ScriptFlow/vector-film-extras/past-the-laundry-line.json": {
       "title": "Past the Laundry Line",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-past-the-laundry-line"
+    },
+    "ScriptFlow/vector-film-extras/private-notation.json": {
+      "title": "Private Notation",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-private-notation"
     },
     "ScriptFlow/vector-film-extras/rain-pavilion-water-duel.json": {
       "title": "Rain Pavilion Water Duel",
@@ -126,6 +158,10 @@
     "ScriptFlow/vector-film-extras/sirens-in-smoked-glass.json": {
       "title": "Sirens in Smoked Glass",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-sirens-in-smoked-glass"
+    },
+    "ScriptFlow/vector-film-extras/six-dollars-well-saved.json": {
+      "title": "Six Dollars Well Saved",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-six-dollars-well-saved"
     },
     "ScriptFlow/vector-film-extras/sun-soaked-ramble.json": {
       "title": "Sun-Soaked Ramble",
@@ -166,6 +202,10 @@
     "ScriptFlow/vector-film-extras/where-the-room-breaks.json": {
       "title": "Where the Room Breaks",
       "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-15-where-the-room-breaks"
+    },
+    "ScriptFlow/vector-film-extras/worst-timing.json": {
+      "title": "Worst Timing",
+      "clip_url": "https://studio.taruma.my.id/?tab=extras&clip=2026-12-26-worst-timing-01"
     }
   },
   "agent_packs": {

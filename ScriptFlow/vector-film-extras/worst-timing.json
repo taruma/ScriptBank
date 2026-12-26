@@ -1,0 +1,291 @@
+{
+  "snapshotHash": "eadda313",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a grounded, high-velocity urban thriller scene in unbroken first-person POV perspective through a rain-slick brick service alley and concrete stairwell landing, featuring @image1 as Robert sprinting ahead to bolt alone while Mark chases him down to stop him."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain an unbroken 50mm eye-level running perspective driving straight down the brick service alley and pivoting cleanly 90 degrees right past the wet brick corner edge onto the concrete stairwell landing. Keep cool cyan streetlight spill anchored from frame-left and warm sodium wall-lamp glow anchored on frame-right at the stairwell landing so the sharp corner turn preserves spatial orientation. Keep pumping black-cuffed forearms entering strictly from the lower frame corners until the left hand grips Robert's shoulder, while Robert holds direct eye contact with the camera lens whenever turning back to speak."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Naturalistic 35mm handheld cinema, 50mm eye-level field of view, rhythmic running cadence, crisp wet-night texture"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Wet slate brick, cool cyan streetlight mist, warm sodium amber, burnt-orange nylon, matte black, galvanized steel"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Cool cyan streetlight spill from the alley mouth on frame-left, warm sodium security bulb mounted above the stairwell landing on frame-right"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Narrow rain-slick brick service alley turning 90 degrees right onto a wet concrete exterior stairwell with a galvanized steel handrail"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Matte-black nylon windbreaker cuffs entering at the lower frame corners; Robert in a burnt-orange hooded rain jacket with the hood down, dark joggers, wet sneakers, and tortoiseshell glasses"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Steady night rain on brick and concrete, rapid wet footfalls, heavy ragged breathing, distant city traffic hush"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM POV] In-medias-res 50mm eye-level view driving forward down a narrow rain-slick brick service alley lit by cool cyan streetlight spill from frame-left and a warm sodium wall lamp glowing ahead around a sharp right-hand brick corner. Wet matte-black nylon cuffs pump in the lower frame corners as rain-streaked brick walls frame the narrow lane."
+      },
+      {
+        "id": "MB4",
+        "header": "UNUSED MATERIALS",
+        "kind": "CUSTOM",
+        "format": "prose",
+        "body": "@image1: Not rendered visually in this scene (Mark is embodied purely as first-person POV with only forearms and voice entering the frame)."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "SPRINTING FORWARD and WHIP-TURNING RIGHT 90 degrees past the wet brick corner edge onto the concrete stairwell landing"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "A right hand in a black windbreaker cuff slaps flat against the wet brick corner to pivot tight as Robert enters frame-center FS three paces ahead in his burnt-orange rain jacket, skidding on wet concrete beside the galvanized steel handrail"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "sharp wet palm slap on brick and squeaking sneaker soles"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "DRIVING FORWARD fast with rhythmic running bob closing from FS into MS behind Robert"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert grabs the galvanized steel handrail with his left hand and whips his head back over his right shoulder, locking eyes straight into the camera lens with rain beading on his tortoiseshell glasses"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(breathless, urgent)",
+              "line": "Stay back, Mark!"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert pivots his chest toward the descending concrete stairs while keeping his left hand clamped on the steel rail"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "LUNGING FORWARD into tight MCU beside the steel handrail"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "A left hand in a black windbreaker cuff shoots from lower frame-left and grips Robert's burnt-orange right shoulder firmly, pulling him half a turn back toward the lens"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S., breathless, firm)",
+              "line": "Not happening!"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "sharp tug of wet nylon jacket fabric and heavy boots skidding to a halt"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert stops against the steel handrail in frame-center MCU, chest heaving under the warm sodium wall lamp on frame-right, looking directly into the camera lens as the left hand eases its grip off his orange shoulder and drops out of lower frame"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(winded, half-resigned)",
+              "line": "You always pick the worst timing."
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert releases the handrail with his left hand, wipes rain from his brow with his right forearm, and nods once toward the stairs"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "POV": {
+        "subStateTag": "CAM",
+        "identifier": "POV",
+        "establishedAt": "S1",
+        "initialFraming": "SPRINTING FORWARD and WHIP-TURNING RIGHT 90 degrees past the wet brick corner edge onto the concrete stairwell landing"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "SPRINTING FORWARD and WHIP-TURNING RIGHT 90 degrees past the wet brick corner edge onto the concrete stairwell landing",
+        "effectiveFraming": "SPRINTING FORWARD and WHIP-TURNING RIGHT 90 degrees past the wet brick corner edge onto the concrete stairwell landing",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "DRIVING FORWARD fast with rhythmic running bob closing from FS into MS behind Robert",
+        "effectiveFraming": "SPRINTING FORWARD and WHIP-TURNING RIGHT 90 degrees past the wet brick corner edge onto the concrete stairwell landing | DRIVING FORWARD fast with rhythmic running bob closing from FS into MS behind Robert",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "LUNGING FORWARD into tight MCU beside the steel handrail",
+        "effectiveFraming": "SPRINTING FORWARD and WHIP-TURNING RIGHT 90 degrees past the wet brick corner edge onto the concrete stairwell landing | LUNGING FORWARD into tight MCU beside the steel handrail",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "SPRINTING FORWARD and WHIP-TURNING RIGHT 90 degrees past the wet brick corner edge onto the concrete stairwell landing | LUNGING FORWARD into tight MCU beside the steel handrail",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": [
+      {
+        "id": "camera-redef-2-CAMPOV",
+        "ruleId": "camera-redefinition-guard",
+        "ruleName": "Camera Re-Definition & Oner Jump-Cut Guard",
+        "lens": "Lens 1: Spatial & Optics",
+        "severity": "warning",
+        "targetPhase": "execution",
+        "targetId": "S2",
+        "message": "[CAM POV] re-declares static framing \"FS\" in S2 (already established in S1).",
+        "repairHint": "Use a bare recall ([CAM POV] ->) to hold/return to this setup, an operator move ([CAM POV] PAN / CRANING / TRACKING ->) to reframe continuously, or cut to a new camera slot.",
+        "excerpt": "[CAM POV] DRIVING FORWARD fast with rhythmic running bob closing from FS into MS behind Robert"
+      },
+      {
+        "id": "camera-redef-3-CAMPOV",
+        "ruleId": "camera-redefinition-guard",
+        "ruleName": "Camera Re-Definition & Oner Jump-Cut Guard",
+        "lens": "Lens 1: Spatial & Optics",
+        "severity": "warning",
+        "targetPhase": "execution",
+        "targetId": "S3",
+        "message": "[CAM POV] re-declares static framing \"MCU\" in S3 (already established in S1).",
+        "repairHint": "Use a bare recall ([CAM POV] ->) to hold/return to this setup, an operator move ([CAM POV] PAN / CRANING / TRACKING ->) to reframe continuously, or cut to a new camera slot.",
+        "excerpt": "[CAM POV] LUNGING FORWARD into tight MCU beside the steel handrail"
+      },
+      {
+        "id": "ref-isolation-staging-4-18",
+        "ruleId": "multimodal-reference-isolation",
+        "ruleName": "Multimodal Reference Isolation",
+        "lens": "Lens 5: Blocks & Grammar",
+        "severity": "warning",
+        "targetPhase": "staging",
+        "targetId": "MB4",
+        "message": "Reference tag (@image1) repeated in [UNUSED MATERIALS] (already declared in [INTENT]). Declare each @ref once in Phase 1 Staging.",
+        "repairHint": "Declare each @ref once in the Phase 1 Staging Macro-Block where it contextually fits, then use canonical character or asset names in other blocks.",
+        "excerpt": "@image1"
+      }
+    ]
+  }
+}

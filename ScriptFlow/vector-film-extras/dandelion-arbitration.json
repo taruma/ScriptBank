@@ -1,0 +1,357 @@
+{
+  "snapshotHash": "1659322c",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a dry, deadpan suburban scene of abrupt theatrical mood swings on an overgrown backyard lawn in flat morning daylight, featuring @image1 as Mark caught arguing on his phone while watched unseen from inside the back doorway."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Keep the vantage inside the shadowed mudroom peering through the slightly ajar screen door, with the dark jamb and door edge bracketing frame-left and frame-right in the foreground while creeping subtly forward in deep wide-shot framing with generous foreground lawn and headroom. Relocate Mark abruptly across hard jump cuts between far depth beside the cedar fence and closer midground patches of the overgrown yard, shifting between sharply contrasting held full-body postures with the smartphone anchored in his left hand against his left ear and his right hand free. Ground all sound strictly in Mark's voice, dry morning air, rustling weeds, and distant birds across the open doorway."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Location",
+            "value": "shadowed mudroom threshold, slightly ajar weathered wooden screen door, overgrown lawn with tall grass and dandelions, weathered grey cedar fence, coiled green hose"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Wardrobe",
+            "value": "Mark wearing a slightly wrinkled, faded charcoal cotton crewneck t-shirt with a stretched collar beneath a wide-open, unbelted oatmeal waffle-knit bathrobe, loose faded navy plaid flannel pajama pants, scuffed dark brown suede slippers; messy bedhead, tired under-eye shadows, angry flush across cheeks and neck"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "cool shadowed doorway edges framing flat, bright overcast morning daylight"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Palette",
+            "value": "charcoal doorway shadow, oatmeal robe, washed charcoal tee, faded navy plaid, meadow green, cedar grey"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Audio",
+            "value": "dry suburban morning air across a cracked screen door, faint breeze in tall grass, distant birdsong, crisp shifting voice"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Props",
+            "value": "matte black smartphone in Mark's left hand"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Voyeuristic WS at eye level from the shadowed mudroom through the slightly ajar screen door, dark jamb and door edge bracketing frame-left and frame-right in the foreground across a broad expanse of overgrown lawn, with a coiled green hose resting in the midground grass frame-center-left. Far back in the deep background beside the weathered cedar fence, Mark stands frame-center-right as a small full-body figure with ample headroom and wide negative space of tall grass, dandelions, and fence line around him, facing three-quarter toward camera and slightly screen-left in his wide-open oatmeal bathrobe over a faded charcoal tee, plaid pajama pants, and slippers, holding his smartphone to his left ear with his left hand and his right arm tense at his side."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SLOWLY PUSHING IN"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Small in the far background beside the cedar fence frame-center-right, Mark puffs out his chest in the faded charcoal tee inside the wide-open bathrobe, angled slightly screen-left as he sweeps his right arm wide toward the tall weeds while holding the smartphone to his left ear with his left hand"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(loud, defensive)",
+              "line": "It's a natural meadow, Greg! Read the pamphlet!"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark freezes rigid mid-gesture with his right arm flung outward and shoulders squared while the open robe settles around his legs"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "tier2",
+              "subStateTag": "EDIT",
+              "content": "hard jump cut"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SLOWLY PUSHING IN"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Closer in the midground lawn frame-center-left beside the coiled green hose, Mark fills a fuller share of the open doorway gap in his wide-open oatmeal bathrobe over the faded charcoal tee, three-quarter profile facing screen-right, leaning onto one hip with shoulders dropped and head tilted awkwardly back and turned slightly toward camera, left hand keeping the smartphone visible at his left ear while his right hand rests casually on his hip"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(soft, unnaturally sweet)",
+              "line": "Oh, no, I completely understand your concern."
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark holds the stiff, hip-cocked posture motionless above the tall grass with his right hand braced on his hip"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "foley",
+              "sound": "faint breeze brushing tall grass"
+            },
+            {
+              "id": "S2.6",
+              "dimension": "tier2",
+              "subStateTag": "EDIT",
+              "content": "hard jump cut"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SLOWLY PUSHING IN"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Far back again near the distant frame-left cedar fence corner as a small full-body figure surrounded by dandelions, Mark turns in sharp profile facing screen-left and hunches low at the waist with the open robe falling away from his faded charcoal tee, left hand pressing the smartphone to his left ear while his right arm lunges stiffly downward pointing at the ground"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(barking, furious)",
+              "line": "Then fine me for the dandelions! Do it!"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark locks bent forward motionless with his right arm stabbed rigidly toward the weeds"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "tier2",
+              "subStateTag": "EDIT",
+              "content": "hard jump cut"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SLOWLY PUSHING IN"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Closer in the midground lawn frame-center-right, Mark crouches low on one knee amidst the tall grass angled three-quarter toward camera facing screen-left, his wide-open oatmeal bathrobe over the faded charcoal tee pooling around his thighs as his left hand holds the smartphone to his left ear and his right forearm drapes melodramatically across his forehead"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(quiet, defeated)",
+              "line": "Fine. Just send the notice."
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark holds completely still crouched in the weeds with his head tilted back and right arm resting across his brow"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "tier2",
+              "subStateTag": "EDIT",
+              "content": "hard jump cut"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "SLOWLY SETTLING"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Far away dead frame-center against the weathered cedar fence, Mark stands as a small, solitary full-body figure ringed by wide overcast lawn and weeds in his wide-open oatmeal bathrobe over the faded charcoal tee, ramrod straight facing directly toward camera with feet close together, left hand holding the smartphone silent at his left ear and right arm hanging straight against his thigh"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shifts abruptly into a wide rigid stance and flings his head straight back toward the overcast sky, arching his chest in the faded charcoal tee inside the wide-open bathrobe while his left hand clamps the smartphone to his left ear and his right arm locks straight down with a clenched fist"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(shouting, raw full-lung scream)",
+              "line": "AAAAAAAAAAAAAAA!"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark snaps his head back level toward camera, his shoulders dropping sharply once before he freezes upright beside the fence with his left hand holding the smartphone at his left ear and his right hand hanging loose against his thigh"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "foley",
+              "sound": "distant backyard bird chirp in quiet morning air"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "SLOWLY PUSHING IN"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "SLOWLY PUSHING IN",
+        "effectiveFraming": "SLOWLY PUSHING IN",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SLOWLY PUSHING IN",
+        "effectiveFraming": "SLOWLY PUSHING IN | SLOWLY PUSHING IN",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SLOWLY PUSHING IN",
+        "effectiveFraming": "SLOWLY PUSHING IN | SLOWLY PUSHING IN",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SLOWLY PUSHING IN",
+        "effectiveFraming": "SLOWLY PUSHING IN | SLOWLY PUSHING IN",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "SLOWLY SETTLING",
+        "effectiveFraming": "SLOWLY PUSHING IN | SLOWLY SETTLING",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "SLOWLY PUSHING IN | SLOWLY SETTLING",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

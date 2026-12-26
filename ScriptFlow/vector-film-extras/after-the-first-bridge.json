@@ -1,0 +1,382 @@
+{
+  "snapshotHash": "5040eccb",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a wuxia-inspired martial arts sequence set in a rain-drenched courtyard at night, featuring @image1 as Robert and @image2 as Felix locked in an already-raging fluid kung-fu duel across shallow reflective puddles."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a strict 180-degree axis with Robert on frame-left facing screen-right and Felix on frame-right facing screen-left. Interpret '||' as simultaneous execution where opposing forces, strikes, and counters occur at the exact same physical instant without delay. Mandate solid-body collision resistance preventing clipping, and proportional physical recoil and water displacement on all impacts. Preserve Felix's wire-rimmed glasses until displaced."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm anamorphic film, crisp high-shutter water droplets, rich contrast"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "slate grey, deep indigo, warm amber lantern glow, silver specular highlights"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "cool moonlight overhead key, warm amber rim light from ground-level stone lanterns reflecting off wet stone"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "sunken bluestone temple courtyard, ankle-deep rain puddles, carved granite balustrades, stone water basins -> LOC01"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Robert in a rain-soaked charcoal linen tangzhuang jacket, loose black martial trousers, cloth-wrapped shins, black cotton kung-fu shoes -> RO01; Felix in a drenched navy silk mandarin-collar tunic, wide-leg dark grey trousers, white cloth sash, black leather martial slippers -> FE01"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "heavy rain downpour on stone, wind howling through courtyard pillars"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] MS, low-angle at shin height, dynamic tracking at LOC01. Mid-clash in the rain, Robert in RO01 stands in a low horse stance frame-left facing screen-right with his right forearm locked in a high bridge against the left forearm of Felix in FE01, who stands in a bow stance frame-right facing screen-left, water rippling around their planted feet."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "at LOC01"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "plain",
+              "content": "Robert in RO01 coils his waist to break the bridge with a circular pak sao slap || Felix in FE01 yields and flows into 3 rapid chain-punches toward Robert's sternum || Robert in RO01 deflects with alternating tan sao palm blocks with crisp wet cloth snaps"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "plain",
+              "content": "Robert in RO01 steps his right foot forward, kicking up a sheet of water, and drives a palm strike to Felix's chest || Felix in FE01 absorbs the impact on crossed forearms and slides backward two feet through the puddle with a heavy hydroplaning splash"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "DOLLY IN to MCU at LOC01"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "plain",
+              "content": "Felix in FE01 pivots on his rear heel and sweeps his right leg through the surface water, whipping a high-velocity crescent arc of water droplets toward Robert's eyes"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "plain",
+              "content": "Robert in RO01 blinks and tilts his chin back as the spray hits his face || Felix in FE01 darts inside the mist and delivers a whipping crane-beak strike to Robert's left shoulder with a dull thud"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "plain",
+              "content": "Robert in RO01 rotates his torso with the force, spinning 360 degrees into a low crouching coiled dragon stance"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "WS, high-angle crane looking down at the courtyard floor at LOC01"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Robert frame-left facing screen-right, Felix frame-right facing screen-left"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "plain",
+              "content": "Robert in RO01 uncoils from the crouch into a sweeping 360-degree iron-broom leg sweep through the ankle-deep puddle, carving a wide circular trough in the water || Felix in FE01 leaps straight up, tucking his knees, and lands his left foot softly onto the top of Robert's extended sweeping thigh"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "plain",
+              "content": "Felix in FE01 uses Robert's leg as a springboard to backflip toward the carved granite balustrade, landing balanced on the narrow wet stone rail"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MCU, OTS behind Felix looking down at Robert at LOC01"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "plain",
+              "content": "Robert in RO01 recovers his footing and charges the balustrade, launching off a sunken stepping stone into a flying side kick aimed at Felix's midsection"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "plain",
+              "content": "Felix in FE01 drops into a split along the narrow stone rail to evade underneath || Robert's right heel shatters a stone lantern perched on the balustrade post in a shower of sparks and ceramic shards"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "plain",
+              "content": "Felix in FE01 palms the wet rail and vaults over Robert's shoulder, landing in the puddle frame-left as Robert in RO01 drops onto the stone floor frame-right"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TRACKING ORBIT 180 degrees to preserve axis at LOC01"
+            },
+            {
+              "id": "S5.2",
+              "dimension": "plain",
+              "content": "Felix in FE01, now frame-left, flows into a continuous figure-eight snake-style double-palm combination targeting throat and ribs || Robert in RO01, now frame-right, weaves his torso like willow branches, parrying with soft circular bong sao wing-arm deflections"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "plain",
+              "content": "Robert in RO01 traps Felix's extended right wrist with a Lop Sao grabbing pull, yanking him off-balance || Robert in RO01 drives an upward crane-wing elbow strike toward Felix's chin"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "plain",
+              "content": "Felix in FE01 snaps his head back, his wire-rimmed glasses grazing the elbow with a metallic ping, and hooks his right heel behind Robert's knee"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "Low-angle FS at water level at LOC01"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "plain",
+              "content": "Felix in FE01 reaps Robert's leg"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "plain",
+              "content": "Robert in RO01 falls backward, slapping both palms flat into the puddle to break his fall and sending a vertical curtain of water into the air || Robert in RO01 bicycles his legs upward from the wet stone into a double-heel mule kick against Felix's solar plexus with a heavy concussive thud"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "plain",
+              "content": "Felix in FE01 folds slightly and staggers back into the carved stone water basin, his lower back slamming the rim as water sloshes over the sides"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "plain",
+              "content": "Robert in RO01 executes a no-hand kip-up from the puddle, landing in a poised cat stance with his left palm extended and right fist chambered at his hip while Felix in FE01 steadies himself against the basin and raises a single-finger crane guard, both men breathing heavily in the pouring rain"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Felix",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [
+      {
+        "token": "LOC01",
+        "description": "sunken bluestone temple courtyard, ankle-deep rain puddles, carved granite balustrades, stone water basins",
+        "category": "Location",
+        "entryId": "MB2.3"
+      },
+      {
+        "token": "RO01",
+        "description": "Robert in a rain-soaked charcoal linen tangzhuang jacket, loose black martial trousers, cloth-wrapped shins, black cotton kung-fu shoes",
+        "category": "Wardrobe",
+        "entryId": "MB2.4"
+      },
+      {
+        "token": "FE01",
+        "description": "Felix in a drenched navy silk mandarin-collar tunic, wide-leg dark grey trousers, white cloth sash, black leather martial slippers",
+        "category": "Wardrobe",
+        "entryId": "MB2.4"
+      }
+    ],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "at LOC01"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S3",
+        "initialFraming": "WS, high-angle crane looking down at the courtyard floor at LOC01"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S4",
+        "initialFraming": "MCU, OTS behind Felix looking down at Robert at LOC01"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "at LOC01",
+        "effectiveFraming": "at LOC01",
+        "referencedTokens": [
+          "LOC01",
+          "RO01",
+          "FE01"
+        ]
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "DOLLY IN to MCU at LOC01",
+        "effectiveFraming": "at LOC01 | DOLLY IN to MCU at LOC01",
+        "referencedTokens": [
+          "LOC01",
+          "RO01",
+          "FE01"
+        ]
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "WS, high-angle crane looking down at the courtyard floor at LOC01",
+        "effectiveFraming": "WS, high-angle crane looking down at the courtyard floor at LOC01",
+        "referencedTokens": [
+          "LOC01",
+          "RO01",
+          "FE01"
+        ]
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU, OTS behind Felix looking down at Robert at LOC01",
+        "effectiveFraming": "MCU, OTS behind Felix looking down at Robert at LOC01",
+        "referencedTokens": [
+          "LOC01",
+          "RO01",
+          "FE01"
+        ]
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "TRACKING ORBIT 180 degrees to preserve axis at LOC01",
+        "effectiveFraming": "at LOC01 | TRACKING ORBIT 180 degrees to preserve axis at LOC01",
+        "referencedTokens": [
+          "LOC01",
+          "RO01",
+          "FE01"
+        ]
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "Low-angle FS at water level at LOC01",
+        "effectiveFraming": "WS, high-angle crane looking down at the courtyard floor at LOC01 | Low-angle FS at water level at LOC01",
+        "referencedTokens": [
+          "LOC01",
+          "RO01",
+          "FE01"
+        ]
+      }
+    ],
+    "diagnostics": [
+      {
+        "id": "camera-redef-6-CAM02",
+        "ruleId": "camera-redefinition-guard",
+        "ruleName": "Camera Re-Definition & Oner Jump-Cut Guard",
+        "lens": "Lens 1: Spatial & Optics",
+        "severity": "warning",
+        "targetPhase": "execution",
+        "targetId": "S6",
+        "message": "[CAM 02] re-declares static framing \"Low-angle\" in S6 (already established in S3).",
+        "repairHint": "Use a bare recall ([CAM 02] ->) to hold/return to this setup, an operator move ([CAM 02] PAN / CRANING / TRACKING ->) to reframe continuously, or cut to a new camera slot.",
+        "excerpt": "[CAM 02] Low-angle FS at water level at LOC01"
+      }
+    ]
+  }
+}

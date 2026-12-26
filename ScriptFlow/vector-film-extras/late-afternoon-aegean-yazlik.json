@@ -1,0 +1,712 @@
+{
+  "snapshotHash": "8e653019",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create an observational drama set on the covered balcony of a 1970s Turkish Aegean summer house, featuring @image1 as Rosa, @image2 as Ruby, and @image3 as Samira. Dropping straight into warm, talkative banter over afternoon tea and cake, the three close friends savor an ordinary hour together while silently holding the shared knowledge that something irreversible waits once it ends."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain an unbroken eye-level perspective behind Samira's right shoulder, keeping each woman anchored to her chair around the table without crossing the axis. Keep Rosa's wristwatch concealed once she pulls her sleeve down over it, and ground every glass, saucer, fork, plate, and carafe to single-hand physical contact."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm European observational cinema, fine organic film grain, natural spherical optics"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "weathered cream-ochre stucco, aged terracotta, dusty olive and pine green, crisp white cotton, warm amber tea, muted pastel and charcoal accents"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "soft diffused late-afternoon Aegean overcast haze, cool shade beneath the roof eaves"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "narrow covered upper balcony of a 1970s–1980s Turkish Aegean summer house (yazlık); black geometric wrought-iron railing with frosted ribbed-glass inserts on the left overlooking stone pines and silvery olive trees; weathered lime-wash stucco wall on the right with a 1970s brass-and-frosted-glass sconce and small iron wall ornament; terracotta roof tiles overhead and patterned terrazzo floor tiles underfoot; three sun-weathered white tubular metal balcony chairs around a square table draped in cream cotton and a crocheted lace runner, set with thin-waisted Turkish tulip tea glasses on scalloped saucers, tiny steel spoons, floral porcelain cake plates, pastry forks, a ribbed clear glass water carafe, water tumbler, and folded napkins"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Rosa in a soft oatmeal lightweight knit pullover with pushed-up sleeves, dark relaxed trousers, and a vintage leather-strap wristwatch on her left wrist; Ruby in a pale dusty-rose ribbed tank top under an open lightweight cream cardigan; Samira in a cream-and-charcoal striped short-sleeve cotton tee"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "dry Aegean breeze moving through foliage, sparse distant cicadas, subtle tableware clinks, open-air balcony room tone"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Medium-wide observational shot at eye level from just behind the foreground-right chair, angled slightly left across the table toward the railing and hillside trees. Frame-left midground, Rosa sits in profile facing screen-right with her left forearm near the table edge, her wristwatch visible below her cuff and a pastry fork in her right hand. Frame-center background, Ruby sits facing the lens against the wall, holding her tea glass and saucer in both hands mid-laugh. Frame-right foreground, Samira sits three-quarter back to camera facing screen-left, leaning forward as she tilts the carafe with her right hand to top up her tumbler."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Rosa frame-left MG facing screen-right; Ruby frame-center BG facing lens; Samira frame-right FG facing screen-left"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira sets the glass carafe down with her right hand and looks across at Ruby, shaking her head laughing while Rosa watches Ruby with the pastry fork poised in her right hand"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "dialogue",
+              "speaker": "Samira",
+              "language": "English",
+              "modifiers": "(amused, incredulous)",
+              "line": "Wait—she actually argued with the ferry guy?"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa grins and nods toward Ruby as Ruby takes a quick sip from the tea glass in her right hand while steadying the saucer with her left, keeping her eyes on Samira"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby sets the saucer onto the lace runner with her left hand and lowers the tea glass onto it with her right, leaning forward with her eyes on Samira"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "language": "English",
+              "modifiers": "(grinning, breathless)",
+              "line": "For twenty minutes! Whole line staring at us—"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa snorts softly looking at Ruby and aims the pastry fork in her right hand toward her while Samira watches Ruby, resting both forearms near the table edge"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa cuts a bite of semolina cake with the fork in her right hand, eats it, and looks at Ruby while gesturing toward Samira with the fork"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(teasing)",
+              "line": "Wait, tell her the sunglasses part."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby glances from Rosa over to Samira, groans into a grin, and waves her right hand dismissively as she leans back against her chair"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby shifts upright facing Samira with a mocking wide-eyed look, keeping both hands resting near her saucer"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "language": "English",
+              "line": "Oh God, don't. She asked everyone on deck if they'd seen them—"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira keeps her eyes on Ruby, lifts her water tumbler with her right hand, takes a sip, and hides a laugh behind the glass while Rosa watches Samira chuckling with the fork still in her right hand"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby taps her right index finger against her forehead with her eyes still on Samira while Samira sets her tumbler down with her right hand, grinning at Ruby, and picks up a folded paper napkin with her left"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "language": "English",
+              "line": "—right on top of her own head the whole time."
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa laughs openly looking across at them and brushes a crumb from the corner of her lip with the back of her left hand, letting her wristwatch glint below her oatmeal cuff while holding the fork in her right hand"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira smiles warmly, smoothing the folded paper napkin between her hands as her gaze moves from Ruby to Rosa"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Samira",
+              "language": "English",
+              "modifiers": "(warm, wry)",
+              "line": "Remind me next summer not to—"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira breaks off mid-word, dropping her eyes to the napkin in her still hands as her smile flattens a fraction and Ruby watches her, grin stalling"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "A dry Aegean gust sweeps through the stone pines beyond the railing, lifting a corner of the lace runner"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby's grin fades as her eyes drop to the fluttering cloth and flick sideways to Rosa's exposed wristwatch"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby reaches out with her right hand to smooth the lace flat while Rosa watches her quietly, fork still poised in her right hand"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "foley",
+              "sound": "dry wind rustling pine needles and vibrating the frosted glass"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa looks down at her plate as she sets her fork aside with her right hand, then quietly tugs her oatmeal knit cuff down over her left wristwatch with her right fingers"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby keeps her eyes lowered on her cup as she draws her right hand back, lifts her warm tulip tea glass by the rim with her right hand while steadying the saucer with her left, and blows lightly across the tea"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa keeps her covered left forearm resting near the table edge and glances past the railing toward the swaying pines"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(easy, matter-of-fact)",
+              "line": "Wind's picking up."
+            },
+            {
+              "id": "S9.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira meets Rosa's eyes with a quiet nod, sets the folded napkin down with her left hand, and tucks a loose dark curl behind her ear with her right while Ruby sips with eyes lowered"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Samira leans forward onto her left forearm near the table edge, looking up at Ruby with a small crooked grin as she flicks a stray crumb off the lace with her right fingertips"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "dialogue",
+              "speaker": "Samira",
+              "language": "English",
+              "modifiers": "(light, deliberate)",
+              "line": "Still better than July when we locked ourselves out on this balcony."
+            },
+            {
+              "id": "S10.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby looks up at Samira, lowers her tea glass onto its saucer with her right hand, and brightens instantly, flicking a grin across at Rosa"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby aims a playful look straight at Samira and points toward her with her right index finger, resting her left hand near her saucer"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "language": "English",
+              "modifiers": "(bright, amused)",
+              "line": "You made me climb the olive tree!"
+            },
+            {
+              "id": "S11.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa chuckles under her breath watching Ruby and eases back against her chair, keeping her covered left forearm resting on the table"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S12.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa leans slightly toward Ruby, eyes fixed on her with a teasing grin, while Samira watches Rosa with her chin resting lightly on her right palm"
+            },
+            {
+              "id": "S12.3",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(dry, fond)",
+              "line": "In flip-flops. You nearly took the gutter with you."
+            },
+            {
+              "id": "S12.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby meets Rosa's eyes then throws her head back in a quick laugh as Samira grins into her palm looking between them"
+            }
+          ]
+        },
+        {
+          "id": "S13",
+          "subStates": [
+            {
+              "id": "S13.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S13.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby shakes her head looking from Rosa to Samira and lifts her tulip tea glass by the rim with her right hand while steadying the saucer with her left"
+            },
+            {
+              "id": "S13.3",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "language": "English",
+              "line": "Hey, I got the door open, didn't I?"
+            },
+            {
+              "id": "S13.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby takes a quiet sip as Samira laughs softly, lifting her chin from her right palm to nod at Ruby, while Rosa watches with a quiet smile and the wind settles through the pines"
+            }
+          ]
+        },
+        {
+          "id": "S14",
+          "subStates": [
+            {
+              "id": "S14.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S14.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "As the laughter fades, Ruby sets her tea glass onto its saucer with her right hand and shifts slightly forward in her chair with both hands resting near the table edge, glancing past Samira toward the doorway behind them before meeting Rosa's eyes"
+            },
+            {
+              "id": "S14.3",
+              "dimension": "dialogue",
+              "speaker": "Ruby",
+              "language": "English",
+              "modifiers": "(quiet, tentative)",
+              "line": "Should I go bring the bags out?"
+            },
+            {
+              "id": "S14.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa holds Ruby's gaze with a faint shake of her head and reaches across with her right hand to nudge Ruby's saucer slightly back toward her, keeping her left sleeve pulled over her wrist, while Samira watches them both quietly"
+            }
+          ]
+        },
+        {
+          "id": "S15",
+          "subStates": [
+            {
+              "id": "S15.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S15.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Rosa draws her right hand gently back toward her plate, glancing down once at Ruby's tea glass before holding Ruby's gaze"
+            },
+            {
+              "id": "S15.3",
+              "dimension": "dialogue",
+              "speaker": "Rosa",
+              "language": "English",
+              "modifiers": "(warm, unhurried)",
+              "line": "Not yet. Finish your tea."
+            },
+            {
+              "id": "S15.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Ruby exhales a soft smile and eases back against her chair, steadying her saucer with her left hand and lifting her warm tea glass by the rim with her right as Samira reaches across with her left hand to rest her knuckles lightly over Rosa's oatmeal-knit forearm, catching Rosa's eye with a small nod"
+            },
+            {
+              "id": "S15.5",
+              "dimension": "foley",
+              "sound": "distant cicadas humming beneath dry pine branches"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Rosa",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Ruby",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image3",
+        "name": "Samira",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Medium-wide observational shot at eye level from just behind the foreground-right chair, angled slightly left across the table toward the railing and hillside trees"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S13",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S14",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S15",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

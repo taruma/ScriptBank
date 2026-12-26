@@ -1,0 +1,606 @@
+{
+  "snapshotHash": "e48993e4",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a quiet, dryly humorous historical fantasy character scene set along the dry marble walkway of a flooded subterranean cistern beneath an ancient coastal citadel, featuring @image1 as Mark and @image2 as Robert. Away from the main hall, a military commander struggles through a stiff ceremonial speech for new academy apprentices until an elder scholar tells him to hold a heavy bundle of parchment scrolls, giving his hands something real to work against so the warning finally rings true."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a fixed 180-degree axis along the dry marble walkway beside the cistern water, keeping Mark frame-left facing screen-right and Robert frame-right beside a fluted column facing screen-left until Robert exits toward the archway. Keep the single parchment sheet in Mark's left hand until he sets it onto the marble bench, keep the tied bundle of parchment scrolls on the bench until Mark picks it up with his right hand, cradles it in his left arm, and holds it in both hands on his exit, and keep the three-foot segmented brass sounding rod in Robert's right hand throughout. Ensure all spoken dialogue and physical movements stay grounded inside the quiet stone gallery."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "35mm live-action historical fantasy cinematography with natural film grain, crisp stone-and-water textures, and calm optical stillness"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "turquoise cistern water, pale Carrara marble, glazed Iznik cobalt-and-turquoise ceramic tiles, burnished brass, terracotta red, midnight indigo, warm amber lantern light"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "warm amber chiaroscuro glow from floating pierced-brass fanoos lanterns rippling upward across wet fluted marble columns and horseshoe arches against deep slate vault shadows"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "subterranean flooded vaulted marble cistern with a dry white marble gallery walkway and low stone bench bordering clear turquoise water, fluted marble columns, pointed Moorish horseshoe arches, glazed cobalt-turquoise tiled trim, and a shadowed stone archway corridor behind Robert"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in historical fantasy military attire—a fitted terracotta-red wool dolman jacket with black cord braiding and a circular brass star-gear chest medallion over a dark olive raw-linen tunic, wide leather waist sash, charcoal riding trousers, and dark leather boots; Robert in historical scholar attire—a floor-length midnight-indigo patterned silk damask caftan robe with embroidered borders over a dark high-collared tunic, gold ring on left hand, and signature amber tortoiseshell double-bridge aviator spectacles"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "diegetic only; gentle echoes of slow vault water drips, quiet water lapping marble steps, leather boot footsteps, parchment rustle, and calm subterranean stone room tone"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] MS eye-level along the dry marble walkway beside the flooded cistern water. Frame-left midground, Mark stands rigid facing screen-right beside a low stone bench holding a thick tied bundle of rolled parchment scrolls, holding a single rolled parchment sheet loosely in his left hand with his right hand stiff at his side. Frame-right foreground, Robert stands beside a fluted marble column facing screen-left, leaning slightly with his upright three-foot segmented brass sounding rod in his right hand and his left hand relaxed at his side."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shifts his shoulders awkwardly on the dry marble walkway while Robert watches silently beside the column"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "slow vault water drips echoing above gentle lapping water"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark lifts his right hand in a stiff ceremonial gesture"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(wooden, formal)",
+              "line": "You are not yet prepared for—"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark stops, drops his right hand, and winces"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(dry self-annoyance)",
+              "line": "No. Sounds fake."
+            },
+            {
+              "id": "S2.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark sets the single parchment sheet down onto the stone bench with his left hand"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": "MCU on Robert frame-right facing screen-left"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert remains calmly settled beside the fluted column, peering steadily over his tortoiseshell spectacles"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(deadpan)",
+              "line": "The words are fine. Stop standing like a statue."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "soft leather boot shift off-screen"
+            },
+            {
+              "id": "S3.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert tilts his head slightly as Mark exhales off-screen"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark flexes both empty hands awkwardly at his sides"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(frustrated)",
+              "line": "What am I supposed to do with my hands?"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert keeps his brass sounding rod planted in his right hand and nods once toward the thick scroll bundle on the stone bench"
+            },
+            {
+              "id": "S4.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "line": "Hold those."
+            },
+            {
+              "id": "S4.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark looks down at the tied bundle of parchment scrolls"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark picks up the heavy scroll bundle with his right hand, pauses to feel its weight, then slaps the bundle once sharply against his right thigh"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "foley",
+              "sound": "heavy thump of rolled parchment"
+            },
+            {
+              "id": "S5.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(firm, unforced)",
+              "line": "Listen to me."
+            },
+            {
+              "id": "S5.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark tucks the bundle cleanly across his chest in the crook of his left arm with his right hand steadying the cord"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "03",
+              "content": "MCU on Mark frame-left facing screen-right"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark holds the scroll bundle pressed against his chest with his left arm, brow knitted, direct and earnest"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "line": "You're not ready."
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark steadies his breath and locks his eyes onto Robert"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S7.2",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S.) (quiet weight)",
+              "line": "Not yet."
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert holds completely still, watching Mark intently over his tortoiseshell spectacles as silence settles over the water"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "foley",
+              "sound": "single distant water drip"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert holds the gaze for three unhurried seconds without blinking while a faint, warm smile eases beneath his grey beard"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S.) (hesitant)",
+              "line": "Better?"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert raises his left hand and nudges his tortoiseshell spectacles up his nose with one bent knuckle"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "02",
+              "content": ""
+            },
+            {
+              "id": "S9.2",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(quiet approval)",
+              "line": "Much. Now I actually believe you."
+            },
+            {
+              "id": "S9.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert lowers his left hand and turns his shoulders toward the shadowed stone archway behind him"
+            }
+          ]
+        },
+        {
+          "id": "S10",
+          "subStates": [
+            {
+              "id": "S10.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S10.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert begins walking toward the archway carrying his brass sounding rod in his right hand while Mark looks down at the heavy scroll bundle, shifts it into both hands, and exhales"
+            },
+            {
+              "id": "S10.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(dry resignation)",
+              "line": "So I carry all of these up?"
+            },
+            {
+              "id": "S10.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark steps after Robert along the marble walkway"
+            }
+          ]
+        },
+        {
+          "id": "S11",
+          "subStates": [
+            {
+              "id": "S11.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S11.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert pauses half-turned at the shadowed archway, brass rod in his right hand, glancing back over his shoulder toward Mark"
+            },
+            {
+              "id": "S11.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(deadpan)",
+              "line": "Keeps your hands honest."
+            },
+            {
+              "id": "S11.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert turns and exits through the archway"
+            }
+          ]
+        },
+        {
+          "id": "S12",
+          "subStates": [
+            {
+              "id": "S12.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S12.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shakes his head with a faint reluctant grin and follows Robert through the archway carrying the scroll bundle in both hands as warm lantern reflections shimmer across the quiet turquoise cistern water"
+            },
+            {
+              "id": "S12.3",
+              "dimension": "foley",
+              "sound": "fading footsteps on stone and slow vault water drips"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "multi_camera_coverage",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "MS eye-level along the dry marble walkway beside the flooded cistern water"
+      },
+      "02": {
+        "subStateTag": "CAM",
+        "identifier": "02",
+        "establishedAt": "S3",
+        "initialFraming": "MCU on Robert frame-right facing screen-left"
+      },
+      "03": {
+        "subStateTag": "CAM",
+        "identifier": "03",
+        "establishedAt": "S6",
+        "initialFraming": "MCU on Mark frame-left facing screen-right"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Robert frame-right facing screen-left",
+        "effectiveFraming": "MCU on Robert frame-right facing screen-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "03",
+        "cameraTransition": "CUT",
+        "currentDescriptor": "MCU on Mark frame-left facing screen-right",
+        "effectiveFraming": "MCU on Mark frame-left facing screen-right",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Robert frame-right facing screen-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Robert frame-right facing screen-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "02",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "MCU on Robert frame-right facing screen-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S10",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "RECALL",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S11",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S12",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "snapshotHash": "05bb5d7e",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a dry comedic direct-to-camera scene set along an overcast Nordic harbor promenade, featuring @image1 as Mark and @image2 as Robert as two close friends walking mid-vacation while Robert struggles with a folded tourist map and Mark indulges in fond, sarcastic sabotage straight to the lens."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain Mark in foreground frame-right and Robert behind him in background frame-left along the waterfront promenade, keeping the open harbor and fjord visible behind them. Keep Mark's smartphone tucked inside his left jacket pocket until he draws and raises it into view with his left hand at the end, leaving his right hand free throughout. Keep the folded tourist map in Robert's left hand until he switches it into his right hand, keeping his free hand clear to touch his temple, hair, or glasses."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Live-action cinema, crisp 35mm digital texture, balanced depth of field keeping foreground and background legible"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Slate-grey fjord water, damp dark basalt, ochre rain parka, deep navy shell, charcoal knit, muted Nordic timber reds and blues"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Cool overcast northern daylight, soft skyward bounce off wet stone, crisp facial modeling"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Coastal Nordic harbor promenade with wet basalt pavers, a weathered timber-and-rope seawall on the harbor edge, muted clapboard storefronts along the inland side, and a misty fjord with a moored ferry pier and dark coastal ridges behind"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in a charcoal wool fisherman sweater under an open navy waterproof shell jacket and dark trousers; Robert in an ochre hooded rain parka over a slate flannel shirt, dark jeans, and tortoiseshell glasses"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Grooming",
+            "value": "Mark's dark wavy curls lightly wind-tousled with matte texture and stray locks across his brow, neat mustache and light chin scruff, subtle cool-weather rosiness on cheeks and nose bridge; Robert's salt-and-pepper curls lifted by sea breeze, trimmed beard, subtle wind-chilled pinkness across cheeks and ear tips, natural matte skin finish"
+          },
+          {
+            "id": "MB2.6",
+            "key": "Audio",
+            "value": "Raw coastal location sound—brisk harbor wind, distant gull cries, gentle water lapping against the pier, footsteps on damp stone, paper rustle"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Eye-level medium backward tracking shot framed from hip-up along the harbor promenade, with the misty harbor and fjord behind them. In foreground frame-right, Mark walks steadily toward the lens with his torso angled slightly toward screen-left, his left hand tucked in his jacket pocket and his right arm relaxed at his side. Just behind him in background frame-left by the wooden seawall, Robert hurries mid-stride facing forward, holding a folded paper tourist map awkwardly in his left hand and raising his right hand toward his temple."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert glances back over his shoulder toward the misty harbor behind them while Mark walks steadily forward with his left hand tucked in his jacket pocket and his right arm relaxed at his side"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert faces forward squinting down at the folded paper map in his left hand and rubs his temple with his right hand"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "foley",
+              "sound": "brisk wind snapping the folded paper"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(earnest, puzzled)",
+              "line": "Wait—if the harbor's behind us, why does this say turn left?"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert slows half a step, frowning down at the map in his left hand"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark strides ahead without turning, left hand tucked in his jacket pocket and right arm relaxed at his side, hiding a faint amused blink; behind him, Robert switches the folded map from his left hand into his right hand and scratches the back of his head with his left hand while glancing toward the seawall on screen-left"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert looks back down squinting at the map in his right hand, still scratching his curls with his left hand as coastal wind tugs his parka"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark turns slightly toward screen-left, keeping his left hand in his pocket, and pats Robert's shoulder dryly with his right hand; Robert lowers his left hand from his hair and looks up hopefully while holding the map in his right hand"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(dryly sarcastic, deadpan)",
+              "line": "Trust your gut, buddy. Left it is."
+            },
+            {
+              "id": "S3.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops his right hand, turns forward, and strides right up to the lens until his head and shoulders fill foreground frame-right in close-up, leaving Robert two paces back in background frame-left looking down at the map in his right hand"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, framed tight in foreground frame-right, glances back toward screen-left at Robert, who raises his left hand to scratch his temple while turning the map awkwardly in his right hand"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark snaps his head and eyes straight into the camera lens with fond, exasperated disbelief"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(quiet conspiratorial whisper)",
+              "line": "He's been holding the map upside down for twenty minutes."
+            },
+            {
+              "id": "S4.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark holds his tight direct gaze into the lens while Robert squints down at the map in his right hand behind him"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark glances briefly back toward screen-left as Robert shifts his left hand from his temple to pinch the bridge of his glasses while twisting the map in his right hand"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark flicks his eyes back into the camera lens with slightly raised eyebrows, suppressing a smile"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark keeps his eyes locked on the lens with a wicked half-smirk while Robert pinches the bridge of his glasses with his left hand and stares down at the map in his right hand"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(amused, trailing off)",
+              "line": "He's..."
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark pauses, glancing back toward screen-left at Robert squinting down at the map in his right hand, then snaps his eyes back into the lens"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(dryly emphasizing, slight chuckle)",
+              "line": "thriving."
+            },
+            {
+              "id": "S6.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark lets out a quiet amused chuckle in tight close-up as wind ruffles Robert's hood behind him"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PULLING BACK slightly"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark slows, drifting toward frame-right and pivoting into three-quarter profile facing screen-left toward Robert to open a clear sightline to background frame-left, smoothly drawing his smartphone up to chest level with his left hand; Robert keeps squinting at the map in his right hand while pinching his glasses with his left hand"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark holds the smartphone upright in his left hand with its rear camera lenses pointed squarely at Robert on screen-left and its lit display facing Mark's eyes, right hand relaxed at his hip, glancing at the screen with a quiet grin as he taps the lower display once with his left thumb"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "foley",
+              "sound": "crisp smartphone camera shutter click"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark lowers the phone slightly in his left hand with a satisfied smirk as Robert looks up from the map toward screen-right in sudden confusion"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S8.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark, smartphone lowered in his left hand and right hand relaxed at his hip, turns forward with a quiet grin and resumes his easy stride as the camera glides smoothly backward"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Behind him in background frame-left, Robert drops his left hand from his glasses and spreads both arms out wide from his sides in a bewildered palms-up shrug—folded map gripped in his right hand and empty left palm turned up—widening his eyes and raising his eyebrows at Mark's back in silent disbelief as coastal wind ruffles his parka against the misty fjord"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "Eye-level medium backward tracking shot framed from hip-up along the harbor promenade, with the misty harbor and fjord behind them"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PULLING BACK slightly",
+        "effectiveFraming": "PULLING BACK slightly",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "PULLING BACK slightly",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

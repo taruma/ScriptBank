@@ -1,0 +1,523 @@
+{
+  "snapshotHash": "57675c80",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a dry, absurd comedic disaster-thriller continuous oner set across a wide-open, palm-lined coastal beachfront promenade and broad seaside plaza as a towering tsunami surge chases a fleeing crowd behind @iamge1 as Mark and @image2 as Robert. Shot on an erratic handheld camera that snaps into dead-still composure whenever time freezes, the scene plays Mark's flailing panic and clumsy collisions against Robert's deadpan calm—culminating in a mid-air time-freeze fourth-wall aside where Robert mocks Mark directly to the audience before time slams back into chaotic motion."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain a single unbroken handheld camera perspective sweeping across the wide-open coastal promenade toward a broad seaside plaza ahead. Keep the towering tsunami wave advancing behind the fleeing crowd whenever facing toward the sea, and bridge every directional shift with continuous whip-pans or arcing orbits. Ensure that whenever time freezes for Robert's direct-to-lens aside, every surrounding tourist, airborne water droplet, flying beach umbrella, and Mark lock completely motionless in mid-air until Robert turns back to resume real-time chaos. Anchor Mark and Robert in their contrasting wardrobes with consistent left-and-right hand contacts and accumulating water spray throughout."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Handheld 35mm anamorphic action-comedy cinematography, crisp wide-open coastal depth, organic motion blur in real time snapping to razor-sharp stillness during time-freezes"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Storm-slate ocean grey, burnt-orange nylon, pale-ash cotton, warm coral beach umbrellas, sunlit-overcast stone plaza tiles"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Bright overcast coastal daylight across open sky, crisp specular highlights on wet pavement and suspended water droplets"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Wide-open beachfront promenade lined with palm trees, open café terraces, scattered beach gear, and a broad stone coastal plaza"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark in an unzipped burnt-orange windbreaker over a white tee, dark jeans, and black boots; Robert in a pale-gray zip hoodie, navy cargo shorts, and white sneakers"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Deafening tsunami roar, wailing coastal sirens, overlapping crowd screams, slapping wet sneakers, wind-whipped palm fronds"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM 01] Handheld eye-level wide shot with frantic kinetic motion blur across the wide-open coastal beachfront promenade. Mark sprints frame-left MG facing toward the lens with both arms flailing wildly in terror, while Robert jogs calmly alongside him frame-right MG with hands relaxed near his chest. Behind them across the wide open background, a towering dark-grey wall of ocean water crests over the seawall and palm trees as dozens of beachgoers scatter across the broad stone promenade."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TRACKING BACKWARD fast"
+            },
+            {
+              "id": "S1.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left MG sprinting toward camera; Robert frame-right MG jogging beside him; wide crowd of fleeing tourists scattering across FG and BG"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark windmills both arms wildly while glaring backward over his shoulder"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(shrill, panicked)",
+              "line": "It's right behind us! Run faster!"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark hooks his left hand around Robert's right forearm and yanks him sideways while a panicked tourist carrying a bright beach float darts past FG"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "WHIP-PANNING left past Mark's shoulder"
+            },
+            {
+              "id": "S2.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "foaming ocean water explodes over the wide seawall across the palm trees, launching beach umbrellas tumbling across the open sky"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "WHIP-PANNING violently back onto Mark and Robert"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark releases Robert's right forearm as a fleeing runner clips the camera rig, jolting the wide plaza sideways"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "foley",
+              "sound": "crashing wave boom and aluminum umbrella clatter"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "TRACKING ERRATICALLY"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark veering awkwardly toward frame-center; Robert frame-right MG; screaming tourists scattering across frame-left FG"
+            },
+            {
+              "id": "S3.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark flinches at a cartwheeling umbrella, leaps sideways in panic, and slams his left shoulder straight into Robert's chest, bouncing himself off-balance into an absurd mid-air sprawl across frame-center"
+            },
+            {
+              "id": "S3.4",
+              "dimension": "foley",
+              "sound": "dull body thud and shrill tourist shriek"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PUSHING IN smoothly to hold Robert waist-up frame-right with Mark clearly visible mid-sprawl frame-left"
+            },
+            {
+              "id": "S4.2",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "time snaps to a dead freeze: airborne seawater droplets, tumbling umbrellas, fifty screaming beachgoers, and Mark suspended motionless in mid-air with bulging eyes lock solid like statues"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert alone remains unfrozen, calmly straightening his hoodie collar with his right hand and turning directly into the lens"
+            },
+            {
+              "id": "S4.4",
+              "dimension": "foley",
+              "sound": "abrupt vacuum hush as all sirens and wave roar cut to dead silence"
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "subStates": [
+            {
+              "id": "S5.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": ""
+            },
+            {
+              "id": "S5.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert raises both eyebrows at the lens and points his left thumb lazily over his right shoulder toward Mark's frozen mid-air pose"
+            },
+            {
+              "id": "S5.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(dry, deadpan, directly to the lens)",
+              "line": "This is Mark. Mark insisted we park by the beach to save six dollars."
+            },
+            {
+              "id": "S5.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert leans slightly toward the lens with an unimpressed smirk"
+            },
+            {
+              "id": "S5.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(sarcastic, amused)",
+              "line": "Look at that form. Zero survival instincts. Just pure, theatrical cardio."
+            },
+            {
+              "id": "S5.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert taps frozen Mark's nose lightly with his left index finger"
+            },
+            {
+              "id": "S5.7",
+              "dimension": "foley",
+              "sound": "soft hollow finger tap in dead silence"
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "subStates": [
+            {
+              "id": "S6.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "PULLING BACK fast"
+            },
+            {
+              "id": "S6.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert drops his hands into a light jog and turns back forward"
+            },
+            {
+              "id": "S6.3",
+              "dimension": "tier2",
+              "subStateTag": "VFX",
+              "content": "time snaps violently back to full speed as suspended water droplets, tumbling umbrellas, and gravity slam back into motion"
+            },
+            {
+              "id": "S6.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark drops straight onto the wet plaza tiles and skids across a shallow puddle while Robert sidesteps cleanly"
+            },
+            {
+              "id": "S6.5",
+              "dimension": "foley",
+              "sound": "explosive rush of returning sirens, screams, and wet pavement slap"
+            }
+          ]
+        },
+        {
+          "id": "S7",
+          "subStates": [
+            {
+              "id": "S7.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ARCING fast around Mark's right flank to track forward behind them across the open palm plaza"
+            },
+            {
+              "id": "S7.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-right FG drenched and scrambling back upright; Robert frame-left FG jogging briskly ahead; panicked crowd scattering across the wide plaza"
+            },
+            {
+              "id": "S7.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "drenched, mud-splattered Mark sprints blindly forward and bumps hard shoulder-to-shoulder into Robert again, nearly knocking both men into an open-air palm planter"
+            },
+            {
+              "id": "S7.4",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(breathless, indignant)",
+              "line": "Why are you so calm?!"
+            },
+            {
+              "id": "S7.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert steadies Mark's shoulder with his right palm while jogging forward"
+            },
+            {
+              "id": "S7.6",
+              "dimension": "foley",
+              "sound": "heavy wet splashing footsteps"
+            }
+          ]
+        },
+        {
+          "id": "S8",
+          "subStates": [
+            {
+              "id": "S8.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "WHIP-PANNING back over Mark's shoulder toward the promenade"
+            },
+            {
+              "id": "S8.2",
+              "dimension": "tier2",
+              "subStateTag": "ENV",
+              "content": "foaming brown surf sweeps across the open plaza tiles behind them, chasing fleeing tourists toward broad stone plaza steps ahead"
+            },
+            {
+              "id": "S8.3",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "WHIP-PANNING forward onto Robert and Mark"
+            },
+            {
+              "id": "S8.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert releases Mark's shoulder as Mark stumbles slightly and grabs Robert's right forearm with his left hand"
+            },
+            {
+              "id": "S8.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(dry, deadpan while jogging)",
+              "line": "Keep up, Usain. The ocean's gaining on your pride."
+            },
+            {
+              "id": "S8.6",
+              "dimension": "foley",
+              "sound": "rushing floodwater hiss across open stone"
+            }
+          ]
+        },
+        {
+          "id": "S9",
+          "subStates": [
+            {
+              "id": "S9.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "01",
+              "content": "ARCING rapidly around Robert's left flank to track backward ahead of them up the broad open-air plaza steps"
+            },
+            {
+              "id": "S9.2",
+              "dimension": "block",
+              "subStateTag": "BLOCK",
+              "content": "Mark frame-left MG sprinting hard up the wide steps; Robert frame-right MG jogging smoothly beside him; panicked crowd flooding up both sides of the wide staircase"
+            },
+            {
+              "id": "S9.3",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark releases Robert's forearm and throws both hands in the air in exasperation as ankle-deep white foam splashes the lower plaza curb behind them"
+            },
+            {
+              "id": "S9.4",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(casual, glancing briefly toward the lens)",
+              "line": "Six dollars well saved."
+            },
+            {
+              "id": "S9.5",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark shakes his head in disbelief while scrambling toward the upper plaza landing beside drenched, unbothered Robert"
+            },
+            {
+              "id": "S9.6",
+              "dimension": "foley",
+              "sound": "booming curb splash and roaring crowd chaos"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@iamge1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "01": {
+        "subStateTag": "CAM",
+        "identifier": "01",
+        "establishedAt": "S1",
+        "initialFraming": "TRACKING BACKWARD fast"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "TRACKING BACKWARD fast",
+        "effectiveFraming": "TRACKING BACKWARD fast",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "WHIP-PANNING left past Mark's shoulder",
+        "effectiveFraming": "TRACKING BACKWARD fast | WHIP-PANNING left past Mark's shoulder",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "TRACKING ERRATICALLY",
+        "effectiveFraming": "TRACKING BACKWARD fast | TRACKING ERRATICALLY",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PUSHING IN smoothly to hold Robert waist-up frame-right with Mark clearly visible mid-sprawl frame-left",
+        "effectiveFraming": "TRACKING BACKWARD fast | PUSHING IN smoothly to hold Robert waist-up frame-right with Mark clearly visible mid-sprawl frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S5",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "TRACKING BACKWARD fast | PUSHING IN smoothly to hold Robert waist-up frame-right with Mark clearly visible mid-sprawl frame-left",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S6",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PULLING BACK fast",
+        "effectiveFraming": "TRACKING BACKWARD fast | PULLING BACK fast",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S7",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING fast around Mark's right flank to track forward behind them across the open palm plaza",
+        "effectiveFraming": "TRACKING BACKWARD fast | ARCING fast around Mark's right flank to track forward behind them across the open palm plaza",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S8",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "WHIP-PANNING back over Mark's shoulder toward the promenade",
+        "effectiveFraming": "TRACKING BACKWARD fast | WHIP-PANNING back over Mark's shoulder toward the promenade",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S9",
+        "activeCameraIdentifier": "01",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "ARCING rapidly around Robert's left flank to track backward ahead of them up the broad open-air plaza steps",
+        "effectiveFraming": "TRACKING BACKWARD fast | ARCING rapidly around Robert's left flank to track backward ahead of them up the broad open-air plaza steps",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}

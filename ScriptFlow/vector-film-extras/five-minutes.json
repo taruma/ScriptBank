@@ -1,0 +1,277 @@
+{
+  "snapshotHash": "1138411b",
+  "document": {
+    "schemaVersion": "0.4.0",
+    "preamble": [],
+    "stagingMacroBlocks": [
+      {
+        "id": "MB0",
+        "header": "INTENT",
+        "kind": "INTENT",
+        "format": "prose",
+        "body": "Create a grounded, emotionally tense buddy-drama scene in unbroken first-person POV perspective on the morning of Mark's wedding, featuring @image1 as Mark and @image2 as Robert as Mark prepares in front of a bedroom mirror, turns to face his best man at the doorway, and turns back to the mirror gripped by quiet doubt."
+      },
+      {
+        "id": "MB1",
+        "header": "LOGIC",
+        "kind": "LOGIC",
+        "format": "prose",
+        "body": "Maintain an unbroken 50mm eye-level view rotating along a clean 90-degree axis between the dressing mirror straight ahead and the open bedroom doorway across the left wall. Ensure Mark's reflection holds direct eye contact with the camera lens inside the mirror, and pan completely past the mirror onto the plain plaster wall so only Robert appears when facing the doorway, with Robert looking directly into the camera lens. Keep warm morning window light entering from frame-right and cooler shaded hallway depth behind the doorway."
+      },
+      {
+        "id": "MB2",
+        "header": "AESTHETIC",
+        "kind": "AESTHETIC",
+        "format": "key_value",
+        "entries": [
+          {
+            "id": "MB2.0",
+            "key": "Medium",
+            "value": "Naturalistic 35mm handheld cinema, 50mm eye-level field of view, organic breathing stillness, crisp daylight clarity"
+          },
+          {
+            "id": "MB2.1",
+            "key": "Palette",
+            "value": "Crisp ivory shirt cotton, deep charcoal suit wool, matte black silk, warm walnut wood, muted navy, sunlit cream plaster"
+          },
+          {
+            "id": "MB2.2",
+            "key": "Lighting",
+            "value": "Bright warm morning window light from frame-right casting crisp reflection highlights, cooler shaded hallway behind the bedroom doorway"
+          },
+          {
+            "id": "MB2.3",
+            "key": "Location",
+            "value": "Quiet upstairs bedroom dressing corner with a walnut-framed wall mirror straight ahead, bare cream plaster wall to its left, and an open bedroom doorway beyond"
+          },
+          {
+            "id": "MB2.4",
+            "key": "Wardrobe",
+            "value": "Mark reflected in a crisp white dress shirt, unbuttoned charcoal suit jacket, and half-knotted black silk tie; Robert in a tailored navy suit, white shirt, white lapel boutonniere, and tortoiseshell glasses"
+          },
+          {
+            "id": "MB2.5",
+            "key": "Audio",
+            "value": "Quiet morning room tone, faint muffled murmur of wedding guests downstairs, crisp fabric and wood acoustics"
+          }
+        ]
+      },
+      {
+        "id": "MB3",
+        "header": "OPENING",
+        "kind": "OPENING",
+        "format": "prose",
+        "body": "[CAM POV] Tight 50mm eye-level view aimed dead-center into a walnut-framed wall mirror lit by warm window daylight from frame-right. Inside the mirror glass, Mark stares directly into the camera lens in his white dress shirt, unbuttoned charcoal suit jacket, and half-knotted black silk tie, with his reflected hands raised at his collar to adjust the knot."
+      }
+    ],
+    "executionMacroBlock": {
+      "header": "EXECUTION",
+      "macroStates": [
+        {
+          "id": "S1",
+          "subStates": [
+            {
+              "id": "S1.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": ""
+            },
+            {
+              "id": "S1.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "In the dressing mirror, Mark's eyes hold straight onto the camera lens while his left hand steadies his collar and his right hand slides the black silk tie knot upward"
+            },
+            {
+              "id": "S1.3",
+              "dimension": "foley",
+              "sound": "sharp double knock on wood off frame-left"
+            },
+            {
+              "id": "S1.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's reflected eyes flick left toward the doorway"
+            },
+            {
+              "id": "S1.5",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "PAN LEFT 90 degrees completely past the wooden mirror frame and across the cream plaster wall onto the open bedroom doorway"
+            },
+            {
+              "id": "S1.6",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "With the mirror completely cleared out of frame, Robert stands centered inside the doorway in MS looking directly into the camera lens, wearing a tailored navy suit with a white lapel boutonniere and both hands tucked in his trouser pockets"
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "subStates": [
+            {
+              "id": "S2.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": ""
+            },
+            {
+              "id": "S2.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert tilts his head with a dry, knowing grin while keeping direct eye contact with the lens"
+            },
+            {
+              "id": "S2.3",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(quiet, dryly amused)",
+              "line": "Breathing in there, or practicing your runaway face?"
+            },
+            {
+              "id": "S2.4",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert pulls his right hand from his pocket to point straight toward the camera"
+            },
+            {
+              "id": "S2.5",
+              "dimension": "dialogue",
+              "speaker": "Robert",
+              "language": "English",
+              "modifiers": "(warm, grounded)",
+              "line": "Five minutes. Look sharp."
+            },
+            {
+              "id": "S2.6",
+              "dimension": "dialogue",
+              "speaker": "Mark",
+              "language": "English",
+              "modifiers": "(O.S., tight, quiet)",
+              "line": "Yeah."
+            },
+            {
+              "id": "S2.7",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Robert taps the wooden doorframe once with his right knuckles and steps sideways out of the doorway into the shaded hallway"
+            },
+            {
+              "id": "S2.8",
+              "dimension": "foley",
+              "sound": "hollow wooden tap on doorframe"
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "subStates": [
+            {
+              "id": "S3.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": "PAN RIGHT 90 degrees across the cream plaster wall and past the wooden mirror frame back onto the dressing mirror"
+            },
+            {
+              "id": "S3.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Mark's reflection returns in frame-center MCU staring straight into the camera lens under warm window daylight from frame-right as his reflected hands rise to his collar and black silk tie knot"
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "subStates": [
+            {
+              "id": "S4.1",
+              "dimension": "camera",
+              "subStateTag": "CAM",
+              "identifier": "POV",
+              "content": ""
+            },
+            {
+              "id": "S4.2",
+              "dimension": "action",
+              "subStateTag": "ACT",
+              "content": "Inside the mirror, Mark's right hand tugs the tie knot snug, then freezes mid-pull as his left hand drops slowly off his collar; his faint smile fades, his shoulders sink half an inch on a slow exhale, and his eyes drop downward away from the lens"
+            },
+            {
+              "id": "S4.3",
+              "dimension": "foley",
+              "sound": "soft rustle of starched collar and silk tie"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "derived": {
+    "referenceBindings": [
+      {
+        "ref": "@image1",
+        "name": "Mark",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      },
+      {
+        "ref": "@image2",
+        "name": "Robert",
+        "sourceMacroBlockId": "MB0",
+        "sourceMacroBlock": "INTENT"
+      }
+    ],
+    "tokenMappings": [],
+    "hasContinuationContext": false,
+    "sceneTopology": "continuous_oner",
+    "cameraSlots": {
+      "POV": {
+        "subStateTag": "CAM",
+        "identifier": "POV",
+        "establishedAt": "S1",
+        "initialFraming": "Tight 50mm eye-level view aimed dead-center into a walnut-framed wall mirror lit by warm window daylight from frame-right"
+      }
+    },
+    "macroStateContinuity": [
+      {
+        "macroStateId": "S1",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "ESTABLISH",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S2",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S3",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "PAN RIGHT 90 degrees across the cream plaster wall and past the wooden mirror frame back onto the dressing mirror",
+        "effectiveFraming": "PAN RIGHT 90 degrees across the cream plaster wall and past the wooden mirror frame back onto the dressing mirror",
+        "referencedTokens": []
+      },
+      {
+        "macroStateId": "S4",
+        "activeCameraIdentifier": "POV",
+        "cameraTransition": "HOLD",
+        "currentDescriptor": "",
+        "effectiveFraming": "PAN RIGHT 90 degrees across the cream plaster wall and past the wooden mirror frame back onto the dressing mirror",
+        "referencedTokens": []
+      }
+    ],
+    "diagnostics": []
+  }
+}
